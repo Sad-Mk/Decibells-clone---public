@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://d31pq0ad13asb"]
+
+[ext_resource type="PackedScene" uid="uid://x2out6e32dug" path="res://Assets/Models/Props/carcereiro-props/Como que é o nome disso.glb" id="1_wgvkf"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(1.8325577, 2.2573242, 0.86538696)
+
+[node name="prop_berlinda" type="Node3D" unique_id=1502049503]
+
+[node name="model" type="Node3D" parent="." unique_id=1296399005]
+
+[node name="Como que é o nome disso" parent="model" unique_id=1873427056 instance=ExtResource("1_wgvkf")]
+transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0)
+
+[node name="colisao" type="StaticBody3D" parent="." unique_id=1595872450]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="colisao" unique_id=536792328]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.016239166, 1.1691895, -0.0079193115)
+shape = SubResource("BoxShape3D_g4v7s")

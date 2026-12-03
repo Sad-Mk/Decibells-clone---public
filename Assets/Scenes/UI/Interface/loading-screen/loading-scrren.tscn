@@ -1,0 +1,113 @@
+[gd_scene format=3 uid="uid://c6xxkpxaesn66"]
+
+[ext_resource type="Script" uid="uid://bvo1hg1siyn4a" path="res://Assets/Scripts/UI/loading-scrren/loading_screen.gd.gd" id="1_26syi"]
+[ext_resource type="Texture2D" uid="uid://b5bb4jswm00tp" path="res://Assets/Tilles/telas-interface/mockup_telafundo.png" id="2_fundo"]
+[ext_resource type="Texture2D" uid="uid://cr3gobqy52ti5" path="res://Assets/Tilles/logos/Decibells_logo.png" id="3_logo"]
+[ext_resource type="FontFile" uid="uid://gmpg6hlilrrc" path="res://Assets/Fonts/Kelly_Slab/KellySlab-Regular.ttf" id="4_fonte"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hayi8"]
+bg_color = Color(0.9444742, 0.6870124, 3.85046e-07, 1)
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+
+[sub_resource type="Theme" id="Theme_i8njt"]
+Label/colors/font_color = Color(1, 0.96862745, 0.7176471, 1)
+Label/font_sizes/font_size = 25
+Label/fonts/font = ExtResource("4_fonte")
+ProgressBar/styles/fill = SubResource("StyleBoxFlat_hayi8")
+
+[node name="LoadingScrren" type="CanvasLayer" unique_id=315880873]
+process_mode = 3
+layer = 200
+script = ExtResource("1_26syi")
+
+[node name="Tela" type="Control" parent="." unique_id=1597632413 groups=["cursor_menu"]]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Preto" type="ColorRect" parent="Tela"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Padrao" type="Control" parent="Tela"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = SubResource("Theme_i8njt")
+
+[node name="Background" type="TextureRect" parent="Tela/Padrao" unique_id=1927397749]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_fundo")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Logo" type="TextureRect" parent="Tela/Padrao"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -540.0
+offset_top = -285.0
+offset_right = 540.0
+offset_bottom = 285.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3_logo")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="carregando-txt" type="Label" parent="Tela/Padrao" unique_id=1227021843]
+layout_mode = 1
+anchor_left = 0.065
+anchor_top = 1.0
+anchor_right = 0.17
+anchor_bottom = 1.0
+offset_top = -56.0
+offset_bottom = -22.0
+text = "Carregando"
+
+[node name="ProgressBar" type="ProgressBar" parent="Tela/Padrao" unique_id=991999022]
+layout_mode = 1
+anchor_left = 0.18
+anchor_top = 1.0
+anchor_right = 0.88
+anchor_bottom = 1.0
+offset_top = -53.0
+offset_bottom = -26.0
+mouse_filter = 2
+show_percentage = false
+
+[node name="valor-progress" type="Label" parent="Tela/Padrao/ProgressBar" unique_id=1383209421]
+layout_mode = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = 10.0
+offset_top = -2.0
+offset_right = 83.0
+offset_bottom = 30.0
+theme_override_font_sizes/font_size = 20
+text = "0%"

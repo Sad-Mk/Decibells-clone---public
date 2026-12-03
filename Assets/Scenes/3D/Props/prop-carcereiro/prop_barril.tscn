@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dqxhx3mqukom5"]
+
+[ext_resource type="PackedScene" uid="uid://csw6oyuyeap8p" path="res://Assets/Models/Props/carcereiro-props/Barril.glb" id="1_ni7uv"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_c2w8i"]
+height = 2.0830078
+radius = 0.4741211
+
+[node name="prop_barril" type="Node3D" unique_id=1462482013]
+
+[node name="model" type="Node3D" parent="." unique_id=1564939940]
+
+[node name="Barril2" parent="model" unique_id=300620678 instance=ExtResource("1_ni7uv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1880372, 0, 0)
+
+[node name="colisao" type="StaticBody3D" parent="." unique_id=458998749]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="colisao" unique_id=507830385]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.029759407, 1.0846324, 0.001745224)
+shape = SubResource("CylinderShape3D_c2w8i")

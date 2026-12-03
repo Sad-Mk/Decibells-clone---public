@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://u1y86fvyotkx"]
+
+[ext_resource type="PackedScene" uid="uid://berkagesdaqb3" path="res://Assets/Models/Props/Caixa.glb" id="1_imq6n"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3jqry"]
+size = Vector3(1.0857391, 2.2480383, 0.59981155)
+
+[node name="PropCaixa" type="Node3D" unique_id=2141107993]
+
+[node name="model" type="Node3D" parent="." unique_id=2088391949]
+
+[node name="Caixa" parent="model" unique_id=1303337748 instance=ExtResource("1_imq6n")]
+transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, 0, -0.13518023, 0)
+
+[node name="colisao" type="StaticBody3D" parent="." unique_id=388510209]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="colisao" unique_id=1328216503]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0001296997, 1.1261363, 0.001745224)
+shape = SubResource("BoxShape3D_3jqry")

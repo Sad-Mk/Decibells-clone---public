@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://15jgrgybgs6a"]
+
+[ext_resource type="PackedScene" uid="uid://bq3xlvjkokrxn" path="res://Assets/Scenes/map/word3Dmap.tscn" id="1_a7sbn"]
+[ext_resource type="PackedScene" uid="uid://bq1q4a45pmaum" path="res://Assets/Scenes/UI/information/player-ig-info/Vida-Folego/lifeAndBreath.tscn" id="2_gfiww"]
+[ext_resource type="PackedScene" uid="uid://cvj3jgmepqe7s" path="res://Assets/Scenes/UI/hud/sistema-ritmo/RhythmSystem.tscn" id="4_gfiww"]
+[ext_resource type="PackedScene" uid="uid://b6rwt4y1sd5y7" path="res://Assets/Scenes/UI/hud/EconomiaHUD.tscn" id="4_ybl31"]
+[ext_resource type="PackedScene" uid="uid://col8bvwnq1e3x" path="res://Assets/Scenes/3D/Mapa/rooms/boss/BOSS-ROOM.tscn" id="5_um3ua"]
+[ext_resource type="PackedScene" uid="uid://b217tv367qswo" path="res://Assets/Scenes/UI/hud/menu_pausa.tscn" id="6_33yv8"]
+[ext_resource type="Texture2D" uid="uid://dn8inwaymi1hp" path="res://Assets/Tilles/sky-box/sky-box.png" id="7_wp05e"]
+[ext_resource type="PackedScene" uid="uid://cwomd5dj62n54" path="res://Assets/Scenes/UI/hud/miniMapa/MinimapUI.tscn" id="8_um3ua"]
+[ext_resource type="PackedScene" uid="uid://dyr82ce356748" path="res://Assets/Scenes/UI/hud/SkillsCooldown.tscn" id="10_wp05e"]
+[ext_resource type="PackedScene" uid="uid://cbb6hybrx8mku" path="res://Assets/Scenes/UI/hud/RunTimeHUD.tscn" id="11_ybl31"]
+[ext_resource type="PackedScene" uid="uid://bte7vr3owje6e" path="res://Assets/Scenes/UI/hud/TutorialInicio.tscn" id="12_tutorial"]
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_e0675"]
+panorama = ExtResource("7_wp05e")
+filter = false
+
+[sub_resource type="Sky" id="Sky_g24ns"]
+sky_material = SubResource("PanoramaSkyMaterial_e0675")
+process_mode = 1
+radiance_size = 6
+
+[sub_resource type="Environment" id="Environment_no5bj"]
+background_mode = 2
+sky = SubResource("Sky_g24ns")
+sky_custom_fov = 51.4
+volumetric_fog_density = 0.0
+adjustment_enabled = true
+
+[node name="Game3d" type="Node3D" unique_id=998916708]
+
+[node name="Word3Dmap" parent="." unique_id=495370034 instance=ExtResource("1_a7sbn")]
+main_room_count = 2
+corridor_room_count = 10
+branch_count = 3
+max_branch_length = 4
+max_branch_rooms_total = 12
+upgrade_rooms_path = "res://Assets/Scenes/3D/Mapa/rooms/upgrade"
+upgrade_room_count = 1
+boss_room_scene = ExtResource("5_um3ua")
+prevent_room_overlap = false
+debug_draw_footprints = false
+
+[node name="RhythmSystem" parent="." unique_id=1511935454 instance=ExtResource("4_gfiww")]
+
+[node name="LifeAndBreath" parent="." unique_id=1839166477 instance=ExtResource("2_gfiww")]
+
+[node name="SkillsCooldown" parent="." unique_id=1856584463 instance=ExtResource("10_wp05e")]
+
+[node name="HBoxContainer" parent="SkillsCooldown/Control" parent_id_path=PackedInt32Array(1856584463, 121006462) index="0" unique_id=838077783]
+offset_left = 918.0
+offset_top = 623.0
+offset_right = 966.0
+offset_bottom = 671.0
+
+[node name="EconomiaHud" parent="." unique_id=482058463 instance=ExtResource("4_ybl31")]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=490061814]
+environment = SubResource("Environment_no5bj")
+
+[node name="MenuPausa" parent="." unique_id=300231887 instance=ExtResource("6_33yv8")]
+
+[node name="MinimapUI" parent="." unique_id=1274728856 instance=ExtResource("8_um3ua")]
+offset_left = -3.0
+offset_top = 3.0
+offset_right = 253.0
+offset_bottom = 259.0
+
+[node name="RunTimeHUD" parent="." unique_id=700746633 instance=ExtResource("11_ybl31")]
+
+[node name="TutorialInicio" parent="." unique_id=1911193282 instance=ExtResource("12_tutorial")]
+
+[editable path="SkillsCooldown"]
+[editable path="MenuPausa"]

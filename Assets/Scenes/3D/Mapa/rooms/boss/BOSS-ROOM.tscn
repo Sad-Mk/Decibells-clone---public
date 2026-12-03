@@ -1,0 +1,524 @@
+[gd_scene format=3 uid="uid://col8bvwnq1e3x"]
+
+[ext_resource type="Script" uid="uid://bus6srfs0a8xt" path="res://Assets/Scripts/Systems/RoomConfig/3D/RMC-3D-ALL.gd" id="1_qqywy"]
+[ext_resource type="PackedScene" uid="uid://c0wot6ulrdkiq" path="res://Assets/Models/Mapa/new-rooms/boss/Sala Chefe.glb" id="2_f58h5"]
+[ext_resource type="PackedScene" uid="uid://b3vbj6yq4wqgg" path="res://Assets/Scenes/3D/Mapa/EnemySpawnPredefinido.tscn" id="3_f58h5"]
+[ext_resource type="PackedScene" uid="uid://dtp0xj8s5em3p" path="res://Assets/Scenes/3D/inimigos/Touro.tscn" id="4_o8os3"]
+[ext_resource type="Shader" uid="uid://d3tnqeoxnh1u0" path="res://Assets/Scenes/3D/Props/Tocha/chamaexterna.gdshader" id="6_bp4is"]
+[ext_resource type="Shader" uid="uid://c2u708qehkcgu" path="res://Assets/Scenes/3D/Props/Tocha/chamainterna.gdshader" id="7_rxjtn"]
+[ext_resource type="Shader" uid="uid://cbfpcnw248amx" path="res://Assets/Scenes/3D/Props/Tocha/chamanucleo.gdshader" id="8_i36h2"]
+[ext_resource type="PackedScene" uid="uid://cgy0paihds67h" path="res://Assets/Scenes/UI/Interface/Creditos/creditos.tscn" id="9_creditos"]
+[ext_resource type="Script" uid="uid://bdhbp6egywgc8" path="res://Assets/Scripts/Systems/RoomConfig/3D/camera_arena_touro.gd" id="10_camera_touro"]
+[ext_resource type="PackedScene" path="res://Assets/Scenes/3D/Mapa/rooms/boss/PlateiaTouro.tscn" id="11_plateia"]
+[ext_resource type="PackedScene" path="res://Assets/Scenes/3D/Mapa/rooms/boss/CutsceneTouro.tscn" id="12_cutscene"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_qqywy"]
+height = 13.081703
+radius = 32.07373
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_limite_itens"]
+height = 0.2
+radius = 17.0
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_6p524"]
+top_radius = 0.0
+bottom_radius = 0.22
+height = 0.9
+radial_segments = 5
+rings = 5
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ml2xc"]
+render_priority = 0
+shader = ExtResource("6_bp4is")
+shader_parameter/cor_base = Color(0.9, 0, 0.014999771, 1)
+shader_parameter/cor_ponta = Color(1, 0.33333337, 0, 1)
+shader_parameter/movimento = 0.09
+shader_parameter/velocidade = 2.8
+shader_parameter/emissao = 1.0
+shader_parameter/altura = 0.9
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_0i2vg"]
+top_radius = 0.0
+bottom_radius = 0.14
+height = 0.65
+radial_segments = 5
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_xmd4m"]
+render_priority = 0
+shader = ExtResource("7_rxjtn")
+shader_parameter/cor_base = Color(0.79654837, 0.34042034, 0, 1)
+shader_parameter/cor_ponta = Color(0.7675073, 0.37837744, 0, 1)
+shader_parameter/movimento = 0.04
+shader_parameter/velocidade = 2.8
+shader_parameter/emissao = 1.0
+shader_parameter/altura = 0.65
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_hhril"]
+top_radius = 0.0
+bottom_radius = 0.08
+height = 0.38
+radial_segments = 4
+rings = 3
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_33vik"]
+render_priority = 0
+shader = ExtResource("8_i36h2")
+shader_parameter/cor_base = Color(0.81, 0.702, 0, 1)
+shader_parameter/cor_ponta = Color(1, 0.9666667, 0, 1)
+shader_parameter/movimento = 0.05
+shader_parameter/velocidade = 2.8
+shader_parameter/emissao = 1.0
+shader_parameter/altura = 0.65
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_gg0lh"]
+height = 0.5154724
+radius = 18.47998
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ymcvn"]
+size = Vector3(7.95961, 3.5111084, 0.9086914)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_g4v7s"]
+height = 0.61641693
+radius = 42.3916
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(2.1125488, 3.3256836, 1.6292114)
+
+[sub_resource type="NavigationMesh" id="NavigationMesh_ymcvn"]
+vertices = PackedVector3Array(11.006134, 0.44326782, 14.447144, 13.506134, 0.44326782, 12.197144, 15.506134, 0.44326782, 9.447144, 17.006134, 0.44326782, 6.4471436, 18.006134, 0.44326782, 2.4471436, 5.006134, 0.44326782, 17.447144, -17.743866, 0.44326782, 3.9471436, -16.493866, 0.44326782, 7.6971436, -14.743866, 0.44326782, 10.697144, -11.743866, 0.44326782, 13.947144, -8.743866, 0.44326782, 15.947144, 17.756134, 0.44326782, -4.0528564, 16.256134, 0.44326782, -8.302856, 14.756134, 0.44326782, -10.802856, -3.993866, 0.44326782, -17.802856, -7.243866, 0.44326782, -16.802856, -10.743866, 0.44326782, -14.802856, 2.756134, 0.44326782, -18.052856, -13.993866, 0.44326782, -11.802856, -15.743866, 0.44326782, -9.302856, -17.993866, 0.44326782, -2.8028564, -2.493866, 0.44326782, 17.947144, 2.506134, 0.44326782, 17.947144, 10.006134, 0.44326782, -15.302856, 6.506134, 0.44326782, -17.052856)
+polygons = [PackedInt32Array(2, 1, 3), PackedInt32Array(3, 1, 0), PackedInt32Array(3, 0, 4), PackedInt32Array(4, 0, 5), PackedInt32Array(7, 6, 8), PackedInt32Array(8, 6, 9), PackedInt32Array(9, 6, 10), PackedInt32Array(13, 12, 11), PackedInt32Array(15, 14, 16), PackedInt32Array(16, 14, 17), PackedInt32Array(10, 6, 5), PackedInt32Array(5, 6, 4), PackedInt32Array(4, 6, 16), PackedInt32Array(4, 16, 17), PackedInt32Array(18, 16, 19), PackedInt32Array(19, 16, 20), PackedInt32Array(20, 16, 6), PackedInt32Array(22, 21, 5), PackedInt32Array(5, 21, 10), PackedInt32Array(24, 23, 17), PackedInt32Array(17, 23, 13), PackedInt32Array(17, 13, 11), PackedInt32Array(17, 11, 4)]
+geometry_parsed_geometry_type = 1
+geometry_source_geometry_mode = 1
+geometry_source_group_name = &"NavigationSource"
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_o8os3"]
+size = Vector3(70.11938, 0.2, 18.294434)
+
+[node name="BossRoom" type="Node3D" unique_id=1995620931]
+script = ExtResource("1_qqywy")
+victory_scene = ExtResource("9_creditos")
+
+[node name="Model" type="Node3D" parent="." unique_id=795908730]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0, 0)
+
+[node name="Sala Chefe" parent="Model" unique_id=1279166104 instance=ExtResource("2_f58h5")]
+transform = Transform3D(0.9816272, 0, -0.190809, 0, 1, 0, 0.190809, 0, 0.9816272, 0, -7.426366, 0)
+
+[node name="Plateia" parent="." unique_id=2079520957 instance=ExtResource("11_plateia")]
+altura_salto = 2.1
+atraso_maximo = 0.5
+
+[node name="SpawnPoints" type="Node3D" parent="." unique_id=1628922200]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0, 0)
+
+[node name="PlayerSpawn" type="Node3D" parent="SpawnPoints" unique_id=923554145]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.61508, 0, 0)
+
+[node name="PlayerBSSP" type="Marker3D" parent="SpawnPoints/PlayerSpawn" unique_id=1975075272]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0959568, -0.077897206, 0)
+
+[node name="EnemySpawns" type="Node3D" parent="SpawnPoints" unique_id=1920393345]
+
+[node name="EnemySpawnPredefinido" parent="SpawnPoints/EnemySpawns" unique_id=1911646609 instance=ExtResource("3_f58h5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6652402, 0)
+cena_inimigo = ExtResource("4_o8os3")
+
+[node name="Doors" type="Node3D" parent="." unique_id=2104915174]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0, 0)
+
+[node name="East" type="Marker3D" parent="Doors" unique_id=1523062734]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.724072, 1.1886871, 0)
+
+[node name="North" type="Marker3D" parent="Doors" unique_id=834815855]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.13957572, 0.20926827, -7.8811164)
+
+[node name="South" type="Marker3D" parent="Doors" unique_id=1695815388]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.21341306, 7.914963)
+
+[node name="West" type="Marker3D" parent="Doors" unique_id=349008785]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.9264627, 0.20517397, 0)
+
+[node name="CombatArea" type="Area3D" parent="." unique_id=405153187]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0, 0)
+collision_layer = 0
+monitorable = false
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CombatArea" unique_id=1960825355]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.033699036, 6.5422196, 0.003982544)
+shape = SubResource("CylinderShape3D_qqywy")
+debug_fill = false
+
+[node name="ItemSpawnArea" type="Area3D" parent="." unique_id=489761076]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0, 0)
+collision_layer = 0
+collision_mask = 0
+monitoring = false
+monitorable = false
+metadata/raio_reserva_inimigos = 3.7
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ItemSpawnArea" unique_id=1405521840]
+shape = SubResource("CylinderShape3D_limite_itens")
+debug_color = Color(0.2, 0.9, 0.65, 1)
+debug_fill = false
+
+[node name="CameraAnchor" type="Marker3D" parent="." unique_id=779118979]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 2.0531697, -0.4270804)
+
+[node name="Camera3D" type="Camera3D" parent="CameraAnchor" unique_id=482928053]
+transform = Transform3D(1, 0, 0, 0, 0.34202015, 0.9396926, 0, -0.9396926, 0.34202015, -0.10206151, 35.30407, 18.248169)
+fov = 25.0
+far = 90.0
+script = ExtResource("10_camera_touro")
+
+[node name="CutsceneTouro" parent="." unique_id=167005061 instance=ExtResource("12_cutscene")]
+
+[node name="DecorationSpawns" type="Node3D" parent="." unique_id=168133648]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0, 0)
+
+[node name="Lights" type="Node3D" parent="." unique_id=1692168051]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0, 0)
+
+[node name="Fogos" type="Node3D" parent="Lights" unique_id=1147657126]
+
+[node name="Node3D" type="Node3D" parent="Lights/Fogos" unique_id=530127341]
+transform = Transform3D(2, 0, 0, 0, 1, 0, 0, 0, 2, -16.139307, 4.067374, -10.46497)
+
+[node name="Externa" type="MeshInstance3D" parent="Lights/Fogos/Node3D" unique_id=827903879]
+transform = Transform3D(0.86191636, 0, 0, 0, 0.93140084, -0.03148052, 0, 0.029050596, 1.0093096, -0.0015439764, 0.6365614, 0.027988195)
+transparency = 0.65
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_6p524")
+surface_material_override/0 = SubResource("ShaderMaterial_ml2xc")
+
+[node name="Interna" type="MeshInstance3D" parent="Lights/Fogos/Node3D" unique_id=322151796]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0031588525, 0.6051183, 0.023380041)
+transparency = 0.05
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_0i2vg")
+surface_material_override/0 = SubResource("ShaderMaterial_xmd4m")
+
+[node name="Nucleo" type="MeshInstance3D" parent="Lights/Fogos/Node3D" unique_id=1233655960]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.013691604, 0.4956813, 0.020929337)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_hhril")
+surface_material_override/0 = SubResource("ShaderMaterial_33vik")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Lights/Fogos/Node3D" unique_id=1520056195 groups=["LuzesTochas"]]
+transform = Transform3D(0.71428573, 0, 0, 0, 1.4285715, -4.1608794e-07, 0, 2.0804397e-07, 0.71428573, 0.0062036514, 0.8559618, 0.04644108)
+light_color = Color(0.31764707, 0.5882353, 0.9411765, 1)
+light_energy = 10.0
+omni_range = 11.0
+
+[node name="Node3D2" type="Node3D" parent="Lights/Fogos" unique_id=1073573817]
+transform = Transform3D(2, 0, 0, 0, 1, 0, 0, 0, 2, 3.9405103, 4.067374, -18.757235)
+
+[node name="Externa" type="MeshInstance3D" parent="Lights/Fogos/Node3D2" unique_id=1210169258]
+transform = Transform3D(0.86191636, 0, 0, 0, 0.93140084, -0.03148052, 0, 0.029050596, 1.0093096, -0.0015439764, 0.6365614, 0.027988195)
+transparency = 0.65
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_6p524")
+surface_material_override/0 = SubResource("ShaderMaterial_ml2xc")
+
+[node name="Interna" type="MeshInstance3D" parent="Lights/Fogos/Node3D2" unique_id=978376619]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0031588525, 0.6051183, 0.023380041)
+transparency = 0.05
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_0i2vg")
+surface_material_override/0 = SubResource("ShaderMaterial_xmd4m")
+
+[node name="Nucleo" type="MeshInstance3D" parent="Lights/Fogos/Node3D2" unique_id=499754776]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.013691604, 0.4956813, 0.020929337)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_hhril")
+surface_material_override/0 = SubResource("ShaderMaterial_33vik")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Lights/Fogos/Node3D2" unique_id=1013724874 groups=["LuzesTochas"]]
+transform = Transform3D(0.71428573, 0, 0, 0, 1.4285715, -4.1608794e-07, 0, 2.0804397e-07, 0.71428573, 0.0062036514, 0.8559618, 0.04644108)
+light_color = Color(0.52102554, 0.6601562, 0.93709165, 1)
+light_energy = 10.0
+omni_range = 11.0
+
+[node name="Node3D3" type="Node3D" parent="Lights/Fogos" unique_id=1212047291]
+transform = Transform3D(2, 0, 0, 0, 1, 0, 0, 0, 2, 15.945011, 4.067374, -10.392653)
+
+[node name="Externa" type="MeshInstance3D" parent="Lights/Fogos/Node3D3" unique_id=213013259]
+transform = Transform3D(0.86191636, 0, 0, 0, 0.93140084, -0.03148052, 0, 0.029050596, 1.0093096, -0.0015439764, 0.6365614, 0.027988195)
+transparency = 0.65
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_6p524")
+surface_material_override/0 = SubResource("ShaderMaterial_ml2xc")
+
+[node name="Interna" type="MeshInstance3D" parent="Lights/Fogos/Node3D3" unique_id=1639640618]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0031588525, 0.6051183, 0.023380041)
+transparency = 0.05
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_0i2vg")
+surface_material_override/0 = SubResource("ShaderMaterial_xmd4m")
+
+[node name="Nucleo" type="MeshInstance3D" parent="Lights/Fogos/Node3D3" unique_id=1860993040]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.013691604, 0.4956813, 0.020929337)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_hhril")
+surface_material_override/0 = SubResource("ShaderMaterial_33vik")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Lights/Fogos/Node3D3" unique_id=1284521666 groups=["LuzesTochas"]]
+transform = Transform3D(0.71428573, 0, 0, 0, 1.4285715, -4.1608794e-07, 0, 2.0804397e-07, 0.71428573, 0.0062036514, 0.8559618, 0.04644108)
+light_color = Color(0.52102554, 0.6601562, 0.93709165, 1)
+light_energy = 10.0
+omni_range = 11.0
+
+[node name="Node3D4" type="Node3D" parent="Lights/Fogos" unique_id=606164581]
+transform = Transform3D(2, 0, 0, 0, 1, 0, 0, 0, 2, 16.174528, 4.067374, 10.225329)
+
+[node name="Externa" type="MeshInstance3D" parent="Lights/Fogos/Node3D4" unique_id=1112512232]
+transform = Transform3D(0.86191636, 0, 0, 0, 0.93140084, -0.03148052, 0, 0.029050596, 1.0093096, -0.0015439764, 0.6365614, 0.027988195)
+transparency = 0.65
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_6p524")
+surface_material_override/0 = SubResource("ShaderMaterial_ml2xc")
+
+[node name="Interna" type="MeshInstance3D" parent="Lights/Fogos/Node3D4" unique_id=1951212776]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0031588525, 0.6051183, 0.023380041)
+transparency = 0.05
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_0i2vg")
+surface_material_override/0 = SubResource("ShaderMaterial_xmd4m")
+
+[node name="Nucleo" type="MeshInstance3D" parent="Lights/Fogos/Node3D4" unique_id=1618845374]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.013691604, 0.4956813, 0.020929337)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_hhril")
+surface_material_override/0 = SubResource("ShaderMaterial_33vik")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Lights/Fogos/Node3D4" unique_id=266409725 groups=["LuzesTochas"]]
+transform = Transform3D(0.71428573, 0, 0, 0, 1.4285715, -4.1608794e-07, 0, 2.0804397e-07, 0.71428573, 0.0062036514, 0.8559618, 0.04644108)
+light_color = Color(0.52102554, 0.6601562, 0.93709165, 1)
+light_energy = 10.0
+omni_range = 11.0
+
+[node name="Node3D5" type="Node3D" parent="Lights/Fogos" unique_id=391174158]
+transform = Transform3D(2, 0, 0, 0, 1, 0, 0, 0, 2, 3.9720495, 4.067374, 18.679083)
+
+[node name="Externa" type="MeshInstance3D" parent="Lights/Fogos/Node3D5" unique_id=1058412743]
+transform = Transform3D(0.86191636, 0, 0, 0, 0.93140084, -0.03148052, 0, 0.029050596, 1.0093096, -0.0015439764, 0.6365614, 0.027988195)
+transparency = 0.65
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_6p524")
+surface_material_override/0 = SubResource("ShaderMaterial_ml2xc")
+
+[node name="Interna" type="MeshInstance3D" parent="Lights/Fogos/Node3D5" unique_id=1209917356]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0031588525, 0.6051183, 0.023380041)
+transparency = 0.05
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_0i2vg")
+surface_material_override/0 = SubResource("ShaderMaterial_xmd4m")
+
+[node name="Nucleo" type="MeshInstance3D" parent="Lights/Fogos/Node3D5" unique_id=269898010]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.013691604, 0.4956813, 0.020929337)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_hhril")
+surface_material_override/0 = SubResource("ShaderMaterial_33vik")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Lights/Fogos/Node3D5" unique_id=1067625013 groups=["LuzesTochas"]]
+transform = Transform3D(0.71428573, 0, 0, 0, 1.4285715, -4.1608794e-07, 0, 2.0804397e-07, 0.71428573, 0.0062036514, 0.8559618, 0.04644108)
+light_color = Color(0.52102554, 0.6601562, 0.93709165, 1)
+light_energy = 10.0
+omni_range = 11.0
+
+[node name="Node3D6" type="Node3D" parent="Lights/Fogos" unique_id=1444326694]
+transform = Transform3D(2, 0, 0, 0, 1, 0, 0, 0, 2, -16.179647, 4.067374, 10.343503)
+
+[node name="Externa" type="MeshInstance3D" parent="Lights/Fogos/Node3D6" unique_id=1568360796]
+transform = Transform3D(0.86191636, 0, 0, 0, 0.93140084, -0.03148052, 0, 0.029050596, 1.0093096, -0.0015439764, 0.6365614, 0.027988195)
+transparency = 0.65
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_6p524")
+surface_material_override/0 = SubResource("ShaderMaterial_ml2xc")
+
+[node name="Interna" type="MeshInstance3D" parent="Lights/Fogos/Node3D6" unique_id=10838854]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0031588525, 0.6051183, 0.023380041)
+transparency = 0.05
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_0i2vg")
+surface_material_override/0 = SubResource("ShaderMaterial_xmd4m")
+
+[node name="Nucleo" type="MeshInstance3D" parent="Lights/Fogos/Node3D6" unique_id=223116169]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.013691604, 0.4956813, 0.020929337)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_hhril")
+surface_material_override/0 = SubResource("ShaderMaterial_33vik")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Lights/Fogos/Node3D6" unique_id=1184668199 groups=["LuzesTochas"]]
+transform = Transform3D(0.71428573, 0, 0, 0, 1.4285715, -4.1608794e-07, 0, 2.0804397e-07, 0.71428573, 0.0062036514, 0.6109896, 0.04644108)
+light_color = Color(0.31764707, 0.5882353, 0.9411765, 1)
+light_energy = 10.0
+omni_range = 11.0
+
+[node name="LuzPreenchimentoArena" type="OmniLight3D" parent="Lights" unique_id=546605301 groups=["LuzesTochas"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 12, 0)
+light_color = Color(0.43137255, 0.69411767, 0.96862745, 1)
+light_energy = 6.0
+omni_range = 26.0
+
+[node name="Collision" type="Node3D" parent="." unique_id=1256579024]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0, 0)
+
+[node name="Floor" type="StaticBody3D" parent="Collision" unique_id=255750559 groups=["NavigationSource"]]
+transform = Transform3D(1.6, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.023729801, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Collision/Floor" unique_id=1139760282]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.013885498, -0.29899597, -0.07287598)
+shape = SubResource("CylinderShape3D_gg0lh")
+debug_color = Color(13.046553, 10.088535, 0, 1)
+
+[node name="Wall" type="StaticBody3D" parent="Collision" unique_id=1635463611]
+transform = Transform3D(0.19936794, 0, 0.9799247, 0, 1, 0, -0.9799247, 0, 0.19936794, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Collision/Wall" unique_id=164184946]
+transform = Transform3D(0.83867043, 0, 0.544639, 0, 1, 0, -0.544639, 0, 0.83867043, 10.778483, 1.4964774, 15.55763)
+shape = SubResource("BoxShape3D_ymcvn")
+debug_color = Color(2.6459234, 0, 0, 1)
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Collision/Wall" unique_id=288087152]
+transform = Transform3D(0.5591928, 0, 0.8290374, 0, 1, 0, -0.8290374, 0, 0.5591928, 15.680871, 1.4964774, 10.471148)
+shape = SubResource("BoxShape3D_ymcvn")
+debug_color = Color(2.6459234, 0, 0, 1)
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Collision/Wall" unique_id=582149150]
+transform = Transform3D(0.1908089, 0, 0.981627, 0, 1, 0, -0.981627, 0, 0.1908089, 18.528753, 1.4964774, 3.575009)
+shape = SubResource("BoxShape3D_ymcvn")
+debug_color = Color(2.6459234, 0, 0, 1)
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Collision/Wall" unique_id=1524608847]
+transform = Transform3D(-0.19080897, 0, 0.98162687, 0, 1, 0, -0.98162687, 0, -0.19080897, 18.482023, 1.4964774, -3.7331684)
+shape = SubResource("BoxShape3D_ymcvn")
+debug_color = Color(2.6459234, 0, 0, 1)
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="Collision/Wall" unique_id=434578899]
+transform = Transform3D(-0.55484426, 0, 0.8319538, 0, 1, 0, -0.8319538, 0, -0.55484426, 15.486776, 1.4964774, -10.796674)
+shape = SubResource("BoxShape3D_ymcvn")
+debug_color = Color(2.6459234, 0, 0, 1)
+
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="Collision/Wall" unique_id=432301498]
+transform = Transform3D(-0.8290373, 0, 0.55919266, 0, 1, 0, -0.55919266, 0, -0.8290373, 10.347527, 1.4964774, -15.734187)
+shape = SubResource("BoxShape3D_ymcvn")
+debug_color = Color(2.6459234, 0, 0, 1)
+
+[node name="CollisionShape3D7" type="CollisionShape3D" parent="Collision/Wall" unique_id=1842809466]
+transform = Transform3D(-0.98162675, 0, 0.19080894, 0, 1, 0, -0.19080894, 0, -0.98162675, 3.988223, 1.4964774, -18.43131)
+shape = SubResource("BoxShape3D_ymcvn")
+debug_color = Color(2.6459234, 0, 0, 1)
+
+[node name="CollisionShape3D8" type="CollisionShape3D" parent="Collision/Wall" unique_id=1643611959]
+transform = Transform3D(-0.9832545, 0, -0.18223545, 0, 1, 0, 0.18223545, 0, -0.9832545, -3.620659, 1.4964774, -18.509052)
+shape = SubResource("BoxShape3D_ymcvn")
+debug_color = Color(2.6459234, 0, 0, 1)
+
+[node name="CollisionShape3D9" type="CollisionShape3D" parent="Collision/Wall" unique_id=228295200]
+transform = Transform3D(0.83098394, 0, 0.5562953, 0, 1, 0, -0.5562953, 0, 0.83098394, -10.374138, 1.4964774, -15.701056)
+shape = SubResource("BoxShape3D_ymcvn")
+debug_color = Color(2.6459234, 0, 0, 1)
+
+[node name="CollisionShape3D10" type="CollisionShape3D" parent="Collision/Wall" unique_id=636837376]
+transform = Transform3D(0.55919254, 0, 0.829037, 0, 1, 0, -0.829037, 0, 0.55919254, -15.742804, 1.4964774, -10.386163)
+shape = SubResource("BoxShape3D_ymcvn")
+debug_color = Color(2.6459234, 0, 0, 1)
+
+[node name="CollisionShape3D11" type="CollisionShape3D" parent="Collision/Wall" unique_id=624306003]
+transform = Transform3D(0.20791152, 0, 0.978147, 0, 1, 0, -0.978147, 0, 0.20791152, -18.459532, 1.4964774, -3.7689087)
+shape = SubResource("BoxShape3D_ymcvn")
+debug_color = Color(2.6459234, 0, 0, 1)
+
+[node name="CollisionShape3D12" type="CollisionShape3D" parent="Collision/Wall" unique_id=1557719547]
+transform = Transform3D(-0.2079116, 0, 0.97814685, 0, 1, 0, -0.97814685, 0, -0.2079116, -18.538889, 1.4964774, 3.7712085)
+shape = SubResource("BoxShape3D_ymcvn")
+debug_color = Color(2.6459234, 0, 0, 1)
+
+[node name="CollisionShape3D13" type="CollisionShape3D" parent="Collision/Wall" unique_id=382337362]
+transform = Transform3D(-0.5591924, 0, 0.82903695, 0, 1, 0, -0.82903695, 0, -0.5591924, -15.768312, 1.4964774, 10.366215)
+shape = SubResource("BoxShape3D_ymcvn")
+debug_color = Color(2.6459234, 0, 0, 1)
+
+[node name="CollisionShape3D14" type="CollisionShape3D" parent="Collision/Wall" unique_id=306733760]
+transform = Transform3D(-0.83866996, 0, 0.54463863, 0, 1, 0, -0.54463863, 0, -0.83866996, -10.214949, 1.4964774, 15.847912)
+shape = SubResource("BoxShape3D_ymcvn")
+debug_color = Color(2.6459234, 0, 0, 1)
+
+[node name="CollisionShape3D15" type="CollisionShape3D" parent="Collision/Wall" unique_id=1382102902]
+transform = Transform3D(-0.9777824, 0, 0.20961845, 0, 1, 0, -0.20961845, 0, -0.9777824, -4.0738773, 1.4964774, 18.392588)
+shape = SubResource("BoxShape3D_ymcvn")
+debug_color = Color(2.6459234, 0, 0, 1)
+
+[node name="CollisionShape3D16" type="CollisionShape3D" parent="Collision/Wall" unique_id=1558046133]
+transform = Transform3D(0.013962292, 0, -0.9999017, 0, 1, 0, 0.9999017, 0, 0.013962292, -0.4690037, 1.4964774, 22.679981)
+shape = SubResource("BoxShape3D_ymcvn")
+debug_color = Color(2.6459234, 0, 0, 1)
+
+[node name="CollisionShape3D17" type="CollisionShape3D" parent="Collision/Wall" unique_id=984423524]
+transform = Transform3D(0.37460634, 0, -0.9271831, 0, 1, 0, 0.9271831, 0, 0.37460634, 9.094316, 1.4964774, 20.87197)
+shape = SubResource("BoxShape3D_ymcvn")
+debug_color = Color(2.6459234, 0, 0, 1)
+
+[node name="CollisionShape3D18" type="CollisionShape3D" parent="Collision/Wall" unique_id=1120377742]
+transform = Transform3D(0.10987337, 0, -0.9939446, 0, 1, 0, 0.9939446, 0, 0.10987337, 9.930933, 1.5441892, 27.07296)
+shape = SubResource("BoxShape3D_ymcvn")
+debug_color = Color(2.6459234, 0, 0, 1)
+
+[node name="CollisionShape3D19" type="CollisionShape3D" parent="Collision/Wall" unique_id=1448778573]
+transform = Transform3D(0.2921615, 0, -0.9563676, 0, 1, 0, 0.9563676, 0, 0.2921615, 1.0487561, 1.4964774, 28.745268)
+shape = SubResource("BoxShape3D_ymcvn")
+debug_color = Color(2.6459234, 0, 0, 1)
+
+[node name="CollisionShape3D20" type="CollisionShape3D" parent="Collision/Wall" unique_id=891322469]
+transform = Transform3D(-0.9697475, 0, -0.2441035, 0, 1, 0, 0.2441035, 0, -0.9697475, 6.0361514, 1.4964774, 30.740507)
+shape = SubResource("BoxShape3D_ymcvn")
+debug_color = Color(2.6459234, 0, 0, 1)
+
+[node name="CollisionShape3D21" type="CollisionShape3D" parent="Collision/Wall" unique_id=1454894862]
+transform = Transform3D(-0.9841951, 0, -0.17708454, 0, 1, 0, 0.17708454, 0, -0.9841951, 3.3500273, 1.4964774, 18.555044)
+shape = SubResource("BoxShape3D_ymcvn")
+debug_color = Color(2.6459234, 0, 0, 1)
+
+[node name="TotalFloor" type="StaticBody3D" parent="Collision" unique_id=98445523]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Collision/TotalFloor" unique_id=1071210468]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.299, 0)
+shape = SubResource("CylinderShape3D_g4v7s")
+
+[node name="Pillar" type="StaticBody3D" parent="Collision" unique_id=1742070948]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Collision/Pillar" unique_id=180072484]
+transform = Transform3D(0.9755899, 0, 0.21960023, 0, 1, 0, -0.21960023, 0, 0.9755899, 3.9096422, 1.6905662, 18.68109)
+shape = SubResource("BoxShape3D_g4v7s")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Collision/Pillar" unique_id=649744201]
+transform = Transform3D(0.50938493, 0, 0.86053866, 0, 1, 0, -0.86053866, 0, 0.50938493, 16.15456, 1.6905662, 10.227511)
+shape = SubResource("BoxShape3D_g4v7s")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Collision/Pillar" unique_id=170370770]
+transform = Transform3D(0.51206034, 0, -0.8589492, 0, 1, 0, 0.8589492, 0, 0.51206034, 15.960422, 1.6682049, -10.334213)
+shape = SubResource("BoxShape3D_g4v7s")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Collision/Pillar" unique_id=1140645639]
+transform = Transform3D(0.9781475, 0, -0.20791167, 0, 1, 0, 0.20791167, 0, 0.9781475, 3.9543214, 1.6682049, -18.681005)
+shape = SubResource("BoxShape3D_g4v7s")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="Collision/Pillar" unique_id=62523392]
+transform = Transform3D(0.49999997, 0, 0.86602545, 0, 1, 0, -0.86602545, 0, 0.49999997, -16.154667, 1.6682049, -10.418499)
+shape = SubResource("BoxShape3D_g4v7s")
+
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="Collision/Pillar" unique_id=1325445215]
+transform = Transform3D(-0.5, 0, 0.86602527, 0, 1, 0, -0.86602527, 0, -0.5, -16.152351, 1.6905662, 10.3984995)
+shape = SubResource("BoxShape3D_g4v7s")
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=2094432450]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, -0.299, 0)
+navigation_mesh = SubResource("NavigationMesh_ymcvn")
+
+[node name="RoomTrigger" type="Area3D" parent="." unique_id=1074961206]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RoomTrigger" unique_id=27661629]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 2.710069, 0.252, 0.0427029)
+shape = SubResource("BoxShape3D_o8os3")
+debug_color = Color(0, 0.9767407, 0.411956, 1)

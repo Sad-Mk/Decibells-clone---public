@@ -1,0 +1,71 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://Assets/Scripts/UI/Hud/CartaAtiva.gd" id="1_carta"]
+
+[sub_resource type="StyleBoxEmpty" id="Sem_fundo"]
+
+[sub_resource type="StyleBoxFlat" id="Fundo_placeholder"]
+bg_color = Color(0.94, 0.91, 0.81, 0.96)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.7, 0.57, 0.3, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_left = 4
+corner_radius_bottom_right = 4
+
+[node name="CartaAtiva" type="PanelContainer"]
+custom_minimum_size = Vector2(44, 60)
+mouse_filter = 1
+theme_override_styles/panel = SubResource("Sem_fundo")
+script = ExtResource("1_carta")
+
+[node name="Arte" type="TextureRect" parent="."]
+texture_filter = 1
+layout_mode = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Placeholder" type="Panel" parent="."]
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("Fundo_placeholder")
+
+[node name="Naipe" type="Label" parent="Placeholder"]
+layout_mode = 0
+offset_top = 10.0
+offset_right = 44.0
+offset_bottom = 46.0
+theme_override_font_sizes/font_size = 28
+text = "♣"
+horizontal_alignment = 1
+
+[node name="Tipo" type="Label" parent="Placeholder"]
+offset_left = 4.0
+offset_top = 1.0
+offset_right = 20.0
+offset_bottom = 18.0
+theme_override_colors/font_color = Color(0.2, 0.15, 0.1, 1)
+theme_override_font_sizes/font_size = 12
+text = "N"
+
+[node name="Quantidade" type="Label" parent="."]
+custom_minimum_size = Vector2(40, 18)
+layout_mode = 2
+mouse_filter = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 14
+text = "×2"
+horizontal_alignment = 2
+clip_text = true
+text_overrun_behavior = 3

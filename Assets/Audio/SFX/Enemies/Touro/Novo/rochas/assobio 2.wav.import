@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://pkkoyd8lu3ed"
+path="res://.godot/imported/assobio 2.wav-b06f2f00b742689d49fb5621ca650fe0.sample"
+
+[deps]
+
+source_file="res://Assets/Audio/SFX/Enemies/Touro/Novo/rochas/assobio 2.wav"
+dest_files=["res://.godot/imported/assobio 2.wav-b06f2f00b742689d49fb5621ca650fe0.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cr1yn0p28nfu"
+path="res://.godot/imported/SFX-2 - CarcereIdle2.wav-4987f770f017ce1c9ced934a9f6b4ad1.sample"
+
+[deps]
+
+source_file="res://Assets/Audio/SFX/Enemies/Carcere/SFX-2 - CarcereIdle2.wav"
+dest_files=["res://.godot/imported/SFX-2 - CarcereIdle2.wav-4987f770f017ce1c9ced934a9f6b4ad1.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

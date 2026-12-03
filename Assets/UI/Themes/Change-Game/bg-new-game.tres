@@ -1,0 +1,7 @@
+[gd_resource type="Theme" format=3 uid="uid://wtpcxv144llk"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pdxu2"]
+bg_color = Color(0.2509804, 0.015686275, 0.043137256, 1)
+
+[resource]
+Panel/styles/panel = SubResource("StyleBoxFlat_pdxu2")

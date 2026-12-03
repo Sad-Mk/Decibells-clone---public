@@ -1,0 +1,114 @@
+[gd_scene format=3 uid="uid://cvj3jgmepqe7s"]
+
+[ext_resource type="Script" uid="uid://dyu2rqutth4fb" path="res://Assets/Scripts/UI/RhythmSystem/rhythm_system.gd" id="1_d2obj"]
+[ext_resource type="FontFile" uid="uid://gmpg6hlilrrc" path="res://Assets/Fonts/Kelly_Slab/KellySlab-Regular.ttf" id="2_prpe0"]
+[ext_resource type="Texture2D" uid="uid://dwsjvnr2o1yu0" path="res://Assets/Tilles/sistema-ritmo/new-background-barr.png" id="2_srq03"]
+[ext_resource type="Texture2D" uid="uid://b0k6w3x6uie6y" path="res://Assets/Tilles/sistema-ritmo/animação/frame1.png" id="3_prpe0"]
+[ext_resource type="Texture2D" uid="uid://bb83mhiho780n" path="res://Assets/Tilles/sistema-ritmo/animação/frame2.png" id="4_ac1vq"]
+[ext_resource type="Texture2D" uid="uid://gydyuososj07" path="res://Assets/Tilles/sistema-ritmo/animação/frame3.png" id="5_whc3n"]
+[ext_resource type="Texture2D" uid="uid://b333wwuuthwtl" path="res://Assets/Tilles/sistema-ritmo/animação/frame4.png" id="6_t8w8l"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_afua5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_prpe0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ac1vq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_whc3n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_t8w8l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_prpe0")
+}],
+"loop": 0,
+"name": &"acerto",
+"speed": 8.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d2obj"]
+size = Vector2(11.4286175, 142.8573)
+
+[node name="RhythmSystem" type="CanvasLayer" unique_id=1511935454 groups=["HitZone"]]
+script = ExtResource("1_d2obj")
+
+[node name="resultado" type="Label" parent="." unique_id=310259285]
+offset_left = 479.0
+offset_top = 598.00006
+offset_right = 609.0
+offset_bottom = 625.00006
+scale = Vector2(0.7, 0.7)
+theme_override_fonts/font = ExtResource("2_prpe0")
+
+[node name="combo-acerto" type="Label" parent="." unique_id=1099834860]
+offset_left = 571.00006
+offset_top = 599.00006
+offset_right = 619.57153
+offset_bottom = 624.8572
+scale = Vector2(0.7, 0.7)
+theme_override_fonts/font = ExtResource("2_prpe0")
+
+[node name="Track" type="Control" parent="." unique_id=1782506345]
+layout_mode = 3
+anchor_right = 0.031000001
+anchor_bottom = 0.056
+offset_left = 568.31256
+offset_top = 622.00006
+offset_right = 1084.3466
+offset_bottom = 673.10864
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.4, 0.4)
+
+[node name="Sprite2D" type="Sprite2D" parent="Track" unique_id=1355724263]
+texture_filter = 3
+position = Vector2(242.96857, 44.99973)
+scale = Vector2(1.7, 1.992)
+texture = ExtResource("2_srq03")
+
+[node name="HitZone" type="Area2D" parent="." unique_id=545162692]
+position = Vector2(667, 607)
+scale = Vector2(0.5, 0.5)
+collision_layer = 128
+collision_mask = 64
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="HitZone" unique_id=1106992007]
+modulate = Color(0.7411765, 0.047058824, 0.078431375, 1)
+texture_filter = 3
+position = Vector2(-2, 63.99997)
+scale = Vector2(0.8, 0.895)
+sprite_frames = SubResource("SpriteFrames_afua5")
+animation = &"acerto"
+frame = 4
+frame_progress = 1.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitZone" unique_id=401434992]
+position = Vector2(-4, 66)
+scale = Vector2(0.69999945, 0.69999945)
+shape = SubResource("RectangleShape2D_d2obj")
+
+[node name="FaixaNotas" type="Control" parent="."]
+clip_contents = true
+layout_mode = 0
+offset_left = 427.5
+offset_top = 600.16
+offset_right = 903.5
+offset_bottom = 679.84
+mouse_filter = 2
+
+[node name="NotesContainer" type="Node2D" parent="FaixaNotas" unique_id=1897500494]
+position = Vector2(10, 70)
+
+[node name="SpawnTimer" type="Timer" parent="." unique_id=1985749766]
+wait_time = 0.1
+
+[node name="spownNote" type="Marker2D" parent="." unique_id=1555837407]
+position = Vector2(860, 640)
+
+[connection signal="area_entered" from="HitZone" to="." method="_on_hit_zone_area_entered"]
+[connection signal="area_exited" from="HitZone" to="." method="_on_hit_zone_area_exited"]

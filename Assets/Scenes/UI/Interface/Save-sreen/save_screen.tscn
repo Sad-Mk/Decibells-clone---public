@@ -1,0 +1,548 @@
+[gd_scene format=3 uid="uid://dl184mdy6wsmb"]
+
+[ext_resource type="Script" uid="uid://c2qq18oquv7wq" path="res://Assets/Scripts/UI/save-screen/save_screen.gd" id="1_kkcj8"]
+[ext_resource type="FontFile" uid="uid://gh5qij5xspj2" path="res://Assets/Fonts/KellySlab-Regular.ttf" id="1_llvnp"]
+[ext_resource type="Texture2D" uid="uid://1x6cmmcvfv2c" path="res://Assets/Tilles/telas-interface/bgchange_game.png" id="2_6nm2b"]
+[ext_resource type="Theme" uid="uid://dym2x50h051ns" path="res://Assets/UI/Buttons/themes/button_theme.tres" id="3_0reno"]
+[ext_resource type="Texture2D" uid="uid://bq4el8nol1drg" path="res://Assets/Tilles/hud/bookmenu/livrosaveslots.png" id="3_il3ij"]
+[ext_resource type="Texture2D" uid="uid://bjqgkm8fr18py" path="res://Assets/Tilles/hud/bookmenu/spr_01_livro.png" id="4_k80am"]
+[ext_resource type="Texture2D" uid="uid://psqs5xljucdb" path="res://Assets/Tilles/hud/bookmenu/spr_02_livro.png" id="5_xb0sb"]
+[ext_resource type="Texture2D" uid="uid://b46ebud8lrar7" path="res://Assets/Tilles/hud/bookmenu/spr_03_livro.png" id="6_gl4vs"]
+[ext_resource type="Texture2D" uid="uid://jt1elxa2v5af" path="res://Assets/Tilles/hud/bookmenu/spr_04_livro.png" id="7_pqjus"]
+[ext_resource type="Texture2D" uid="uid://2r6sdg70qev4" path="res://Assets/Tilles/hud/bookmenu/spr_05_livro.png" id="8_5ypvg"]
+[ext_resource type="Theme" uid="uid://cs4fhjltkifiq" path="res://Assets/UI/Themes/save-screen/Cards/btn_navegacao.tres" id="11_il3ij"]
+[ext_resource type="Theme" uid="uid://cuqsoxpuj2314" path="res://Assets/UI/Themes/save-screen/Cards/btn_CriarSave.tres" id="11_xb0sb"]
+[ext_resource type="Theme" uid="uid://bn5ynirndm8yo" path="res://Assets/UI/Themes/save-screen/label-save-screen.tres" id="12_gl4vs"]
+[ext_resource type="FontFile" uid="uid://gmpg6hlilrrc" path="res://Assets/Fonts/Kelly_Slab/KellySlab-Regular.ttf" id="12_k80am"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_il3ij")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_5ypvg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_pqjus")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_gl4vs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_xb0sb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_k80am")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_il3ij")
+}],
+"loop": 0,
+"name": &"pageback",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_il3ij")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_k80am")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_xb0sb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_gl4vs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_pqjus")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_5ypvg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_il3ij")
+}],
+"loop": 0,
+"name": &"pagenext",
+"speed": 12.0
+}]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gl4vs"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5ypvg"]
+bg_color = Color(0.5058824, 0.1764706, 0.1764706, 0.7490196)
+
+[sub_resource type="StyleBoxFlat" id="Style_item_save"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.2, 0.15, 0.11, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="Theme" id="Theme_itens_save"]
+default_font = ExtResource("12_k80am")
+default_font_size = 14
+Button/styles/focus = SubResource("Style_item_save")
+Button/styles/hover = SubResource("Style_item_save")
+Button/styles/normal = SubResource("Style_item_save")
+Button/styles/pressed = SubResource("Style_item_save")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xb0sb"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[node name="LivroSaveMenu" type="Control" unique_id=1861979233]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_kkcj8")
+
+[node name="bg" type="TextureRect" parent="." unique_id=1611160003]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_6nm2b")
+expand_mode = 2
+
+[node name="AnimatedSprite2D_Book" type="AnimatedSprite2D" parent="." unique_id=1304272897]
+position = Vector2(-19.000002, -17.000002)
+scale = Vector2(1.03, 1.03)
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+animation = &"pageback"
+centered = false
+
+[node name="Confirmacao" type="CanvasLayer" parent="." unique_id=135473556]
+visible = false
+
+[node name="Panel-confirmacao" type="Panel" parent="Confirmacao" unique_id=169604940]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -262.625
+offset_top = -130.75
+offset_right = 262.625
+offset_bottom = 130.75
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="labels" type="Control" parent="Confirmacao/Panel-confirmacao" unique_id=615311163]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -127.75
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="msg-aviso" type="Label" parent="Confirmacao/Panel-confirmacao/labels" unique_id=680141699]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -150.0
+offset_top = 21.0
+offset_right = 150.0
+offset_bottom = 58.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("1_llvnp")
+theme_override_font_sizes/font_size = 30
+text = "Deseja excluir o save ?"
+
+[node name="texto-confirmação" type="Label" parent="Confirmacao/Panel-confirmacao/labels" unique_id=345826388]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -200.5
+offset_top = -49.0
+offset_right = 200.5
+grow_horizontal = 2
+grow_vertical = 0
+text = "\"lembrando a você que não será possivel recuperar 
+esse save após a exclusão\""
+horizontal_alignment = 1
+
+[node name="buttons" type="Control" parent="Confirmacao/Panel-confirmacao" unique_id=848633337]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -264.0
+offset_top = -82.75
+offset_right = 260.0
+offset_bottom = -2.75
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="cancelar" type="Button" parent="Confirmacao/Panel-confirmacao/buttons" unique_id=2015492632]
+layout_mode = 0
+offset_left = 272.0
+offset_right = 387.0
+offset_bottom = 40.0
+text = "Cancelar"
+
+[node name="excluir" type="Button" parent="Confirmacao/Panel-confirmacao/buttons" unique_id=714676791]
+layout_mode = 0
+offset_left = 136.0
+offset_right = 252.0
+offset_bottom = 40.0
+text = "Excluir"
+
+[node name="Msg-sucesso" type="CanvasLayer" parent="." unique_id=333754088]
+visible = false
+
+[node name="Msg-acolhedora" type="Panel" parent="Msg-sucesso" unique_id=773698904]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -366.5
+offset_top = -68.375
+offset_right = 366.5
+offset_bottom = 10.375
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="mensagem" type="Label" parent="Msg-sucesso/Msg-acolhedora" unique_id=1331191012]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_llvnp")
+theme_override_font_sizes/font_size = 26
+text = "Espaço excluido com sucesso!"
+
+[node name="timer-mensagem" type="Timer" parent="Msg-sucesso" unique_id=1194590014]
+one_shot = true
+
+[node name="voltar" type="Button" parent="." unique_id=22713829]
+layout_mode = 0
+offset_left = 985.0
+offset_top = 622.0
+offset_right = 1234.0
+offset_bottom = 710.0
+theme = ExtResource("3_0reno")
+theme_override_font_sizes/font_size = 40
+text = "Voltar"
+
+[node name="PaginaEsquerda" type="Control" parent="." unique_id=1061800414]
+anchors_preset = 0
+offset_left = 290.0
+offset_top = 108.0
+offset_right = 630.0
+offset_bottom = 534.0
+
+[node name="SlotUI_Esquerda" type="PanelContainer" parent="PaginaEsquerda" unique_id=1512760870]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 0.95300007
+offset_top = 14.0
+offset_bottom = 0.021972656
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_gl4vs")
+
+[node name="LabelTitulo" type="Label" parent="PaginaEsquerda/SlotUI_Esquerda" unique_id=1302268413]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_colors/font_color = Color(0.23921569, 0.14117648, 0.07058824, 1)
+theme_override_fonts/font = ExtResource("12_k80am")
+theme_override_font_sizes/font_size = 20
+text = "Espaço 1"
+
+[node name="ContainerSaveExistente" type="Control" parent="PaginaEsquerda/SlotUI_Esquerda" unique_id=479925796]
+texture_filter = 1
+layout_mode = 2
+
+[node name="LabelTempoDeJogo" type="Label" parent="PaginaEsquerda/SlotUI_Esquerda/ContainerSaveExistente" unique_id=2015321411]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 59.0
+offset_right = 132.0
+offset_bottom = 82.0
+theme_override_colors/font_color = Color(0.23921569, 0.14117648, 0.07058824, 1)
+theme_override_fonts/font = ExtResource("12_k80am")
+theme_override_font_sizes/font_size = 18
+text = "Tempo de jogo:"
+
+[node name="valor_tempoDeJogo" type="Label" parent="PaginaEsquerda/SlotUI_Esquerda/ContainerSaveExistente/LabelTempoDeJogo" unique_id=1569561921]
+layout_mode = 0
+offset_left = 119.0
+offset_top = 4.0
+offset_right = 159.0
+offset_bottom = 27.0
+theme_override_colors/font_color = Color(0.23921569, 0.14117648, 0.07058824, 1)
+theme_override_fonts/font = ExtResource("12_k80am")
+
+[node name="BtnContinuar" type="Button" parent="PaginaEsquerda/SlotUI_Esquerda/ContainerSaveExistente" unique_id=1983307135]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.322
+anchor_right = 0.344
+offset_left = -79.479996
+offset_top = 326.0
+offset_right = 40.039993
+offset_bottom = 357.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_5ypvg")
+text = "Jogar"
+
+[node name="BtnExcluir" type="Button" parent="PaginaEsquerda/SlotUI_Esquerda/ContainerSaveExistente" unique_id=484454986]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.322
+anchor_right = 0.345
+offset_left = 64.520004
+offset_top = 326.0
+offset_right = 183.7
+offset_bottom = 357.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_5ypvg")
+text = "Excluir
+"
+
+[node name="Melhorias" type="VBoxContainer" parent="PaginaEsquerda/SlotUI_Esquerda/ContainerSaveExistente" unique_id=1392093849]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 99.0
+offset_right = 324.0
+offset_bottom = 189.0
+theme = ExtResource("12_gl4vs")
+theme_override_constants/separation = 6
+
+[node name="NivelFolego" type="Label" parent="PaginaEsquerda/SlotUI_Esquerda/ContainerSaveExistente/Melhorias" unique_id=1608973738]
+layout_mode = 2
+text = "Nível Fôlego: 0"
+
+[node name="NivelRitmo" type="Label" parent="PaginaEsquerda/SlotUI_Esquerda/ContainerSaveExistente/Melhorias" unique_id=1281879620]
+layout_mode = 2
+text = "Nível Ritmo: 0"
+
+[node name="NivelFinesse" type="Label" parent="PaginaEsquerda/SlotUI_Esquerda/ContainerSaveExistente/Melhorias" unique_id=500700818]
+layout_mode = 2
+text = "Nível Finesse: 0"
+
+[node name="ItensComprados" type="VBoxContainer" parent="PaginaEsquerda/SlotUI_Esquerda/ContainerSaveExistente" unique_id=126037260]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 201.0
+offset_right = 324.0
+offset_bottom = 310.0
+theme = ExtResource("12_gl4vs")
+theme_override_constants/separation = 6
+
+[node name="Titulo" type="Label" parent="PaginaEsquerda/SlotUI_Esquerda/ContainerSaveExistente/ItensComprados" unique_id=1190902549]
+layout_mode = 2
+text = "Itens comprados"
+
+[node name="Vazio" type="Label" parent="PaginaEsquerda/SlotUI_Esquerda/ContainerSaveExistente/ItensComprados" unique_id=510907561]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Nenhum item comprado."
+
+[node name="Rolagem" type="ScrollContainer" parent="PaginaEsquerda/SlotUI_Esquerda/ContainerSaveExistente/ItensComprados" unique_id=1479341349]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="Grade" type="GridContainer" parent="PaginaEsquerda/SlotUI_Esquerda/ContainerSaveExistente/ItensComprados/Rolagem" unique_id=387578839]
+layout_mode = 2
+theme = SubResource("Theme_itens_save")
+theme_override_constants/h_separation = 6
+theme_override_constants/v_separation = 5
+columns = 7
+
+[node name="BtnCriarSave" type="Button" parent="PaginaEsquerda/SlotUI_Esquerda" unique_id=1075819490]
+visible = false
+layout_mode = 2
+theme = ExtResource("11_xb0sb")
+text = "Escrever nova partitura"
+
+[node name="PaginaDireita" type="Control" parent="." unique_id=1547294864]
+anchors_preset = 0
+offset_left = 649.0
+offset_top = 108.0
+offset_right = 989.0
+offset_bottom = 534.0
+
+[node name="SlotUI_Direita" type="PanelContainer" parent="PaginaDireita" unique_id=514684862]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 0.95300007
+offset_left = 11.0
+offset_top = 14.0
+offset_right = 6.0
+offset_bottom = 0.021972656
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_xb0sb")
+
+[node name="LabelTitulo" type="Label" parent="PaginaDireita/SlotUI_Direita" unique_id=2067678015]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_colors/font_color = Color(0.23921569, 0.14117648, 0.07058824, 1)
+theme_override_fonts/font = ExtResource("12_k80am")
+theme_override_font_sizes/font_size = 20
+text = "Espaço 2"
+
+[node name="ContainerSaveExistente" type="Control" parent="PaginaDireita/SlotUI_Direita" unique_id=755876859]
+texture_filter = 1
+layout_mode = 2
+
+[node name="BtnContinuar" type="Button" parent="PaginaDireita/SlotUI_Direita/ContainerSaveExistente" unique_id=217695107]
+layout_mode = 1
+offset_left = 30.000015
+offset_top = 326.0
+offset_right = 157.00002
+offset_bottom = 357.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_5ypvg")
+text = "Jogar"
+
+[node name="BtnExcluir" type="Button" parent="PaginaDireita/SlotUI_Direita/ContainerSaveExistente" unique_id=2107828724]
+layout_mode = 1
+offset_left = 174.00002
+offset_top = 326.0
+offset_right = 301.0
+offset_bottom = 357.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_5ypvg")
+text = "Excluir
+"
+
+[node name="LabelTempoDeJogo" type="Label" parent="PaginaDireita/SlotUI_Direita/ContainerSaveExistente" unique_id=156306036]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 59.0
+offset_right = 132.0
+offset_bottom = 82.0
+theme_override_colors/font_color = Color(0.23921569, 0.14117648, 0.07058824, 1)
+theme_override_fonts/font = ExtResource("12_k80am")
+theme_override_font_sizes/font_size = 18
+text = "Tempo de jogo:"
+
+[node name="valor_tempoDeJogo" type="Label" parent="PaginaDireita/SlotUI_Direita/ContainerSaveExistente/LabelTempoDeJogo" unique_id=1212701051]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 2.0
+offset_right = 160.0
+offset_bottom = 25.0
+theme_override_colors/font_color = Color(0.23921569, 0.14117648, 0.07058824, 1)
+theme_override_fonts/font = ExtResource("12_k80am")
+
+[node name="Melhorias" type="VBoxContainer" parent="PaginaDireita/SlotUI_Direita/ContainerSaveExistente" unique_id=888284862]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 99.0
+offset_right = 324.0
+offset_bottom = 189.0
+theme = ExtResource("12_gl4vs")
+theme_override_constants/separation = 6
+
+[node name="NivelFolego" type="Label" parent="PaginaDireita/SlotUI_Direita/ContainerSaveExistente/Melhorias" unique_id=1467985774]
+layout_mode = 2
+text = "Nível Fôlego: 0"
+
+[node name="NivelRitmo" type="Label" parent="PaginaDireita/SlotUI_Direita/ContainerSaveExistente/Melhorias" unique_id=165595747]
+layout_mode = 2
+text = "Nível Ritmo: 0"
+
+[node name="NivelFinesse" type="Label" parent="PaginaDireita/SlotUI_Direita/ContainerSaveExistente/Melhorias" unique_id=1366162351]
+layout_mode = 2
+text = "Nível Finesse: 0"
+
+[node name="ItensComprados" type="VBoxContainer" parent="PaginaDireita/SlotUI_Direita/ContainerSaveExistente" unique_id=589831553]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 201.0
+offset_right = 324.0
+offset_bottom = 310.0
+theme = ExtResource("12_gl4vs")
+theme_override_constants/separation = 6
+
+[node name="Titulo" type="Label" parent="PaginaDireita/SlotUI_Direita/ContainerSaveExistente/ItensComprados" unique_id=510322882]
+layout_mode = 2
+text = "Itens comprados"
+
+[node name="Vazio" type="Label" parent="PaginaDireita/SlotUI_Direita/ContainerSaveExistente/ItensComprados" unique_id=1609773106]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Nenhum item comprado."
+
+[node name="Rolagem" type="ScrollContainer" parent="PaginaDireita/SlotUI_Direita/ContainerSaveExistente/ItensComprados" unique_id=991893869]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="Grade" type="GridContainer" parent="PaginaDireita/SlotUI_Direita/ContainerSaveExistente/ItensComprados/Rolagem" unique_id=724883920]
+layout_mode = 2
+theme = SubResource("Theme_itens_save")
+theme_override_constants/h_separation = 6
+theme_override_constants/v_separation = 5
+columns = 7
+
+[node name="BtnCriarSave" type="Button" parent="PaginaDireita/SlotUI_Direita" unique_id=1132579846]
+visible = false
+layout_mode = 2
+theme = ExtResource("11_xb0sb")
+text = "Escrever nova partitura"
+
+[node name="NavNavegacao" type="HBoxContainer" parent="." unique_id=970984817]
+layout_mode = 0
+offset_left = 845.0
+offset_top = 522.0
+offset_right = 990.0
+offset_bottom = 557.0
+alignment = 1
+
+[node name="BtnPaginaAnterior" type="Button" parent="NavNavegacao" unique_id=652059212]
+layout_mode = 2
+theme = ExtResource("11_il3ij")
+text = "<"
+
+[node name="LabelPaginaAtual" type="Label" parent="NavNavegacao" unique_id=148281087]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.4, 0.23529412, 0.12156863, 1)
+theme_override_fonts/font = ExtResource("12_k80am")
+theme_override_font_sizes/font_size = 20
+text = "Páginas 1/3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BtnProximaPagina" type="Button" parent="NavNavegacao" unique_id=13374133]
+layout_mode = 2
+theme = ExtResource("11_il3ij")
+text = ">"

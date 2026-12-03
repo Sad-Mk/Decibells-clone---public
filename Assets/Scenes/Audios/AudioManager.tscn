@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://cfunegyeg7uy5"]
+
+[ext_resource type="Script" uid="uid://deaup5ladhg84" path="res://Assets/Scripts/Systems/Audio/AudioManager.gd" id="1_v4ub6"]
+[ext_resource type="AudioStream" uid="uid://kms1hwue27gc" path="res://Assets/Audio/Music/Track_menu.mp3" id="2_v4ub6"]
+
+[node name="AudioManager" type="Node" unique_id=410021021]
+script = ExtResource("1_v4ub6")
+duracao_solo_em_batidas = 1.5
+volume_solos_db = -4.0
+volume_metronomo_db = -7.0
+saida_solo_segundos = 0.05
+
+[node name="MusicPlayer" type="AudioStreamPlayer" parent="." unique_id=2036622195]
+stream = ExtResource("2_v4ub6")
+autoplay = true
+bus = &"Music"
+
+[node name="UIPlayer" type="AudioStreamPlayer" parent="." unique_id=2126420252]
+volume_db = 0.196
+max_polyphony = 10000
+bus = &"Sfx"
+
+[node name="BattleMusic" type="AudioStreamPlayer" parent="." unique_id=18772585]
+bus = &"Music"
+
+[node name="NonBattleMusic" type="AudioStreamPlayer" parent="." unique_id=249298814]
+bus = &"Music"
+
+[node name="EnemyPlayer" type="AudioStreamPlayer" parent="." unique_id=458184017]
+bus = &"Enemies"
+
+[node name="WeaponsPlayer" type="AudioStreamPlayer" parent="." unique_id=540183730]
+bus = &"Weapons"

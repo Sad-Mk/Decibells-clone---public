@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dpdpde2u0uj5s"
+path="res://.godot/imported/SFX-2 - CarcereiroWindUp2.wav-36c427a2a54d6671835e69d8887aac1a.sample"
+
+[deps]
+
+source_file="res://Assets/Audio/SFX/Enemies/Carcereiro/SFX-2 - CarcereiroWindUp2.wav"
+dest_files=["res://.godot/imported/SFX-2 - CarcereiroWindUp2.wav-36c427a2a54d6671835e69d8887aac1a.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

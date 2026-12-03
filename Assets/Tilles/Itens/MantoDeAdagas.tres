@@ -1,0 +1,22 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://b042mnbn03hsq"]
+
+[ext_resource type="Texture2D" uid="uid://cspryyuxar6mc" path="res://Assets/Tilles/Itens/MantoDeAdagas.png" id="1_mvyka"]
+[ext_resource type="Texture2D" uid="uid://dpbitlt8amvnk" path="res://Assets/Tilles/Itens/mantoFrame2.png" id="2_rkl6k"]
+[ext_resource type="Texture2D" uid="uid://cdwxm1js2lbny" path="res://Assets/Tilles/Itens/mantoFrame1.png" id="3_swcn5"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_mvyka")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_rkl6k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_swcn5")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]

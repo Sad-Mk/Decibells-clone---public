@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bjha1i3ulqret"
+path="res://.godot/imported/grande batida.wav-747d06f35ccab19c3a1b1a58a9f305a5.sample"
+
+[deps]
+
+source_file="res://Assets/Audio/SFX/Enemies/Touro/Novo/corrida/batida/grande batida.wav"
+dest_files=["res://.godot/imported/grande batida.wav-747d06f35ccab19c3a1b1a58a9f305a5.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

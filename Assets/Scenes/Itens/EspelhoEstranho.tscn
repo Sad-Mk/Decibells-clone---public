@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://dh87xds2dc6yn"]
+
+[ext_resource type="Script" uid="uid://bg7i3ekveyy4b" path="res://Assets/Scripts/Itens/EspelhoEstranho.gd" id="1_espelho"]
+[ext_resource type="Texture2D" uid="uid://cp43o7ewqenr" path="res://Assets/Tilles/Itens/EspelhoEstranho.png" id="2_c6rah"]
+
+[sub_resource type="SphereShape3D" id="Sphere_corpo"]
+radius = 0.16
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_r8qhi"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_c6rah")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="EspelhoEstranho" type="CharacterBody3D" unique_id=623749786 groups=["espelhos_itens"]]
+collision_layer = 0
+motion_mode = 1
+script = ExtResource("1_espelho")
+
+[node name="Colisao" type="CollisionShape3D" parent="." unique_id=53166793]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.65, 0)
+shape = SubResource("Sphere_corpo")
+
+[node name="Visual" type="AnimatedSprite3D" parent="." unique_id=450363193]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.65, 0)
+billboard = 1
+shaded = true
+texture_filter = 0
+sprite_frames = SubResource("SpriteFrames_r8qhi")

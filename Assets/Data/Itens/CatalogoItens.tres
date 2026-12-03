@@ -1,0 +1,168 @@
+[gd_resource type="Resource" script_class="CatalogoItens" format=3 uid="uid://bt2dloix5cqe0"]
+
+[ext_resource type="Script" uid="uid://dm6ohnc57fue8" path="res://Assets/Scripts/Loja/CatalogoItens.gd" id="1_catalogo"]
+[ext_resource type="Script" uid="uid://ck56126ytp2y5" path="res://Assets/Scripts/Loja/ItemLoja.gd" id="2_eft81"]
+[ext_resource type="Texture2D" uid="uid://br43gnv1av074" path="res://Assets/Tilles/hud/cartas/BaralhoCostasFram1.png" id="2_g062c"]
+[ext_resource type="Texture2D" uid="uid://lcglxlaxxb5" path="res://Assets/Tilles/hud/cartas/BaralhoCostasFrame2.png" id="3_jc57u"]
+[ext_resource type="Texture2D" uid="uid://cgj3lfsytba87" path="res://Assets/Tilles/hud/cartas/BaralhoCostasFrame3.png" id="4_2k0k6"]
+[ext_resource type="Texture2D" uid="uid://w5u7ntaapqhr" path="res://Assets/Tilles/hud/cartas/BaralhoFrenteFrame1.png" id="5_oq30m"]
+[ext_resource type="Texture2D" uid="uid://cucqp758fhxp6" path="res://Assets/Tilles/hud/cartas/BaralhoFrenteFrame2.png" id="6_81mv8"]
+[ext_resource type="Texture2D" uid="uid://8sf1h3e35h4w" path="res://Assets/Tilles/hud/cartas/BaralhoFrenteFrame3.png" id="7_lnd8j"]
+[ext_resource type="SpriteFrames" uid="uid://dh5ju448pptwo" path="res://Assets/Tilles/Itens/Espelho.tres" id="8_jc57u"]
+[ext_resource type="SpriteFrames" uid="uid://dspkvoo62qkyr" path="res://Assets/Tilles/Itens/Vitrola.tres" id="9_2k0k6"]
+[ext_resource type="SpriteFrames" uid="uid://d02ung4hx52kg" path="res://Assets/Tilles/Itens/VelaDourada.tres" id="10_oq30m"]
+[ext_resource type="SpriteFrames" uid="uid://b042mnbn03hsq" path="res://Assets/Tilles/Itens/MantoDeAdagas.tres" id="11_81mv8"]
+[ext_resource type="SpriteFrames" uid="uid://xacgnuguicl3" path="res://Assets/Tilles/Itens/ResinaDeBreu.tres" id="12_lnd8j"]
+[ext_resource type="SpriteFrames" uid="uid://bhnnviogdvini" path="res://Assets/Tilles/Itens/ParcheDeAltaQualidade.tres" id="13_fxb7u"]
+[ext_resource type="SpriteFrames" uid="uid://bcuhodi5o2qir" path="res://Assets/Tilles/Itens/BocalDeOuro.tres" id="14_oq30m"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_efkei"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_g062c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_jc57u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_2k0k6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_oq30m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_81mv8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_lnd8j")
+}],
+"loop": 1,
+"name": &"Baralho",
+"speed": 4.0
+}]
+
+[sub_resource type="Resource" id="Resource_l5tj1"]
+script = ExtResource("2_eft81")
+id_item = &"baralho_cartas"
+nome = "Baralho de Cartas"
+descricao = "Baralho de cartas mágico, parece poderoso"
+preco = 20
+efeitos_descricao = "Uma carta por cópia ao entrar em outra sala. Paus reduz a recarga do Dash em 0,3 s (figura: 0,5 s); Copas cura 15 HP (25 HP); Espadas soma 5 de dano (10); Ouros soma 15 pontos percentuais à chance de dinheiro (30), até 100%. Bônus até trocar de sala."
+sprite_frames = SubResource("SpriteFrames_efkei")
+animacao = &"Baralho"
+reducoes_espelho = null
+sortear_cartas_por_sala = true
+baralho_reducao_dash = 0.3
+baralho_reducao_dash_figura = 0.5
+baralho_cura = 15.0
+baralho_cura_figura = 25.0
+baralho_dano = 5.0
+baralho_dano_figura = 10.0
+baralho_chance_dinheiro_percentual = 15.0
+baralho_chance_dinheiro_figura_percentual = 30.0
+metadata/_custom_type_script = "uid://ck56126ytp2y5"
+
+[sub_resource type="Resource" id="Resource_r256s"]
+script = ExtResource("2_eft81")
+id_item = &"espelho_estranho"
+nome = "Espelho Estranho"
+descricao = "Espelho de mão prateado, bonito, mas reflete algo além de você"
+preco = 15
+efeitos_descricao = "Cria na sala um pequeno espelho que reflete seus ataques"
+sprite_frames = ExtResource("8_jc57u")
+animacao = &"Espelho"
+criar_espelhos_por_sala = true
+reducoes_espelho = PackedFloat32Array(70, 60, 50, 40, 30, 20)
+metadata/_custom_type_script = "uid://ck56126ytp2y5"
+
+[sub_resource type="Resource" id="Resource_0her8"]
+script = ExtResource("2_eft81")
+id_item = &"vitrola"
+nome = "Vitrola"
+descricao = "Uma simples e velha vitrola, não parece impressionante"
+preco = 15
+efeitos_descricao = "Cria uma Vitrola por sala: 6 de dano/s no raio do Pandeiro e atração com raio 120% maior. Resiste a 3 golpes. Cada cópia extra soma 2 de dano/s, 1 golpe de resistência e 30% nos raios. Sonata continua prioritário; chefes e mini-chefes ignoram a atração."
+sprite_frames = ExtResource("9_2k0k6")
+animacao = &"Vitrola"
+criar_vitrola_por_sala = true
+dano_vitrola_por_segundo = 6.0
+dano_vitrola_por_copia_extra = 2.0
+reducoes_espelho = null
+metadata/_custom_type_script = "uid://ck56126ytp2y5"
+
+[sub_resource type="Resource" id="Resource_5sfct"]
+script = ExtResource("2_eft81")
+id_item = &"vela_dourada"
+nome = "Vela Dourada"
+descricao = "Uma linda vela que carrega com sigo uma chama confortante"
+preco = 10
+efeitos_descricao = "Restaura 30 HP ao comprar e aumenta a cura recebida em 5% por cópia durante a partida."
+sprite_frames = ExtResource("10_oq30m")
+animacao = &"Vela"
+reducoes_espelho = null
+cura_ao_comprar = 30.0
+bonus_cura_recebida_percentual = 5.0
+metadata/_custom_type_script = "uid://ck56126ytp2y5"
+
+[sub_resource type="Resource" id="Resource_ssdvb"]
+script = ExtResource("2_eft81")
+id_item = &"manto_adagas"
+nome = "Manto de Adagas"
+descricao = "Uma versão do seu manto com adagas costuradas nele"
+preco = 10
+efeitos_descricao = "Colidir com inimigos durante o Dash causa 25 de dano. Cada cópia adicional soma 5 de dano."
+sprite_frames = ExtResource("11_81mv8")
+animacao = &"Manto"
+reducoes_espelho = null
+dano_dash = 25.0
+dano_dash_por_copia_extra = 5.0
+metadata/_custom_type_script = "uid://ck56126ytp2y5"
+
+[sub_resource type="Resource" id="Resource_5eoam"]
+script = ExtResource("2_eft81")
+id_item = &"resina_breu"
+nome = "Resina de Breu"
+descricao = "Uma resina usada para melhorar o atrito entre as cordas, parece mágico"
+preco = 15
+efeitos_descricao = "Os tiros do Violino seguem levemente o inimigo mais próximo por 0,5 s após o disparo. Cada cópia extra soma 0,2 s de perseguição. Depois, seguem reto, mantendo dano, velocidade e alcance."
+sprite_frames = ExtResource("12_lnd8j")
+animacao = &"Resina"
+reducoes_espelho = null
+duracao_perseguicao_violino = 0.5
+duracao_perseguicao_por_copia_extra = 0.2
+metadata/_custom_type_script = "uid://ck56126ytp2y5"
+
+[sub_resource type="Resource" id="Resource_pq0ed"]
+script = ExtResource("2_eft81")
+id_item = &"parche_alta_qualidade"
+nome = "Parche de Alta Qualidade"
+descricao = "Uma parche muito boa, parece uma boa ideia trocar a parche do seu tambor com essa"
+preco = 15
+efeitos_descricao = "O Pandeiro repete a onda após 0,15 s, com 30% menos dano. Cada cópia extra reduz a penalidade em 6 pontos percentuais, até 100% do dano original. Sem custo extra de fôlego."
+sprite_frames = ExtResource("13_fxb7u")
+animacao = &"Parche"
+reducoes_espelho = null
+repetir_onda_pandeiro = true
+metadata/_custom_type_script = "uid://ck56126ytp2y5"
+
+[sub_resource type="Resource" id="Resource_ghkkd"]
+script = ExtResource("2_eft81")
+id_item = &"bocal_ouro"
+nome = "Bocal de Ouro"
+descricao = "Um bocal feito inteiramente de ouro, você ficaria inspirado o usando ao invés do bocal de latão atual"
+preco = 15
+efeitos_descricao = "O Trompete empurra 0,5 unidades e aplica 15% de lentidão por 0,3 s. Cada cópia adicional soma 0,1 de recuo e 5 pontos percentuais de lentidão. Chefes são imunes e mini-chefes recebem metade da intensidade."
+sprite_frames = ExtResource("14_oq30m")
+animacao = &"Bocal"
+reducoes_espelho = null
+recuo_trompete = 0.5
+recuo_trompete_por_copia_extra = 0.1
+lentidao_trompete_percentual = 15.0
+lentidao_trompete_por_copia_extra_percentual = 5.0
+duracao_lentidao_trompete = 0.3
+metadata/_custom_type_script = "uid://ck56126ytp2y5"
+
+[resource]
+script = ExtResource("1_catalogo")
+itens = Array[ExtResource("2_eft81")]([SubResource("Resource_l5tj1"), SubResource("Resource_r256s"), SubResource("Resource_0her8"), SubResource("Resource_5sfct"), SubResource("Resource_ssdvb"), SubResource("Resource_5eoam"), SubResource("Resource_pq0ed"), SubResource("Resource_ghkkd")])

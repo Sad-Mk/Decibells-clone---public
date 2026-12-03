@@ -1,0 +1,95 @@
+[gd_scene format=3 uid="uid://ckb2idqy1dn28"]
+
+[ext_resource type="Script" uid="uid://bclhs6obs6lrr" path="res://Assets/Scripts/Enemies/3D/fantasma/fantasma3d-geral.gd" id="1_48302"]
+[ext_resource type="PackedScene" uid="uid://d07lwp2p246dx" path="res://Assets/Models/Characters/Enemies/Fantasma/fantas ma.glb" id="1_oe52r"]
+[ext_resource type="Script" uid="uid://bhvilhcgdmfr5" path="res://Assets/Scripts/Enemies/3D/enemy_ai.gd" id="3_gvv4f"]
+[ext_resource type="Script" uid="uid://gjwvx8ihaslk" path="res://Assets/Scripts/Systems/Progreção/RecompensaInimigo.gd" id="4_8jhkg"]
+[ext_resource type="Script" path="res://Assets/Scripts/Enemies/3D/enemy_hit_feedback.gd" id="7_hit_feedback"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_2tpnx"]
+height = 1.6065063
+radius = 0.2705078
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_48302"]
+height = 1.6114502
+radius = 0.30908203
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nblgq"]
+size = Vector3(1.1522217, 0.7679291, 0.7821045)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_g4v7s"]
+height = 0.24523926
+radius = 2.4111328
+
+[node name="FantasmaAsma" type="CharacterBody3D" unique_id=424944324 groups=["inimigos"]]
+transform = Transform3D(-2.6226834e-08, 0, -0.6, 0, 0.6, 0, 0.6, 0, -2.6226834e-08, 0, 0, 0)
+script = ExtResource("1_48302")
+alcance_extra_avanco = 0.2
+distancia_extra_contorno = 0.3
+chance_ataque_contorno = 0.5
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1549793736]
+transform = Transform3D(0.99999976, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, -0.05218321, 0.89546275, 0.006659378)
+shape = SubResource("CylinderShape3D_2tpnx")
+
+[node name="Model" type="Node3D" parent="." unique_id=1571346302]
+
+[node name="fantas ma" parent="Model" unique_id=228263562 instance=ExtResource("1_oe52r")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.51559865, 0.03198348, 0)
+
+[node name="Skeleton3D" parent="Model/fantas ma/Armature" parent_id_path=PackedInt32Array(228263562, 1193864760) index="0" unique_id=2093481597]
+bones/0/rotation = Quaternion(-2.9802326e-08, 1.1920928e-07, -2.1175821e-22, 1)
+bones/1/rotation = Quaternion(-3.5527137e-15, -1.19209275e-07, 1.5146129e-28, 1)
+bones/1/scale = Vector3(1, 1, 1)
+bones/2/rotation = Quaternion(-3.5527137e-15, -1.19209275e-07, 1.5146129e-28, 1)
+bones/5/rotation = Quaternion(1, 1.2705486e-21, 3.1391647e-07, 3.552719e-15)
+bones/6/rotation = Quaternion(0.7071068, 0.7071068, 3.479995e-07, -1.3767878e-07)
+bones/8/rotation = Quaternion(1, 0, 7.5497894e-08, 3.5527126e-15)
+bones/9/rotation = Quaternion(0.7071068, 0.7071068, 1.5828996e-07, -5.338508e-08)
+
+[node name="Hurtbox" type="Area3D" parent="." unique_id=1793408055]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Hurtbox" unique_id=1120357301]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8893008, 0)
+shape = SubResource("CylinderShape3D_48302")
+
+[node name="Hitbox" type="Area3D" parent="." unique_id=1119329546]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Hitbox" unique_id=1401505911]
+transform = Transform3D(0.99999976, 0, 1.314504e-13, 0, 0.99999976, 0, -1.314504e-13, 0, 0.99999976, 0.773831, 0.5840395, -0.024963377)
+shape = SubResource("BoxShape3D_nblgq")
+
+[node name="DetectionArea" type="Area3D" parent="." unique_id=1624425739]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DetectionArea" unique_id=1937503005]
+transform = Transform3D(0.99999976, 0, 2.8066438e-13, 0, 0.99999976, 0, -2.8066438e-13, 0, 0.99999976, 0, 0.117602445, 0)
+shape = SubResource("CylinderShape3D_g4v7s")
+
+[node name="RayCast3D" type="RayCast3D" parent="." unique_id=1924060999]
+transform = Transform3D(0.99999976, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, 0.22376525, 1.3952088, 0)
+target_position = Vector3(1, 0, 0)
+
+[node name="TimerAttack" type="Timer" parent="." unique_id=2109391250]
+
+[node name="TimerInvulnerability" type="Timer" parent="." unique_id=654393978]
+wait_time = 0.1
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=736893661]
+path_desired_distance = 0.5
+
+[node name="EnemyAI" type="Node3D" parent="." unique_id=1054368178]
+script = ExtResource("3_gvv4f")
+
+[node name="RecompensaInimigo" type="Node" parent="." unique_id=1041745866]
+script = ExtResource("4_8jhkg")
+dinheiro_maximo = 1
+xp_concedido = 10
+
+[node name="ImpactoVisual" type="Node" parent="."]
+script = ExtResource("7_hit_feedback")
+
+[connection signal="body_entered" from="DetectionArea" to="." method="_on_detection_area_body_entered"]
+[connection signal="body_exited" from="DetectionArea" to="." method="_on_detection_area_body_exited"]
+[connection signal="timeout" from="TimerAttack" to="." method="_on_timer_attack_timeout"]
+
+[editable path="Model/fantas ma"]

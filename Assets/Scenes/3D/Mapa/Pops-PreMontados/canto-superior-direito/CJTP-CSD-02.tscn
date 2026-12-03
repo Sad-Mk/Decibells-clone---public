@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://c4alineckr05o"]
+
+[ext_resource type="PackedScene" uid="uid://u1y86fvyotkx" path="res://Assets/Scenes/3D/Props/prop-salas/prop_caixa.tscn" id="1_uvesa"]
+[ext_resource type="PackedScene" uid="uid://dug3w7qos1ej1" path="res://Assets/Scenes/3D/Props/prop-salas/prop_correnteQuebrada.tscn" id="2_h65wo"]
+[ext_resource type="PackedScene" uid="uid://cuqk6wqe5hkep" path="res://Assets/Scenes/3D/Props/prop-salas/prop_balde.tscn" id="3_vv7ql"]
+[ext_resource type="PackedScene" uid="uid://7f7w2yixsw7b" path="res://Assets/Scenes/3D/Props/prop-salas/prop_corrente.tscn" id="4_6ob0j"]
+[ext_resource type="PackedScene" uid="uid://dqxhx3mqukom5" path="res://Assets/Scenes/3D/Props/prop-carcereiro/prop_barril.tscn" id="5_acj25"]
+[ext_resource type="PackedScene" uid="uid://dhmo2dllkoyqb" path="res://Assets/Scenes/3D/Props/prop-salas/prop_lanterna.tscn" id="6_pujtl"]
+[ext_resource type="PackedScene" uid="uid://g76e4o482gbt" path="res://Assets/Scenes/3D/Props/prop-carcereiro/prop_pino.tscn" id="7_25s6y"]
+
+[node name="CJTP-CSD-02" type="Node3D" unique_id=1369608281]
+
+[node name="PropCaixa" parent="." unique_id=2141107993 instance=ExtResource("1_uvesa")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6283407, 0, 0.36653185)
+
+[node name="prop_correnteQuebrada" parent="." unique_id=2090696226 instance=ExtResource("2_h65wo")]
+transform = Transform3D(0.72779655, 0, 0.6857931, 0, 1, 0, -0.6857931, 0, 0.72779655, 1.4413233, 0, 1.2562405)
+
+[node name="prop_balde" parent="." unique_id=1615182640 instance=ExtResource("3_vv7ql")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6189733, 1.1480834, 0.6513598)
+
+[node name="prop_corrente" parent="." unique_id=1218055737 instance=ExtResource("4_6ob0j")]
+transform = Transform3D(0.99575084, 0, -0.092088506, 0, 1, 0, 0.092088506, 0, 0.99575084, 0.6675668, 0, 0.85888577)
+
+[node name="prop_barril" parent="." unique_id=1462482013 instance=ExtResource("5_acj25")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6571283, 0, 0.5650474)
+
+[node name="Prop-Lanterna" parent="." unique_id=391731555 instance=ExtResource("6_pujtl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8754144, 0.56542206, 0.35929883)
+
+[node name="Prop-Lanterna2" parent="." unique_id=790897847 instance=ExtResource("6_pujtl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.19366786, 0.56542206, 0.12023562)
+
+[node name="prop_pino" parent="." unique_id=715014701 instance=ExtResource("7_25s6y")]
+transform = Transform3D(0.8443279, 0, -0.5358268, 0, 1, 0, 0.5358268, 0, 0.8443279, 0.28116313, 0.5510104, 0.5353245)
+
+[node name="prop_pino2" parent="." unique_id=94793100 instance=ExtResource("7_25s6y")]
+transform = Transform3D(-0.79547346, 0, 0.6059884, 0, 1, 0, -0.6059884, 0, -0.79547346, 0.7389997, 0.5510104, 0.29243886)
+
+[node name="prop_pino3" parent="." unique_id=1602969 instance=ExtResource("7_25s6y")]
+transform = Transform3D(0.8443279, 0, -0.5358268, 0, 1, 0, 0.5358268, 0, 0.8443279, 0.5459528, 0.55101025, 0.54739904)

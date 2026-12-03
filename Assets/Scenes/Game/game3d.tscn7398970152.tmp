@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://15jgrgybgs6a"]
+
+[ext_resource type="PackedScene" uid="uid://bq3xlvjkokrxn" path="res://Assets/Scenes/map/word3Dmap.tscn" id="1_a7sbn"]
+[ext_resource type="PackedScene" uid="uid://cswwystptkjd3" path="res://Assets/Scenes/Player/Sonata-Player3d.tscn" id="2_tgmnc"]
+[ext_resource type="Texture2D" uid="uid://74tnypmt1c4r" path="res://Assets/Tilles/Testes/telas/giygasoutravez.webp" id="4_tgmnc"]
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_e0675"]
+panorama = ExtResource("4_tgmnc")
+
+[sub_resource type="Sky" id="Sky_g24ns"]
+sky_material = SubResource("PanoramaSkyMaterial_e0675")
+
+[sub_resource type="Environment" id="Environment_no5bj"]
+background_mode = 2
+sky = SubResource("Sky_g24ns")
+sky_rotation = Vector3(0, 1.5707964, -0.7853982)
+
+[node name="Game3d" type="Node3D" unique_id=998916708]
+
+[node name="Word3Dmap" parent="." unique_id=495370034 instance=ExtResource("1_a7sbn")]
+player_scene = ExtResource("2_tgmnc")
+room_count = 25
+room_size = Vector3(1, 0, 1)
+room_spacing = Vector3(7, 0, 7)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=490061814]
+environment = SubResource("Environment_no5bj")

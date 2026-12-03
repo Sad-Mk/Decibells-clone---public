@@ -1,0 +1,8 @@
+[gd_resource type="Theme" format=3 uid="uid://cfjdkoq5wfd11"]
+
+[ext_resource type="FontFile" uid="uid://bol2d2x6bw52r" path="res://Assets/Fonts/Cinzel/static/Cinzel-Bold.ttf" id="1_x2s50"]
+
+[resource]
+Label/colors/font_color = Color(1, 0.96862745, 0.7176471, 1)
+Label/font_sizes/font_size = 150
+Label/fonts/font = ExtResource("1_x2s50")

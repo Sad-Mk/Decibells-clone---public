@@ -1,0 +1,119 @@
+[gd_scene format=3 uid="uid://dhcwf281cosew"]
+
+[ext_resource type="Script" uid="uid://c4p7i5qjs1hnl" path="res://Assets/Scripts/UI/Tela-Inicial/tela-inicial.gd" id="1_h06qr"]
+[ext_resource type="Texture2D" uid="uid://idacs8gyuo6n" path="res://Assets/Tilles/telas-interface/tela_hipotetica_deciballs.png" id="2_b1kpj"]
+[ext_resource type="Theme" uid="uid://dym2x50h051ns" path="res://Assets/UI/Buttons/themes/button_theme.tres" id="3_4gla3"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_upv6c"]
+load_path = "res://.godot/imported/Decibells_logo.png-1d45de8aca13ac47706a09567d341610.ctex"
+
+[node name="initial-screen" type="Control" unique_id=62231062]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_h06qr")
+
+[node name="bg" type="TextureRect" parent="." unique_id=225440532]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_b1kpj")
+expand_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=69207792]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxC_logo" type="VBoxContainer" parent="MarginContainer" unique_id=1471828603]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+layout_direction = 3
+
+[node name="game_logo" type="TextureRect" parent="MarginContainer/VBoxC_logo" unique_id=1121537055]
+custom_minimum_size = Vector2(600, 260)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+size_flags_stretch_ratio = 0.0
+texture = SubResource("CompressedTexture2D_upv6c")
+expand_mode = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=1064786489]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+size_flags_stretch_ratio = 0.0
+layout_direction = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/HBoxContainer" unique_id=2028182779]
+layout_mode = 2
+theme_override_constants/margin_right = 60
+theme_override_constants/margin_bottom = 30
+
+[node name="VBoxC_buttons" type="VBoxContainer" parent="MarginContainer/HBoxContainer/MarginContainer" unique_id=65773870]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 8
+layout_direction = 3
+
+[node name="play" type="Button" parent="MarginContainer/HBoxContainer/MarginContainer/VBoxC_buttons" unique_id=289760315]
+custom_minimum_size = Vector2(120, 0)
+layout_mode = 2
+theme = ExtResource("3_4gla3")
+text = "Jogar
+
+"
+flat = true
+alignment = 2
+
+[node name="option" type="Button" parent="MarginContainer/HBoxContainer/MarginContainer/VBoxC_buttons" unique_id=928393008]
+custom_minimum_size = Vector2(120, 0)
+layout_mode = 2
+theme = ExtResource("3_4gla3")
+text = "Opções"
+flat = true
+alignment = 2
+
+[node name="quit" type="Button" parent="MarginContainer/HBoxContainer/MarginContainer/VBoxC_buttons" unique_id=275071432]
+custom_minimum_size = Vector2(120, 0)
+layout_mode = 2
+theme = ExtResource("3_4gla3")
+text = "Sair"
+flat = true
+alignment = 2
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=334491764]
+
+[node name="FlashRect" type="ColorRect" parent="CanvasLayer" unique_id=672948243]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[connection signal="mouse_entered" from="MarginContainer/HBoxContainer/MarginContainer/VBoxC_buttons/play" to="." method="_on_play_mouse_entered"]
+[connection signal="pressed" from="MarginContainer/HBoxContainer/MarginContainer/VBoxC_buttons/play" to="." method="_on_play_pressed"]
+[connection signal="mouse_entered" from="MarginContainer/HBoxContainer/MarginContainer/VBoxC_buttons/option" to="." method="_on_option_mouse_entered"]
+[connection signal="pressed" from="MarginContainer/HBoxContainer/MarginContainer/VBoxC_buttons/option" to="." method="_on_option_pressed"]
+[connection signal="mouse_entered" from="MarginContainer/HBoxContainer/MarginContainer/VBoxC_buttons/quit" to="." method="_on_quit_mouse_entered"]
+[connection signal="pressed" from="MarginContainer/HBoxContainer/MarginContainer/VBoxC_buttons/quit" to="." method="_on_quit_pressed"]

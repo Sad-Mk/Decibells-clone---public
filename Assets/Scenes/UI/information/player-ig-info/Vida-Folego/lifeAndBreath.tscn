@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://bq1q4a45pmaum"]
+
+[ext_resource type="PackedScene" uid="uid://8ikfe34tk6x" path="res://Assets/Scenes/UI/information/player-ig-info/Vida-Folego/BreathBar.tscn" id="1_6jpxm"]
+[ext_resource type="PackedScene" uid="uid://ce63umslldktn" path="res://Assets/Scenes/UI/information/player-ig-info/Vida-Folego/LifeBar.tscn" id="2_41t8d"]
+[ext_resource type="Texture2D" uid="uid://dc1t251824ngn" path="res://Assets/Tilles/hud/new-hud-sprites-2/Hdamage.png" id="6_xh448"]
+[ext_resource type="Texture2D" uid="uid://d4blw8nx54cn6" path="res://Assets/Tilles/hud/new-hud-sprites-2/HealthandBreathFrame.png" id="8_d0npu"]
+[ext_resource type="PackedScene" path="res://Assets/Scenes/UI/hud/CartasHUD.tscn" id="9_cartas"]
+
+[node name="LifeAndBreath" type="CanvasLayer" unique_id=1839166477]
+scale = Vector2(0.5, 0.5)
+transform = Transform2D(0.5, 0, 0, 0.5, 0, 0)
+metadata/_edit_horizontal_guides_ = [181.0]
+metadata/_edit_vertical_guides_ = [672.0, 736.0]
+
+[node name="BreathBar" parent="." unique_id=704342639 instance=ExtResource("1_6jpxm")]
+texture_filter = 3
+offset_left = 2.0
+offset_top = 22.0
+offset_right = 2.0
+offset_bottom = 22.0
+
+[node name="barra-folego-1" parent="BreathBar" index="0" unique_id=1137666974]
+texture_filter = 3
+offset_left = 84.0
+offset_top = -2.0
+offset_right = 686.0
+offset_bottom = 144.0
+
+[node name="barra-folego-2" parent="BreathBar" index="1" unique_id=1790590266]
+texture_filter = 3
+offset_left = 83.99999
+offset_top = -1.9999999
+offset_right = 944.0
+offset_bottom = 208.07193
+scale = Vector2(0.7, 0.695)
+
+[node name="LifeBar" parent="BreathBar" unique_id=218179354 instance=ExtResource("2_41t8d")]
+layout_mode = 0
+scale = Vector2(0.5, 0.5)
+
+[node name="TextureProgressBar-1" parent="BreathBar/LifeBar" index="0" unique_id=1216459423]
+layout_mode = 1
+offset_left = 168.00002
+offset_top = 3.9999962
+offset_right = 628.6897
+offset_bottom = 102.611115
+scale = Vector2(2.9, 2.88)
+texture_under = ExtResource("6_xh448")
+
+[node name="TextureProgressBar-2" parent="BreathBar/LifeBar" index="1" unique_id=591489237]
+offset_left = 168.0
+offset_top = 0.0
+offset_right = 628.6897
+offset_bottom = 101.38889
+scale = Vector2(2.9, 2.88)
+value = 50.0
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=871650346]
+top_level = true
+texture_filter = 3
+position = Vector2(404, 95.00001)
+scale = Vector2(2, 2)
+texture = ExtResource("8_d0npu")
+
+[node name="CartasHUD" parent="." instance=ExtResource("9_cartas")]
+offset_left = 24.0
+offset_top = 184.0
+offset_right = 404.0
+offset_bottom = 244.0
+scale = Vector2(2, 2)
+
+[editable path="BreathBar"]
+[editable path="BreathBar/LifeBar"]

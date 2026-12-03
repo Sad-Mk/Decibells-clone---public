@@ -1,0 +1,141 @@
+[gd_scene format=3 uid="uid://bte7vr3owje6e"]
+
+[ext_resource type="Script" uid="uid://ds6gjmm18stlg" path="res://Assets/Scripts/UI/Hud/TutorialInicio.gd" id="1_tutorial"]
+[ext_resource type="FontFile" uid="uid://gh5qij5xspj2" path="res://Assets/Fonts/KellySlab-Regular.ttf" id="2_font"]
+
+[sub_resource type="StyleBoxFlat" id="StylePanel"]
+bg_color = Color(0.19, 0.045, 0.065, 0.94)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.71, 0.48, 0.34, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[node name="TutorialInicio" type="CanvasLayer" unique_id=1739690546]
+process_mode = 3
+layer = 100
+visible = false
+script = ExtResource("1_tutorial")
+
+[node name="Tela" type="Control" parent="." unique_id=2091271779 groups=["cursor_menu"]]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Escurecer" type="ColorRect" parent="Tela" unique_id=1942343102]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.48)
+
+[node name="Painel" type="PanelContainer" parent="Tela" unique_id=692618522]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -560.0
+offset_top = -310.0
+offset_right = 560.0
+offset_bottom = 310.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StylePanel")
+
+[node name="Margem" type="MarginContainer" parent="Tela/Painel" unique_id=746138080]
+layout_mode = 2
+theme_override_constants/margin_left = 26
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 26
+theme_override_constants/margin_bottom = 20
+
+[node name="Coluna" type="VBoxContainer" parent="Tela/Painel/Margem" unique_id=1339828752]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Titulo" type="Label" parent="Tela/Painel/Margem/Coluna" unique_id=2133157561]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 37
+text = "Bem-vindo ao DeciBells"
+horizontal_alignment = 1
+
+[node name="Subtitulo" type="Label" parent="Tela/Painel/Margem/Coluna" unique_id=1873144222]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 21
+text = "Domine o ritmo, explore as salas e enfrente os inimigos."
+horizontal_alignment = 1
+
+[node name="Texto" type="HBoxContainer" parent="Tela/Painel/Margem/Coluna" unique_id=1592120795]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 24
+
+[node name="Controles" type="RichTextLabel" parent="Tela/Painel/Margem/Coluna/Texto" unique_id=1520810706]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("2_font")
+theme_override_fonts/bold_font = ExtResource("2_font")
+theme_override_font_sizes/normal_font_size = 20
+theme_override_font_sizes/bold_font_size = 20
+bbcode_enabled = true
+scroll_active = false
+
+[node name="Separador" type="VSeparator" parent="Tela/Painel/Margem/Coluna/Texto" unique_id=669585702]
+layout_mode = 2
+
+[node name="HUD" type="RichTextLabel" parent="Tela/Painel/Margem/Coluna/Texto" unique_id=1220644274]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("2_font")
+theme_override_fonts/bold_font = ExtResource("2_font")
+theme_override_font_sizes/normal_font_size = 20
+theme_override_font_sizes/bold_font_size = 20
+bbcode_enabled = true
+scroll_active = false
+
+[node name="ImagemTutorial" type="TextureRect" parent="Tela/Painel/Margem/Coluna" unique_id=323724535]
+visible = false
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Rodape" type="HBoxContainer" parent="Tela/Painel/Margem/Coluna" unique_id=183002808]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Dica" type="Label" parent="Tela/Painel/Margem/Coluna/Rodape" unique_id=983121998]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 18
+text = "Desative este tutorial em Configurações > Acessibilidade."
+
+[node name="Continuar" type="Button" parent="Tela/Painel/Margem/Coluna/Rodape" unique_id=1398561480]
+custom_minimum_size = Vector2(230, 46)
+layout_mode = 2
+focus_neighbor_left = NodePath(".")
+focus_neighbor_top = NodePath(".")
+focus_neighbor_right = NodePath(".")
+focus_neighbor_bottom = NodePath(".")
+focus_next = NodePath(".")
+focus_previous = NodePath(".")
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 23
+text = "Começar"

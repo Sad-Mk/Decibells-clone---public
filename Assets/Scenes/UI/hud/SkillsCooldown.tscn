@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://dyr82ce356748"]
+
+[ext_resource type="Script" uid="uid://caaaekkvdqr3u" path="res://Assets/Scripts/UI/Hud/skill-cooldown/skills_cooldown.gd" id="1_qwtn4"]
+[ext_resource type="Texture2D" uid="uid://drt0fgq0rsg5i" path="res://Assets/Tilles/Testes/skills/dash-test-icon.png" id="2_gjpfy"]
+[ext_resource type="FontFile" uid="uid://gmpg6hlilrrc" path="res://Assets/Fonts/Kelly_Slab/KellySlab-Regular.ttf" id="3_s4k6a"]
+
+[node name="SkillsCooldown" type="CanvasLayer" unique_id=1856584463]
+script = ExtResource("1_qwtn4")
+
+[node name="Control" type="Control" parent="." unique_id=121006462]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Control" unique_id=838077783]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="dash_icon" type="TextureRect" parent="Control/HBoxContainer" unique_id=1643517147]
+texture_filter = 1
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+texture = ExtResource("2_gjpfy")
+expand_mode = 2
+stretch_mode = 4
+
+[node name="tempo_recarga" type="Label" parent="Control/HBoxContainer/dash_icon" unique_id=1685225061]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 48.0
+offset_right = 45.0
+offset_bottom = 71.0
+theme_override_fonts/font = ExtResource("3_s4k6a")
+horizontal_alignment = 1

@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://g76e4o482gbt"]
+
+[ext_resource type="PackedScene" uid="uid://c7rux50lmuop3" path="res://Assets/Models/Props/carcereiro-props/Pino.glb" id="1_62hp1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fmcaq"]
+size = Vector3(0.1227293, 0.047361135, 0.2534685)
+
+[node name="prop_pino" type="Node3D" unique_id=715014701]
+
+[node name="model" type="Node3D" parent="." unique_id=1693109656]
+
+[node name="Pino2" parent="model" unique_id=384515742 instance=ExtResource("1_62hp1")]
+
+[node name="Pino" parent="model/Pino2" index="0" unique_id=1535290558]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.16, -1.45, 0.35)
+
+[node name="colisao" type="StaticBody3D" parent="." unique_id=1887843474]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="colisao" unique_id=1856381958]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06488848, 0.025797725, -0.12835646)
+shape = SubResource("BoxShape3D_fmcaq")
+
+[editable path="model/Pino2"]

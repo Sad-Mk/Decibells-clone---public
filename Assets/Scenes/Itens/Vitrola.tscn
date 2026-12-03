@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://druk3rql70jey"]
+
+[ext_resource type="Script" uid="uid://b6j17elnvxium" path="res://Assets/Scripts/Itens/Vitrola.gd" id="1_vitrola"]
+[ext_resource type="Texture2D" uid="uid://63ea26xdx044" path="res://Assets/Tilles/Itens/Vitrola.png" id="2_bkap2"]
+[ext_resource type="PackedScene" path="res://Assets/Scenes/Itens/EfeitosVitrola.tscn" id="2_efeitos"]
+
+[sub_resource type="CylinderShape3D" id="Corpo_vitrola"]
+height = 1.2
+radius = 0.3
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_a657r"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_bkap2")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Vitrola" type="CharacterBody3D" unique_id=1545526402 groups=["vitrolas_itens"]]
+script = ExtResource("1_vitrola")
+
+[node name="Colisao" type="CollisionShape3D" parent="." unique_id=1265588039]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.62, 0)
+shape = SubResource("Corpo_vitrola")
+
+[node name="Visual" type="AnimatedSprite3D" parent="." unique_id=201277438]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0)
+billboard = 1
+shaded = true
+texture_filter = 0
+sprite_frames = SubResource("SpriteFrames_a657r")
+
+[node name="Musica" type="AudioStreamPlayer3D" parent="." unique_id=1987485838]
+volume_db = -24.0
+unit_size = 4.0
+max_distance = 20.0
+bus = &"Music"
+
+[node name="Efeitos" parent="." unique_id=794402774 instance=ExtResource("2_efeitos")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025, 0)

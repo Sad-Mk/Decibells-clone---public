@@ -1,0 +1,440 @@
+[gd_scene format=3 uid="uid://cgy0paihds67h"]
+
+[ext_resource type="Script" uid="uid://dtlo0msa5400k" path="res://Assets/Scripts/UI/Creditos/creditos.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://bbuw2h1ip6p07" path="res://Assets/Tilles/telas-interface/Creditos.png" id="3_1fyxk"]
+[ext_resource type="Theme" uid="uid://dym2x50h051ns" path="res://Assets/UI/Buttons/themes/button_theme.tres" id="4_tema"]
+[ext_resource type="FontFile" uid="uid://w55t6327jvax" path="res://Assets/Fonts/Cinzel/static/Cinzel-SemiBold.ttf" id="5_titulo"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_titulo"]
+font = ExtResource("5_titulo")
+font_size = 42
+font_color = Color(1, 0.8, 0.52, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_categoria"]
+font = ExtResource("5_titulo")
+font_size = 30
+font_color = Color(1, 0.8, 0.52, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_funcao"]
+font_size = 26
+font_color = Color(0.98, 0.85, 0.66, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_nomes"]
+line_spacing = 8.0
+font_size = 24
+font_color = Color(1, 0.95, 0.88, 1)
+
+[sub_resource type="Gradient" id="Gradient_borda"]
+colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_borda"]
+gradient = SubResource("Gradient_borda")
+width = 8
+height = 64
+fill_from = Vector2(0, 0)
+fill_to = Vector2(0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_botao"]
+bg_color = Color(0.1, 0.025, 0.035, 0.94)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.8, 0.56, 0.34, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_left = 6
+corner_radius_bottom_right = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hover"]
+bg_color = Color(0.25, 0.06, 0.08, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 0.8, 0.52, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_left = 6
+corner_radius_bottom_right = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_foco"]
+bg_color = Color(0, 0, 0, 0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.8, 0.52, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_left = 6
+corner_radius_bottom_right = 6
+
+[node name="Creditos" type="Control" unique_id=405053698]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("4_tema")
+script = ExtResource("1_script")
+
+[node name="Fundo" type="TextureRect" parent="." unique_id=1631205060]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3_1fyxk")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="MascaraMensagem" type="Polygon2D" parent="."]
+unique_name_in_owner = true
+scale = Vector2(0.6666667, 0.6666667)
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(155, 330, 1765, 330, 1765, 680, 1390, 680, 1320, 810, 1040, 810, 1025, 829, 935, 829, 920, 810, 640, 810, 570, 680, 155, 680)
+
+[node name="JanelaCreditos" type="Control" parent="."]
+unique_name_in_owner = true
+clip_contents = true
+layout_mode = 0
+offset_left = 240.0
+offset_top = 223.33333
+offset_right = 1040.0
+offset_bottom = 490.0
+mouse_filter = 2
+
+[node name="Conteudo" type="VBoxContainer" parent="JanelaCreditos" unique_id=1152406063]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 800.0
+mouse_filter = 2
+theme_override_constants/separation = 64
+
+[node name="Abertura" type="VBoxContainer" parent="JanelaCreditos/Conteudo"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 12
+
+[node name="Jogo" type="Label" parent="JanelaCreditos/Conteudo/Abertura"]
+layout_mode = 2
+mouse_filter = 2
+text = "DeciBells"
+label_settings = SubResource("LabelSettings_titulo")
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Titulo" type="Label" parent="JanelaCreditos/Conteudo/Abertura"]
+layout_mode = 2
+mouse_filter = 2
+text = "Créditos"
+label_settings = SubResource("LabelSettings_funcao")
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Desenvolvimento" type="VBoxContainer" parent="JanelaCreditos/Conteudo"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 36
+
+[node name="Titulo" type="Label" parent="JanelaCreditos/Conteudo/Desenvolvimento"]
+layout_mode = 2
+mouse_filter = 2
+text = "Equipe de Desenvolvimento"
+label_settings = SubResource("LabelSettings_categoria")
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Direcao_GameDesign" type="VBoxContainer" parent="JanelaCreditos/Conteudo/Desenvolvimento"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 10
+
+[node name="Funcao" type="Label" parent="JanelaCreditos/Conteudo/Desenvolvimento/Direcao_GameDesign"]
+layout_mode = 2
+mouse_filter = 2
+text = "Direção / Game Design"
+label_settings = SubResource("LabelSettings_funcao")
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Nomes" type="Label" parent="JanelaCreditos/Conteudo/Desenvolvimento/Direcao_GameDesign"]
+layout_mode = 2
+mouse_filter = 2
+text = "Caio Gomes dos Santos Lopes
+Gabriel Aparecido de Almeida
+Gabriel Henrique Paschoali
+Gabriel Tavares Mendonça
+Halley Santos Luz"
+label_settings = SubResource("LabelSettings_nomes")
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Programacao" type="VBoxContainer" parent="JanelaCreditos/Conteudo/Desenvolvimento"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 10
+
+[node name="Funcao" type="Label" parent="JanelaCreditos/Conteudo/Desenvolvimento/Programacao"]
+layout_mode = 2
+mouse_filter = 2
+text = "Programação"
+label_settings = SubResource("LabelSettings_funcao")
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Nomes" type="Label" parent="JanelaCreditos/Conteudo/Desenvolvimento/Programacao"]
+layout_mode = 2
+mouse_filter = 2
+text = "Gabriel Henrique Paschoali
+Halley Santos Luz"
+label_settings = SubResource("LabelSettings_nomes")
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Arte_Animacao" type="VBoxContainer" parent="JanelaCreditos/Conteudo/Desenvolvimento"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 10
+
+[node name="Funcao" type="Label" parent="JanelaCreditos/Conteudo/Desenvolvimento/Arte_Animacao"]
+layout_mode = 2
+mouse_filter = 2
+text = "Arte e Animação"
+label_settings = SubResource("LabelSettings_funcao")
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Nomes" type="Label" parent="JanelaCreditos/Conteudo/Desenvolvimento/Arte_Animacao"]
+layout_mode = 2
+mouse_filter = 2
+text = "Caio Gomes dos Santos Lopes
+Gabriel Aparecido de Almeida
+Gabriel Tavares Mendonça"
+label_settings = SubResource("LabelSettings_nomes")
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Audio_Musica" type="VBoxContainer" parent="JanelaCreditos/Conteudo/Desenvolvimento"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 10
+
+[node name="Funcao" type="Label" parent="JanelaCreditos/Conteudo/Desenvolvimento/Audio_Musica"]
+layout_mode = 2
+mouse_filter = 2
+text = "Áudio e Música"
+label_settings = SubResource("LabelSettings_funcao")
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Nomes" type="Label" parent="JanelaCreditos/Conteudo/Desenvolvimento/Audio_Musica"]
+layout_mode = 2
+mouse_filter = 2
+text = "Gabriel Tavares Mendonça"
+label_settings = SubResource("LabelSettings_nomes")
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Roteiro_Localizacao" type="VBoxContainer" parent="JanelaCreditos/Conteudo/Desenvolvimento"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 10
+
+[node name="Funcao" type="Label" parent="JanelaCreditos/Conteudo/Desenvolvimento/Roteiro_Localizacao"]
+layout_mode = 2
+mouse_filter = 2
+text = "Roteiro e Localização"
+label_settings = SubResource("LabelSettings_funcao")
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Nomes" type="Label" parent="JanelaCreditos/Conteudo/Desenvolvimento/Roteiro_Localizacao"]
+layout_mode = 2
+mouse_filter = 2
+text = "Caio Gomes dos Santos Lopes
+Gabriel Aparecido de Almeida
+Gabriel Henrique Paschoali
+Gabriel Tavares Mendonça
+Halley Santos Luz"
+label_settings = SubResource("LabelSettings_nomes")
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Tecnologias" type="VBoxContainer" parent="JanelaCreditos/Conteudo"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 24
+
+[node name="Titulo" type="Label" parent="JanelaCreditos/Conteudo/Tecnologias"]
+layout_mode = 2
+mouse_filter = 2
+text = "Tecnologias e Ferramentas"
+label_settings = SubResource("LabelSettings_categoria")
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Nomes" type="Label" parent="JanelaCreditos/Conteudo/Tecnologias"]
+layout_mode = 2
+mouse_filter = 2
+text = "Godot
+Ibis Paint X
+BandLab
+Krita
+Blender
+Ferramentas de IA"
+label_settings = SubResource("LabelSettings_nomes")
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Agradecimentos" type="VBoxContainer" parent="JanelaCreditos/Conteudo"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 36
+
+[node name="Titulo" type="Label" parent="JanelaCreditos/Conteudo/Agradecimentos"]
+layout_mode = 2
+mouse_filter = 2
+text = "Agradecimentos Especiais"
+label_settings = SubResource("LabelSettings_categoria")
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Orientador" type="VBoxContainer" parent="JanelaCreditos/Conteudo/Agradecimentos"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 10
+
+[node name="Funcao" type="Label" parent="JanelaCreditos/Conteudo/Agradecimentos/Orientador"]
+layout_mode = 2
+mouse_filter = 2
+text = "Orientador"
+label_settings = SubResource("LabelSettings_funcao")
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Nomes" type="Label" parent="JanelaCreditos/Conteudo/Agradecimentos/Orientador"]
+layout_mode = 2
+mouse_filter = 2
+text = "Emerson Rodrigo Baião"
+label_settings = SubResource("LabelSettings_nomes")
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Testadores" type="VBoxContainer" parent="JanelaCreditos/Conteudo/Agradecimentos"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 10
+
+[node name="Funcao" type="Label" parent="JanelaCreditos/Conteudo/Agradecimentos/Testadores"]
+layout_mode = 2
+mouse_filter = 2
+text = "Testadores"
+label_settings = SubResource("LabelSettings_funcao")
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Nomes" type="Label" parent="JanelaCreditos/Conteudo/Agradecimentos/Testadores"]
+layout_mode = 2
+mouse_filter = 2
+text = "Heitor Simonetti
+Felipe Amaral
+Ivy Conti
+Agatha Luz"
+label_settings = SubResource("LabelSettings_nomes")
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Apoiadores" type="VBoxContainer" parent="JanelaCreditos/Conteudo/Agradecimentos"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 10
+
+[node name="Funcao" type="Label" parent="JanelaCreditos/Conteudo/Agradecimentos/Apoiadores"]
+layout_mode = 2
+mouse_filter = 2
+text = "Apoiadores"
+label_settings = SubResource("LabelSettings_funcao")
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Nomes" type="Label" parent="JanelaCreditos/Conteudo/Agradecimentos/Apoiadores"]
+layout_mode = 2
+mouse_filter = 2
+text = "Fernando Barholomeu"
+label_settings = SubResource("LabelSettings_nomes")
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Encerramento" type="VBoxContainer" parent="JanelaCreditos/Conteudo"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 12
+
+[node name="Obrigado" type="Label" parent="JanelaCreditos/Conteudo/Encerramento"]
+layout_mode = 2
+mouse_filter = 2
+text = "Obrigado por jogar!"
+label_settings = SubResource("LabelSettings_categoria")
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Equipe" type="Label" parent="JanelaCreditos/Conteudo/Encerramento"]
+layout_mode = 2
+mouse_filter = 2
+text = "Equipe DeciBells"
+label_settings = SubResource("LabelSettings_funcao")
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="SuavizarTopo" type="TextureRect" parent="JanelaCreditos"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 26.0
+grow_horizontal = 2
+mouse_filter = 2
+texture = SubResource("GradientTexture2D_borda")
+expand_mode = 1
+
+[node name="SuavizarBase" type="TextureRect" parent="JanelaCreditos"]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -26.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+texture = SubResource("GradientTexture2D_borda")
+expand_mode = 1
+flip_v = true
+
+[node name="Voltar" type="Button" parent="." unique_id=774605557]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(280, 50)
+layout_mode = 1
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -150.0
+offset_top = -72.0
+offset_right = 150.0
+offset_bottom = -22.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("StyleBoxFlat_botao")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_foco")
+text = "Voltar ao menu"
+
+[connection signal="pressed" from="Voltar" to="." method="_on_voltar_pressed"]

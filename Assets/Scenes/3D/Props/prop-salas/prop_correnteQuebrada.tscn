@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dug3w7qos1ej1"]
+
+[ext_resource type="PackedScene" uid="uid://c3hrbsasjsxlf" path="res://Assets/Models/Props/Corrente quebrada.glb" id="1_7ws2v"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_rbhx3"]
+height = 1.3359375
+radius = 0.22021484
+
+[node name="prop_correnteQuebrada" type="Node3D" unique_id=2090696226]
+
+[node name="model" type="Node3D" parent="." unique_id=764313837]
+
+[node name="Corrente quebrada" parent="model" unique_id=2121636330 instance=ExtResource("1_7ws2v")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0, 0.0530888, 0)
+
+[node name="colisao" type="StaticBody3D" parent="." unique_id=1238139231]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="colisao" unique_id=1664509351]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0073615015, 0.6776886, 0.0069100857)
+shape = SubResource("CylinderShape3D_rbhx3")

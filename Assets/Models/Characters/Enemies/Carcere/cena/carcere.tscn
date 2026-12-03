@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://be65oqat0r16p"]
+
+[ext_resource type="PackedScene" uid="uid://brjom7v052dvd" path="res://Assets/Models/Characters/Enemies/Carcere/modelo/carcere.glb" id="1_thmb7"]
+
+[node name="carcere" unique_id=178406273 instance=ExtResource("1_thmb7")]
+
+[node name="Skeleton3D" parent="Armature" parent_id_path=PackedInt32Array(1512584174) index="0" unique_id=1981060724]
+bones/0/rotation = Quaternion(-0.03479658, 0.016243786, -0.008127557, 0.99922943)
+bones/1/rotation = Quaternion(-0.06292425, 0.0013448482, 0.0016929264, 0.998016)
+bones/1/scale = Vector3(1, 0.99999994, 1)
+bones/2/rotation = Quaternion(0.25836104, -0.007792675, 0.06022765, 0.96413773)
+bones/2/scale = Vector3(1.0000001, 0.99999994, 1)
+bones/4/rotation = Quaternion(0.2938809, 0.026540317, 0.044929974, 0.9544166)
+bones/5/rotation = Quaternion(0.028508116, -0.06598647, -0.37948462, 0.92240155)
+bones/6/rotation = Quaternion(0.09330905, -0.01752027, -0.1792803, 0.9792064)
+bones/7/rotation = Quaternion(-0.100851916, -0.10757428, -0.06468277, 0.98695123)
+bones/9/rotation = Quaternion(0.20924449, 0.16564204, -0.07902671, 0.96048653)
+bones/10/rotation = Quaternion(-0.009633717, 0.004396525, 0.43543792, 0.9001565)
+bones/11/rotation = Quaternion(0.020275481, -0.00015338304, 0.16768464, 0.9856322)
+bones/13/rotation = Quaternion(-0.17469135, 0.097027555, 0.0070350664, 0.97980565)
+bones/14/rotation = Quaternion(0.7637087, 0.119186044, 0.103952356, 0.62588936)
+bones/15/rotation = Quaternion(0.030926906, -0.06630509, -0.018262807, 0.9971528)
+bones/16/rotation = Quaternion(-0.45125124, -0.5412404, -0.43681455, 0.55912817)
+bones/17/rotation = Quaternion(-0.72494084, -0.005359824, -0.004448874, 0.688776)
+bones/19/rotation = Quaternion(0.06887138, -0.06620229, -0.5704904, 0.81572956)
+bones/20/rotation = Quaternion(-0.44143245, 0.5552443, 0.45602155, 0.5374807)
+bones/21/rotation = Quaternion(-0.7466146, -0.0007700712, -0.00061990676, 0.66525626)
+bones/23/rotation = Quaternion(0.08263145, 0.057823725, 0.52541703, 0.84484637)

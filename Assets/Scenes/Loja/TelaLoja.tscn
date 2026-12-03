@@ -1,0 +1,182 @@
+[gd_scene format=3 uid="uid://divd1j4gh5ufo"]
+
+[ext_resource type="Script" uid="uid://c5qovh86l3vgr" path="res://Assets/Scripts/Loja/TelaLoja.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://dx77kwsvl5cks" path="res://Assets/Tilles/hud/LojaFundoFinal.png" id="2_375wd"]
+[ext_resource type="Texture2D" uid="uid://0pbkqfayo0l4" path="res://Assets/Tilles/player/animation/dash/dashDown.png" id="3_uix2o"]
+[ext_resource type="Texture2D" uid="uid://60vmyymk4nhc" path="res://Assets/Tilles/player/animation/dash/dashLeft.png" id="4_375wd"]
+[ext_resource type="Texture2D" uid="uid://cw57iugd3vfon" path="res://Assets/Tilles/player/animation/dash/dashRight.png" id="5_i4708"]
+[ext_resource type="Texture2D" uid="uid://7w860gi8a680" path="res://Assets/Tilles/player/animation/dash/dashUp.png" id="6_eft81"]
+[ext_resource type="FontFile" uid="uid://gh5qij5xspj2" path="res://Assets/Fonts/KellySlab-Regular.ttf" id="7_375wd"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mk4te"]
+bg_color = Color(0.101960786, 0.16470589, 0.19607843, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dhots"]
+bg_color = Color(0.0375117, 0.07478582, 0.09341892, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ayk7s"]
+bg_color = Color(0.06649773, 0.11532467, 0.13972893, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_uix2o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_375wd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_i4708")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_eft81")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u4vve"]
+bg_color = Color(0.08235294, 0.18039216, 0.22745098, 0.6392157)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[node name="TelaLoja" type="CanvasLayer" unique_id=78006387]
+process_mode = 3
+layer = 100
+script = ExtResource("1_script")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2013203701]
+offset_right = 1274.0
+offset_bottom = 716.0
+color = Color(0.14117648, 0.14117648, 0.14117648, 1)
+
+[node name="Control" type="Control" parent="." unique_id=595361555]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Fundo" type="TextureRect" parent="Control" unique_id=1523188006]
+texture_filter = 3
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_375wd")
+expand_mode = 1
+
+[node name="Margem" type="MarginContainer" parent="Control" unique_id=812265417]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 52.0
+offset_top = 63.0
+offset_right = -58.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_top = 32
+theme_override_constants/margin_right = 40
+theme_override_constants/margin_bottom = 32
+
+[node name="Layout" type="VBoxContainer" parent="Control/Margem" unique_id=92192146]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="Coins" type="Label" parent="Control/Margem/Layout" unique_id=2092082844]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.94166255, 0.8228742, 7.70092e-07, 1)
+theme_override_font_sizes/font_size = 28
+
+[node name="Voltar" type="Button" parent="Control/Margem/Layout" unique_id=938985249]
+custom_minimum_size = Vector2(150, 52)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 10
+theme_override_colors/font_color = Color(1, 0.91, 0.76, 1)
+theme_override_fonts/font = ExtResource("7_375wd")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_mk4te")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_dhots")
+theme_override_styles/hover = SubResource("StyleBoxFlat_ayk7s")
+text = "Voltar"
+
+[node name="ItemSlot1" type="AnimatedSprite2D" parent="Control/Margem/Layout" unique_id=1921562694]
+texture_filter = 3
+position = Vector2(51.749985, 494.5)
+scale = Vector2(2.8046873, 2.8281252)
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+autoplay = "default"
+
+[node name="ItemSlot2" type="AnimatedSprite2D" parent="Control/Margem/Layout" unique_id=2091547219]
+texture_filter = 3
+position = Vector2(298.5, 497)
+scale = Vector2(2.8046873, 2.8281252)
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+
+[node name="ItemSlot3" type="AnimatedSprite2D" parent="Control/Margem/Layout" unique_id=157619813]
+texture_filter = 3
+position = Vector2(544.5, 499)
+scale = Vector2(2.8046873, 2.8281252)
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+
+[node name="ItemSlot4" type="AnimatedSprite2D" parent="Control/Margem/Layout" unique_id=694723385]
+texture_filter = 3
+position = Vector2(795, 499)
+scale = Vector2(2.8046873, 2.8281252)
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+
+[node name="SpeechBubble" type="Panel" parent="Control" unique_id=1343323231]
+layout_mode = 0
+offset_left = 87.0
+offset_top = 147.0
+offset_right = 876.0
+offset_bottom = 436.0
+size_flags_vertical = 3
+size_flags_stretch_ratio = 1.22
+theme_override_styles/panel = SubResource("StyleBoxFlat_u4vve")
+
+[node name="ItemDescription" type="Label" parent="Control/SpeechBubble" unique_id=1931153121]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 9.0
+offset_right = 778.0
+offset_bottom = 275.0
+theme_override_fonts/font = ExtResource("7_375wd")

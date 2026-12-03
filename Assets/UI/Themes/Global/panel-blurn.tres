@@ -1,0 +1,7 @@
+[gd_resource type="Theme" format=3 uid="uid://ba5h2eocpu014"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u71ya"]
+bg_color = Color(0, 0, 0, 0.52156866)
+
+[resource]
+Panel/styles/panel = SubResource("StyleBoxFlat_u71ya")

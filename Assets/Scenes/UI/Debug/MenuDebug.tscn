@@ -1,0 +1,155 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://Assets/Scripts/UI/Debug/MenuDebug.gd" id="1_menu"]
+
+[sub_resource type="StyleBoxFlat" id="Painel_debug"]
+bg_color = Color(0.065, 0.075, 0.11, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.3, 0.45, 0.65, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_left = 12
+corner_radius_bottom_right = 12
+
+[sub_resource type="Theme" id="Tema_debug"]
+default_font_size = 18
+
+[sub_resource type="StyleBoxEmpty" id="Margem_abas"]
+content_margin_left = 12.0
+content_margin_top = 12.0
+content_margin_right = 12.0
+content_margin_bottom = 12.0
+
+[node name="MenuDebug" type="CanvasLayer"]
+layer = 128
+process_mode = 3
+script = ExtResource("1_menu")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Tema_debug")
+
+[node name="Fundo" type="ColorRect" parent="Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0.65)
+
+[node name="Painel" type="PanelContainer" parent="Control"]
+layout_mode = 1
+anchor_left = 0.08
+anchor_top = 0.06
+anchor_right = 0.92
+anchor_bottom = 0.94
+theme_override_styles/panel = SubResource("Painel_debug")
+
+[node name="Margem" type="MarginContainer" parent="Control/Painel"]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 16
+
+[node name="Coluna" type="VBoxContainer" parent="Control/Painel/Margem"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Cabecalho" type="HBoxContainer" parent="Control/Painel/Margem/Coluna"]
+layout_mode = 2
+
+[node name="Titulo" type="Label" parent="Control/Painel/Margem/Coluna/Cabecalho"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 24
+text = "Debug · Itens e melhorias"
+
+[node name="Fechar" type="Button" parent="Control/Painel/Margem/Coluna/Cabecalho"]
+layout_mode = 2
+text = "Fechar · F2"
+
+[node name="Ajuda" type="Label" parent="Control/Painel/Margem/Coluna"]
+layout_mode = 2
+text = "Defina a quantidade ou o nível. A partida fica pausada enquanto este menu está aberto."
+autowrap_mode = 3
+
+[node name="Abas" type="TabContainer" parent="Control/Painel/Margem/Coluna"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("Margem_abas")
+
+[node name="Itens" type="VBoxContainer" parent="Control/Painel/Margem/Coluna/Abas"]
+layout_mode = 2
+
+[node name="Rolagem" type="ScrollContainer" parent="Control/Painel/Margem/Coluna/Abas/Itens"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="Lista" type="VBoxContainer" parent="Control/Painel/Margem/Coluna/Abas/Itens/Rolagem"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4
+
+[node name="Melhorias" type="VBoxContainer" parent="Control/Painel/Margem/Coluna/Abas"]
+layout_mode = 2
+
+[node name="Lista" type="VBoxContainer" parent="Control/Painel/Margem/Coluna/Abas/Melhorias"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Nota" type="Label" parent="Control/Painel/Margem/Coluna/Abas/Melhorias"]
+layout_mode = 2
+text = "Alteração direta dos níveis, sem gastar pontos de melhoria."
+autowrap_mode = 3
+
+[node name="Acoes" type="HBoxContainer" parent="Control/Painel/Margem/Coluna"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="LimparItens" type="Button" parent="Control/Painel/Margem/Coluna/Acoes"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Limpar inventário"
+
+[node name="ZerarMelhorias" type="Button" parent="Control/Painel/Margem/Coluna/Acoes"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Zerar melhorias"
+
+[node name="Reaplicar" type="Button" parent="Control/Painel/Margem/Coluna/Acoes"]
+layout_mode = 2
+size_flags_horizontal = 3
+tooltip_text = "Recria Espelhos e Vitrola e sorteia o Baralho novamente na sala atual."
+text = "Recriar itens da sala"
+
+[node name="Cartas" type="Label" parent="Control/Painel/Margem/Coluna"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 24)
+text = "Cartas: nenhuma ativa"
+autowrap_mode = 3
+max_lines_visible = 2
+
+[node name="Status" type="Label" parent="Control/Painel/Margem/Coluna"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 24)
+theme_override_colors/font_color = Color(0.65, 0.85, 1, 1)
+autowrap_mode = 3
+
+[node name="Save" type="Label" parent="Control/Painel/Margem/Coluna"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(0.65, 0.68, 0.75, 1)
+text = "Alterações valem na partida atual e entram nos próximos saves. Disponível em builds de debug."
+autowrap_mode = 3

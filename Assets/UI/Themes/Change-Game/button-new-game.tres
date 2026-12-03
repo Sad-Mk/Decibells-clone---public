@@ -1,0 +1,13 @@
+[gd_resource type="Theme" format=3 uid="uid://p7ac2ddos6ri"]
+
+[ext_resource type="FontFile" uid="uid://gh5qij5xspj2" path="res://Assets/Fonts/KellySlab-Regular.ttf" id="1_c202o"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jrkrl"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[resource]
+Button/colors/font_color = Color(1, 0.96862745, 0.7176471, 1)
+Button/colors/font_hover_color = Color(1, 0.96862745, 0.7176471, 1)
+Button/font_sizes/font_size = 45
+Button/fonts/font = ExtResource("1_c202o")
+Button/styles/normal = SubResource("StyleBoxFlat_jrkrl")

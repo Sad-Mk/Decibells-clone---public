@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bw2f6bfbtqstn"]
+
+[ext_resource type="PackedScene" uid="uid://bjm1bwt26u4sk" path="res://Assets/Models/Props/Prisao grande.glb" id="1_fm8ga"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_01x4k"]
+size = Vector3(0.95988464, 1.8827477, 0.93395233)
+
+[node name="PropPrisãoGrande" type="Node3D" unique_id=1545415663]
+
+[node name="model" type="Node3D" parent="." unique_id=532563386]
+
+[node name="Prisao grande" parent="model" unique_id=1030230398 instance=ExtResource("1_fm8ga")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0, -0.18523146, 0)
+
+[node name="colisao" type="StaticBody3D" parent="." unique_id=1795682346]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="colisao" unique_id=2069964752]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0008010864, 0.91485405, -0.0019340515)
+shape = SubResource("BoxShape3D_01x4k")

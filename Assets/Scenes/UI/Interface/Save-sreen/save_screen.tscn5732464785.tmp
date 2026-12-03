@@ -1,0 +1,317 @@
+[gd_scene format=3 uid="uid://dl184mdy6wsmb"]
+
+[ext_resource type="Script" uid="uid://c2qq18oquv7wq" path="res://Assets/Scripts/UI/save-screen/save_screen.gd" id="1_kkcj8"]
+[ext_resource type="FontFile" uid="uid://gh5qij5xspj2" path="res://Assets/Fonts/KellySlab-Regular.ttf" id="1_llvnp"]
+[ext_resource type="Texture2D" uid="uid://1x6cmmcvfv2c" path="res://Assets/Tilles/telas-interface/bgchange_game.png" id="2_6nm2b"]
+[ext_resource type="Theme" uid="uid://dym2x50h051ns" path="res://Assets/UI/Buttons/themes/button_theme.tres" id="3_0reno"]
+[ext_resource type="Texture2D" uid="uid://bq4el8nol1drg" path="res://Assets/Tilles/hud/bookmenu/livrosaveslots.png" id="3_il3ij"]
+[ext_resource type="Texture2D" uid="uid://bjqgkm8fr18py" path="res://Assets/Tilles/hud/bookmenu/spr_01_livro.png" id="4_k80am"]
+[ext_resource type="Texture2D" uid="uid://psqs5xljucdb" path="res://Assets/Tilles/hud/bookmenu/spr_02_livro.png" id="5_xb0sb"]
+[ext_resource type="Texture2D" uid="uid://b46ebud8lrar7" path="res://Assets/Tilles/hud/bookmenu/spr_03_livro.png" id="6_gl4vs"]
+[ext_resource type="Texture2D" uid="uid://jt1elxa2v5af" path="res://Assets/Tilles/hud/bookmenu/spr_04_livro.png" id="7_pqjus"]
+[ext_resource type="Texture2D" uid="uid://2r6sdg70qev4" path="res://Assets/Tilles/hud/bookmenu/spr_05_livro.png" id="8_5ypvg"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_il3ij")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_k80am")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_xb0sb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_gl4vs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_pqjus")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_5ypvg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_il3ij")
+}],
+"loop": 0,
+"name": &"pagepass",
+"speed": 12.0
+}]
+
+[node name="LivroSaveMenu" type="Control" unique_id=1861979233]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_kkcj8")
+
+[node name="bg" type="TextureRect" parent="." unique_id=1611160003]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 1.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_6nm2b")
+expand_mode = 2
+
+[node name="AnimatedSprite2D_Book" type="AnimatedSprite2D" parent="." unique_id=1304272897]
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+animation = &"pagepass"
+frame = 6
+frame_progress = 1.0
+centered = false
+
+[node name="Confirmacao" type="CanvasLayer" parent="." unique_id=135473556]
+visible = false
+
+[node name="Panel-confirmacao" type="Panel" parent="Confirmacao" unique_id=169604940]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -262.625
+offset_top = -130.75
+offset_right = 262.625
+offset_bottom = 130.75
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="labels" type="Control" parent="Confirmacao/Panel-confirmacao" unique_id=615311163]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -127.75
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="msg-aviso" type="Label" parent="Confirmacao/Panel-confirmacao/labels" unique_id=680141699]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -150.0
+offset_top = 21.0
+offset_right = 150.0
+offset_bottom = 58.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("1_llvnp")
+theme_override_font_sizes/font_size = 30
+text = "Deseja excluir o save ?"
+
+[node name="texto-confirmação" type="Label" parent="Confirmacao/Panel-confirmacao/labels" unique_id=345826388]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -200.5
+offset_top = -49.0
+offset_right = 200.5
+grow_horizontal = 2
+grow_vertical = 0
+text = "\"lembrando a você que não será possivel recuperar 
+esse save após a exclusão\""
+horizontal_alignment = 1
+
+[node name="buttons" type="Control" parent="Confirmacao/Panel-confirmacao" unique_id=848633337]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -264.0
+offset_top = -82.75
+offset_right = 260.0
+offset_bottom = -2.75
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="cancelar" type="Button" parent="Confirmacao/Panel-confirmacao/buttons" unique_id=2015492632]
+layout_mode = 0
+offset_left = 272.0
+offset_right = 387.0
+offset_bottom = 40.0
+text = "Cancelar"
+
+[node name="excluir" type="Button" parent="Confirmacao/Panel-confirmacao/buttons" unique_id=714676791]
+layout_mode = 0
+offset_left = 136.0
+offset_right = 252.0
+offset_bottom = 40.0
+text = "Excluir"
+
+[node name="Msg-sucesso" type="CanvasLayer" parent="." unique_id=333754088]
+visible = false
+
+[node name="Msg-acolhedora" type="Panel" parent="Msg-sucesso" unique_id=773698904]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -366.5
+offset_top = -68.375
+offset_right = 366.5
+offset_bottom = 10.375
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="mensagem" type="Label" parent="Msg-sucesso/Msg-acolhedora" unique_id=1331191012]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_llvnp")
+theme_override_font_sizes/font_size = 26
+text = "Save excluido com sucesso!"
+
+[node name="timer-mensagem" type="Timer" parent="Msg-sucesso" unique_id=1194590014]
+one_shot = true
+
+[node name="voltar" type="Button" parent="." unique_id=22713829]
+layout_mode = 0
+offset_left = 985.0
+offset_top = 622.0
+offset_right = 1234.0
+offset_bottom = 710.0
+theme = ExtResource("3_0reno")
+theme_override_font_sizes/font_size = 40
+text = "Voltar"
+
+[node name="PaginaEsquerda" type="Control" parent="." unique_id=1061800414]
+anchors_preset = 0
+offset_left = 290.0
+offset_top = 108.0
+offset_right = 630.0
+offset_bottom = 534.0
+
+[node name="SlotUI_Esquerda" type="PanelContainer" parent="PaginaEsquerda" unique_id=1512760870]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="LabelTitulo" type="Label" parent="PaginaEsquerda/SlotUI_Esquerda" unique_id=1302268413]
+layout_mode = 2
+text = "Slot 1"
+
+[node name="ContainerSaveExistente" type="VBoxContainer" parent="PaginaEsquerda/SlotUI_Esquerda" unique_id=2039576862]
+layout_mode = 2
+
+[node name="LabelMortes" type="Label" parent="PaginaEsquerda/SlotUI_Esquerda/ContainerSaveExistente" unique_id=249555890]
+layout_mode = 2
+text = "Mortes: 0"
+
+[node name="BtnContinuar" type="Button" parent="PaginaEsquerda/SlotUI_Esquerda/ContainerSaveExistente" unique_id=1983307135]
+layout_mode = 2
+text = "Carregar"
+
+[node name="BtnExcluir" type="Button" parent="PaginaEsquerda/SlotUI_Esquerda/ContainerSaveExistente" unique_id=484454986]
+layout_mode = 2
+text = "Excluir
+"
+
+[node name="BtnCriarSave" type="Button" parent="PaginaEsquerda/SlotUI_Esquerda" unique_id=1075819490]
+layout_mode = 2
+text = "Escrever nova partitura"
+
+[node name="PaginaDireita" type="Control" parent="." unique_id=1547294864]
+anchors_preset = 0
+offset_left = 290.0
+offset_top = 108.0
+offset_right = 630.0
+offset_bottom = 534.0
+
+[node name="SlotUI_Direita" type="PanelContainer" parent="PaginaDireita" unique_id=514684862]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 360.0
+offset_right = 360.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="LabelTitulo" type="Label" parent="PaginaDireita/SlotUI_Direita" unique_id=2067678015]
+layout_mode = 2
+text = "Slot 2"
+
+[node name="ContainerSaveExistente" type="VBoxContainer" parent="PaginaDireita/SlotUI_Direita" unique_id=259758008]
+layout_mode = 2
+
+[node name="LabelMortes" type="Label" parent="PaginaDireita/SlotUI_Direita/ContainerSaveExistente" unique_id=316885140]
+layout_mode = 2
+text = "Mortes: 0"
+
+[node name="BtnContinuar" type="Button" parent="PaginaDireita/SlotUI_Direita/ContainerSaveExistente" unique_id=217695107]
+layout_mode = 2
+text = "Carregar"
+
+[node name="BtnExcluir" type="Button" parent="PaginaDireita/SlotUI_Direita/ContainerSaveExistente" unique_id=2107828724]
+layout_mode = 2
+text = "Excluir
+"
+
+[node name="BtnCriarSave" type="Button" parent="PaginaDireita/SlotUI_Direita" unique_id=1132579846]
+layout_mode = 2
+text = "Escrever nova partitura"
+
+[node name="NavNavegacao" type="HBoxContainer" parent="." unique_id=970984817]
+layout_mode = 0
+offset_left = 865.0
+offset_top = 531.0
+offset_right = 990.0
+offset_bottom = 562.0
+alignment = 1
+
+[node name="BtnPaginaAnterior" type="Button" parent="NavNavegacao" unique_id=652059212]
+layout_mode = 2
+text = "<"
+
+[node name="LabelPaginaAtual" type="Label" parent="NavNavegacao" unique_id=148281087]
+layout_mode = 2
+text = "Página 1/3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BtnProximaPagina" type="Button" parent="NavNavegacao" unique_id=13374133]
+layout_mode = 2
+text = ">"
+
+[connection signal="pressed" from="Confirmacao/Panel-confirmacao/buttons/cancelar" to="." method="_on_cancelar_pressed"]
+[connection signal="pressed" from="Confirmacao/Panel-confirmacao/buttons/excluir" to="." method="_on_excluir_pressed"]
+[connection signal="timeout" from="Msg-sucesso/timer-mensagem" to="." method="_on_timermensagem_timeout"]
+[connection signal="pressed" from="voltar" to="." method="_on_voltar_pressed"]

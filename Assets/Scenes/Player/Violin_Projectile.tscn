@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://din70ncg6kvi6"]
+
+[ext_resource type="Script" uid="uid://cn5gc5t30uve" path="res://Assets/Scripts/Combat/violin_projectile.gd" id="1_hiiwl"]
+[ext_resource type="Texture2D" uid="uid://kaxeue4asb0d" path="res://Assets/Tilles/player/attack/violino/animation/frame1.png" id="2_75x1f"]
+[ext_resource type="Texture2D" uid="uid://cbvgxa82e77pj" path="res://Assets/Tilles/player/attack/violino/animation/frame2.png" id="3_lfwki"]
+[ext_resource type="Texture2D" uid="uid://dhylk8q1eucmi" path="res://Assets/Tilles/player/attack/violino/animation/frame3.png" id="4_y84ra"]
+[ext_resource type="Texture2D" uid="uid://cc5jvx760hul5" path="res://Assets/Tilles/player/attack/violino/animation/frame4.png" id="5_psi5f"]
+[ext_resource type="Texture2D" uid="uid://covhvmgtxolqt" path="res://Assets/Tilles/player/attack/violino/animation/frame5.png" id="6_jpxfo"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_g4v7s"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yf5fn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_75x1f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_lfwki")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_y84ra")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_psi5f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_jpxfo")
+}],
+"loop": 1,
+"name": &"atacando",
+"speed": 18.0
+}]
+
+[node name="ViolinProjectile" type="Area3D" unique_id=1467627887]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.38201445, -0.10386713)
+script = ExtResource("1_hiiwl")
+
+[node name="hitbox" type="CollisionShape3D" parent="." unique_id=739447334]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0.033593833, 0.09150052)
+shape = SubResource("SphereShape3D_g4v7s")
+
+[node name="animacao" type="AnimatedSprite3D" parent="." unique_id=1321252455]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.033593833, -0.10473585)
+texture_filter = 2
+sprite_frames = SubResource("SpriteFrames_yf5fn")
+animation = &"atacando"
+autoplay = "atacando"
+frame = 4
+frame_progress = 0.8538614
+speed_scale = 0.66
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

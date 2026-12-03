@@ -1,0 +1,168 @@
+[gd_scene format=3 uid="uid://bmm7a3jrxjc0a"]
+
+[ext_resource type="PackedScene" uid="uid://tk4t7ol7ditx" path="res://Assets/Models/Characters/Enemies/Carcereiro/Carcereiro 2.glb" id="1_unmm8"]
+[ext_resource type="Script" uid="uid://bhvilhcgdmfr5" path="res://Assets/Scripts/Enemies/3D/enemy_ai.gd" id="2_tqmnn"]
+[ext_resource type="Script" uid="uid://dveinu86t2sya" path="res://Assets/Scripts/Enemies/3D/carcereiro/carcereiro_supremo.gd" id="3_carcereiro"]
+[ext_resource type="Script" uid="uid://gjwvx8ihaslk" path="res://Assets/Scripts/Systems/Progreção/RecompensaInimigo.gd" id="4_1bkgm"]
+[ext_resource type="Script" path="res://Assets/Scripts/Enemies/3D/enemy_hit_feedback.gd" id="7_hit_feedback"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_1bkgm"]
+height = 1.6065063
+radius = 0.2705078
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_gn6ai"]
+height = 1.6114502
+radius = 0.5151367
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_unmm8"]
+size = Vector3(2.2404385, 1.790493, 1.6988754)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qah4w"]
+size = Vector3(1.1098837, 1.790493, 1.3665009)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_unmm8"]
+radius = 1.1266816
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_tf4vm"]
+height = 4.0
+radius = 12.0
+
+[node name="CarcereiroSupremo" type="CharacterBody3D" unique_id=281079077 groups=["inimigos", "mini_chefes"]]
+collision_mask = 3
+script = ExtResource("3_carcereiro")
+duracao_corrida_dash = 3.0
+distancia_maxima_dash = 6.1
+fator_lentidao_dash = 0.25
+cooldown_comandar = 12.0
+espera_sem_ataque_comandar = 4.0
+distancia_carceres_para_comandar = 6.0
+distancia_recuo_comandar = 6.0
+animacao_parado = &"idle"
+animacao_andando = &"Walk"
+velocidade_rotacao = 360.0
+
+[node name="Carcereiro 2" parent="." unique_id=778616149 instance=ExtResource("1_unmm8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.07269126, 0, 0)
+
+[node name="Skeleton3D" parent="Carcereiro 2/Armature" parent_id_path=PackedInt32Array(778616149, 387244438) index="0" unique_id=1211369385]
+bones/0/position = Vector3(0, 0, 0)
+bones/1/rotation = Quaternion(-0.64238536, -8.508549e-17, -9.885192e-17, 0.7663819)
+bones/2/rotation = Quaternion(0.20345053, -0.00043103754, 0.0020743213, 0.97908294)
+bones/3/rotation = Quaternion(0.19148307, -0.00040568283, -0.0020794282, 0.98149365)
+bones/4/rotation = Quaternion(-0.12713642, -0.14577098, 0.8073843, 0.5574207)
+bones/5/rotation = Quaternion(0.2493285, -0.34185758, 0.4695238, 0.7749298)
+bones/6/rotation = Quaternion(0.35414398, 0.2873767, 0.035428487, 0.88923645)
+bones/7/rotation = Quaternion(0.055829406, 0.2573912, 0.04023089, 0.96385396)
+bones/9/rotation = Quaternion(-0.4867842, 0.0963008, 0.20176893, 0.84442675)
+bones/11/rotation = Quaternion(0.056795664, 0.035191957, 0.34146127, 0.937518)
+bones/12/rotation = Quaternion(0.1077215, 0.08126704, 0.65960413, 0.7394013)
+bones/13/rotation = Quaternion(0.00806733, -0.022329537, -0.60277456, 0.7975583)
+bones/14/rotation = Quaternion(0.5624356, -0.070283554, -0.35719165, 0.74238837)
+bones/15/rotation = Quaternion(0.2991559, -0.28628674, -0.057362255, 0.9084356)
+bones/16/rotation = Quaternion(0.049847625, 0.0015516281, 0.041737027, 0.99788326)
+bones/18/rotation = Quaternion(-0.4867842, -0.096300825, -0.20176883, 0.8444268)
+bones/20/rotation = Quaternion(0.11824092, -0.30259573, -0.38515538, 0.8637768)
+bones/21/rotation = Quaternion(0.12634735, -0.23568751, -0.41659895, 0.8688689)
+bones/22/rotation = Quaternion(-0.1162674, 0.033210874, 0.020741442, 0.9924458)
+bones/23/rotation = Quaternion(-0.15894197, -0.031156855, -0.02233476, 0.9865434)
+bones/24/rotation = Quaternion(0.21888451, 0.0068342127, -0.6499468, 0.7277445)
+bones/25/rotation = Quaternion(0.5056375, -0.059843905, 0.15025981, 0.84745)
+bones/26/rotation = Quaternion(0.09374836, 0.03811115, -0.37152648, 0.92289054)
+bones/27/rotation = Quaternion(0.030040514, -0.0058278665, 0.14564668, 0.9888633)
+bones/28/rotation = Quaternion(-0.20419157, -7.085869e-08, 0.6621815, 0.7209865)
+bones/29/rotation = Quaternion(0.21854754, -0.013932513, 0.62599224, 0.7484495)
+bones/30/rotation = Quaternion(0.43019176, 0.23270789, -0.34521222, 0.801006)
+bones/31/rotation = Quaternion(0.03654998, 0.00024514855, 0.07271631, 0.9966827)
+bones/32/rotation = Quaternion(0.05240757, 0.0005561465, -0.028868996, 0.9982083)
+bones/33/rotation = Quaternion(-0.20419157, 3.4485318e-08, -0.6621815, 0.7209865)
+
+[node name="Bone_014_R" parent="Carcereiro 2/Armature/Skeleton3D" index="0" unique_id=336608468]
+transform = Transform3D(-0.7696562, 0.15050519, -0.6204649, -0.63836133, -0.1983258, 0.74374807, -0.011116371, 0.96851134, 0.2487196, -2.7482953, -1.3684186, -0.3915007)
+
+[node name="Espada" parent="Carcereiro 2/Armature/Skeleton3D/Bone_014_R" index="0" unique_id=908023822]
+transform = Transform3D(-0.58069474, 1.3761965, 10.303865, 10.108957, 2.480512, 0.23841031, -2.4233384, 10.017683, -1.4745449, -0.11127449, 3.026888, 4.096858)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1539109982]
+transform = Transform3D(0.99999976, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, -0.05218321, 0.89546275, 0.006659378)
+shape = SubResource("CylinderShape3D_1bkgm")
+
+[node name="Hurtbox" type="Area3D" parent="." unique_id=1081463766]
+visible = false
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Hurtbox" unique_id=1690622869]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.03680885, 0.8893008, 0.017190278)
+shape = SubResource("CylinderShape3D_gn6ai")
+
+[node name="Hitbox_QuickSlash" type="Area3D" parent="." unique_id=1010259224]
+visible = false
+collision_layer = 0
+collision_mask = 0
+monitoring = false
+monitorable = false
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Hitbox_QuickSlash" unique_id=1671690060]
+transform = Transform3D(0.99999976, 0, 1.314504e-13, 0, 0.99999976, 0, -1.314504e-13, 0, 0.99999976, -0.040334255, 1.1491613, 1.0763874)
+shape = SubResource("BoxShape3D_unmm8")
+
+[node name="Hitbox_Dash" type="Area3D" parent="." unique_id=2028260141]
+visible = false
+collision_layer = 0
+collision_mask = 0
+monitoring = false
+monitorable = false
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Hitbox_Dash" unique_id=1935096311]
+transform = Transform3D(0.99999976, 0, 1.314504e-13, 0, 0.99999976, 0, -1.314504e-13, 0, 0.99999976, -0.058392167, 1.1491613, 0.5507486)
+shape = SubResource("BoxShape3D_qah4w")
+debug_color = Color(0.6788152, 0.50488424, 0, 0.41960785)
+
+[node name="Hitbox_Desmoralize" type="Area3D" parent="." unique_id=1439132415]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.13663983)
+visible = false
+collision_layer = 0
+collision_mask = 0
+monitoring = false
+monitorable = false
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Hitbox_Desmoralize" unique_id=1355235431]
+transform = Transform3D(10, 0, 1.3145043e-12, 0, 10, 0, -1.3145043e-12, 0, 10, -0.011580765, 1.1491613, 0.09380847)
+shape = SubResource("SphereShape3D_unmm8")
+debug_color = Color(0.9346287, 0.25713116, 0, 0.41960785)
+debug_fill = false
+
+[node name="DetectionArea" type="Area3D" parent="." unique_id=108171786]
+visible = false
+collision_layer = 0
+collision_mask = 4294967295
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DetectionArea" unique_id=1367299674]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+shape = SubResource("CylinderShape3D_tf4vm")
+
+[node name="RayCast3D" type="RayCast3D" parent="." unique_id=2141430942]
+transform = Transform3D(0.99999976, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, 0.22376525, 1.3952088, 0)
+visible = false
+target_position = Vector3(1, 0, 0)
+
+[node name="TimerAttack" type="Timer" parent="." unique_id=2112633340]
+
+[node name="TimerInvulnerability" type="Timer" parent="." unique_id=86953648]
+wait_time = 0.1
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=184756289]
+path_desired_distance = 0.5
+
+[node name="EnemyAI" type="Node3D" parent="." unique_id=2100563747]
+script = ExtResource("2_tqmnn")
+
+[node name="RecompensaInimigo" type="Node" parent="." unique_id=528047933]
+script = ExtResource("4_1bkgm")
+dinheiro_minimo = 3
+dinheiro_maximo = 5
+xp_concedido = 150
+
+[node name="ImpactoVisual" type="Node" parent="."]
+script = ExtResource("7_hit_feedback")
+forca_tremida = 0.035
+
+[editable path="Carcereiro 2"]

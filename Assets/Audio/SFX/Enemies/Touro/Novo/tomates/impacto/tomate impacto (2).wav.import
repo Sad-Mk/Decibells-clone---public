@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://diiro25tk7fep"
+path="res://.godot/imported/tomate impacto (2).wav-4c9426c7374471fc2755b769ee38e59b.sample"
+
+[deps]
+
+source_file="res://Assets/Audio/SFX/Enemies/Touro/Novo/tomates/impacto/tomate impacto (2).wav"
+dest_files=["res://.godot/imported/tomate impacto (2).wav-4c9426c7374471fc2755b769ee38e59b.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

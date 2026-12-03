@@ -1,0 +1,8 @@
+[gd_resource type="Theme" format=3 uid="uid://bn5ynirndm8yo"]
+
+[ext_resource type="FontFile" uid="uid://gmpg6hlilrrc" path="res://Assets/Fonts/Kelly_Slab/KellySlab-Regular.ttf" id="1_uo7sf"]
+
+[resource]
+Label/colors/font_color = Color(0.23921569, 0.14117648, 0.07058824, 1)
+Label/font_sizes/font_size = 19
+Label/fonts/font = ExtResource("1_uo7sf")

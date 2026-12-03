@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://cjummkd48fwto"]
+
+[ext_resource type="PackedScene" uid="uid://u1y86fvyotkx" path="res://Assets/Scenes/3D/Props/prop-salas/prop_caixa.tscn" id="1_ks3bm"]
+[ext_resource type="PackedScene" uid="uid://dug3w7qos1ej1" path="res://Assets/Scenes/3D/Props/prop-salas/prop_correnteQuebrada.tscn" id="2_hmq5i"]
+[ext_resource type="PackedScene" uid="uid://cuqk6wqe5hkep" path="res://Assets/Scenes/3D/Props/prop-salas/prop_balde.tscn" id="3_chhxe"]
+[ext_resource type="PackedScene" uid="uid://7f7w2yixsw7b" path="res://Assets/Scenes/3D/Props/prop-salas/prop_corrente.tscn" id="4_ksief"]
+[ext_resource type="PackedScene" uid="uid://dqxhx3mqukom5" path="res://Assets/Scenes/3D/Props/prop-carcereiro/prop_barril.tscn" id="5_ks3bm"]
+[ext_resource type="PackedScene" uid="uid://dhmo2dllkoyqb" path="res://Assets/Scenes/3D/Props/prop-salas/prop_lanterna.tscn" id="6_hmq5i"]
+
+[node name="CJTP-CSD-01" type="Node3D" unique_id=1521001031]
+
+[node name="PropCaixa" parent="." unique_id=2141107993 instance=ExtResource("1_ks3bm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6283407, 0, 0.36653185)
+
+[node name="prop_correnteQuebrada" parent="." unique_id=2090696226 instance=ExtResource("2_hmq5i")]
+transform = Transform3D(0.72779655, 0, 0.6857931, 0, 1, 0, -0.6857931, 0, 0.72779655, 1.4413233, 0, 1.2562405)
+
+[node name="prop_balde" parent="." unique_id=1615182640 instance=ExtResource("3_chhxe")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8821892, 0.5775989, 0.36888635)
+
+[node name="prop_corrente" parent="." unique_id=1218055737 instance=ExtResource("4_ksief")]
+transform = Transform3D(0.99575084, 0, -0.092088506, 0, 1, 0, 0.092088506, 0, 0.99575084, 0.6675668, 0, 0.85888577)
+
+[node name="prop_barril" parent="." unique_id=1462482013 instance=ExtResource("5_ks3bm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6571283, 0, 0.5650474)
+
+[node name="Prop-Lanterna" parent="." unique_id=391731555 instance=ExtResource("6_hmq5i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.24179721, 0.56542206, 0.32060146)

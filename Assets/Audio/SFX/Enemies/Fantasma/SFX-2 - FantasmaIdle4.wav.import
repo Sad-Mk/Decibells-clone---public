@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bbmpwqnlhrltq"
+path="res://.godot/imported/SFX-2 - FantasmaIdle4.wav-97099c327b518863046262d9db937358.sample"
+
+[deps]
+
+source_file="res://Assets/Audio/SFX/Enemies/Fantasma/SFX-2 - FantasmaIdle4.wav"
+dest_files=["res://.godot/imported/SFX-2 - FantasmaIdle4.wav-97099c327b518863046262d9db937358.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

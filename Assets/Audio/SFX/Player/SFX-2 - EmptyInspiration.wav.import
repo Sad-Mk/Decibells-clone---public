@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bymcdyok8lcao"
+path="res://.godot/imported/SFX-2 - EmptyInspiration.wav-9d49d2595740de7de3012e6acf22daf6.sample"
+
+[deps]
+
+source_file="res://Assets/Audio/SFX/Player/SFX-2 - EmptyInspiration.wav"
+dest_files=["res://.godot/imported/SFX-2 - EmptyInspiration.wav-9d49d2595740de7de3012e6acf22daf6.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

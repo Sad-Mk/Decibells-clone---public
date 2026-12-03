@@ -1,0 +1,549 @@
+[gd_scene format=3 uid="uid://b217tv367qswo"]
+
+[ext_resource type="Script" uid="uid://qpu6lb0wc22i" path="res://Assets/Scripts/UI/Hud/menu-pausa/menu-pausa.gd" id="1_5r3ae"]
+[ext_resource type="Theme" uid="uid://ba5h2eocpu014" path="res://Assets/UI/Themes/Global/panel-blurn.tres" id="1_o3e1f"]
+[ext_resource type="Theme" uid="uid://by70f237luv8r" path="res://Assets/UI/Themes/Pause-Menu/button-menu_pausa.tres" id="2_5r3ae"]
+[ext_resource type="FontFile" uid="uid://gh5qij5xspj2" path="res://Assets/Fonts/KellySlab-Regular.ttf" id="2_p6tjx"]
+[ext_resource type="Texture2D" uid="uid://dq21vrg2ty4r5" path="res://Assets/Tilles/Testes/teste de menu/borda-menu-pausa.png" id="3_8d5vd"]
+[ext_resource type="Script" uid="uid://tesp4stmltpd" path="res://Assets/Scripts/UI/Hud/menu-pausa/configuracoes-menu.gd" id="6_56db6"]
+[ext_resource type="FontFile" uid="uid://gmpg6hlilrrc" path="res://Assets/Fonts/Kelly_Slab/KellySlab-Regular.ttf" id="7_6cxug"]
+[ext_resource type="Theme" uid="uid://sh77f88k30c3" path="res://Assets/UI/Themes/config-screen/option-label.tres" id="8_lwuwt"]
+[ext_resource type="Script" uid="uid://pqwim44n261q" path="res://Assets/Scripts/Systems/Audio/slider_master_volume.gd" id="9_dn077"]
+[ext_resource type="Script" uid="uid://bcg7q0rfb56q1" path="res://Assets/Scripts/Systems/Audio/slider_music_volume.gd" id="10_e6oxq"]
+[ext_resource type="Script" uid="uid://cmq40e371mcb3" path="res://Assets/Scripts/Systems/Audio/slider_volume_enemies.gd" id="11_2jj3v"]
+[ext_resource type="Script" uid="uid://c6nrubfxjeta1" path="res://Assets/Scripts/Systems/Audio/slider_volume_weapons.gd" id="12_fgq8c"]
+[ext_resource type="Script" uid="uid://h541qbtpy4w3" path="res://Assets/Scripts/Systems/Audio/slider_volume_sfx.gd" id="13_ri3jo"]
+[ext_resource type="Script" uid="uid://csxpgqhcxg5o4" path="res://Assets/Assets/Scripts/UI/Config/metronome_volume_slider.gd" id="14_oqpht"]
+[ext_resource type="Script" uid="uid://bxs73gnk3xoh2" path="res://Assets/Assets/Scripts/UI/Config/rhythm_feedback_option.gd" id="15_dt5ef"]
+[ext_resource type="Script" uid="uid://bgpe3jyrunsjt" path="res://Assets/Scripts/UI/Config/resolution_option.gd" id="16_ri3jo"]
+[ext_resource type="Script" uid="uid://r2h6tlc2t4rh" path="res://Assets/Scripts/UI/Config/fullscreen_option.gd" id="17_oqpht"]
+[ext_resource type="Script" uid="uid://c8xcvxk6m1fiq" path="res://Assets/Scripts/UI/Config/brightness_slider.gd" id="18_dt5ef"]
+[ext_resource type="Script" uid="uid://0b4akqkmlnxk" path="res://Assets/Scripts/UI/Config/fps_option.gd" id="19_5y667"]
+[ext_resource type="Script" uid="uid://cxm7a1ldk0skr" path="res://Assets/Scripts/UI/Config/damage_numbers_option.gd" id="20_4qks8"]
+[ext_resource type="Script" uid="uid://c06rqn81lvqdp" path="res://Assets/Scripts/UI/Config/run_time_option.gd" id="21_k8l5q"]
+[ext_resource type="PackedScene" path="res://Assets/Scenes/UI/hud/InventarioPausa.tscn" id="22_inventario"]
+[ext_resource type="Script" path="res://Assets/Scripts/UI/Config/accessibility_option.gd" id="accessibility_option"]
+
+[ext_resource type="PackedScene" path="res://Assets/Scenes/UI/Interface/Config-screen/controls_panel.tscn" id="23_controls"]
+
+[sub_resource type="Theme" id="Theme_8d5vd"]
+Label/colors/font_color = Color(1, 0.9490196, 0.7882353, 1)
+Label/font_sizes/font_size = 55
+Label/fonts/font = ExtResource("2_p6tjx")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5y667"]
+draw_center = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_71gxq"]
+draw_center = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_387qv"]
+draw_center = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4kefm"]
+draw_center = false
+
+[node name="MenuPausa" type="Control" unique_id=300231887]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -2.0
+offset_top = 21.0
+offset_right = -2.0
+offset_bottom = 21.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5r3ae")
+
+[node name="bg-pause-menu" type="Panel" parent="." unique_id=1398067254]
+process_mode = 3
+layout_mode = 0
+offset_left = 2.0
+offset_top = -20.0
+offset_right = 1283.0
+offset_bottom = 701.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("1_o3e1f")
+
+[node name="menu_screen" type="CanvasLayer" parent="." unique_id=1881905390]
+
+[node name="TextureRect" type="TextureRect" parent="menu_screen" unique_id=1892317313]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -578.5
+offset_top = -254.5
+offset_right = -66.5
+offset_bottom = 257.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_8d5vd")
+
+[node name="Label" type="Label" parent="menu_screen/TextureRect" unique_id=1330134967]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -109.5
+offset_top = 9.5
+offset_right = 110.5
+offset_bottom = 76.5
+grow_horizontal = 2
+theme = SubResource("Theme_8d5vd")
+theme_override_fonts/font = ExtResource("2_p6tjx")
+text = "PAUSADO"
+
+[node name="buttons" type="VBoxContainer" parent="menu_screen/TextureRect" unique_id=1357105735]
+layout_mode = 0
+offset_left = 2.5000076
+offset_top = 70.499985
+offset_right = 489.0981
+offset_bottom = 450.64557
+rotation = -0.0028412961
+alignment = 1
+
+[node name="resume" type="Button" parent="menu_screen/TextureRect/buttons" unique_id=480860818]
+layout_mode = 2
+theme = ExtResource("2_5r3ae")
+text = "Continuar"
+
+[node name="save" type="Button" parent="menu_screen/TextureRect/buttons" unique_id=640234048]
+layout_mode = 2
+theme = ExtResource("2_5r3ae")
+text = "Salvar
+"
+
+[node name="settings" type="Button" parent="menu_screen/TextureRect/buttons" unique_id=1126986966]
+layout_mode = 2
+theme = ExtResource("2_5r3ae")
+text = "Configurações"
+
+[node name="quit" type="Button" parent="menu_screen/TextureRect/buttons" unique_id=1952390685]
+layout_mode = 2
+theme = ExtResource("2_5r3ae")
+text = "Sair ao 	Menu
+"
+
+[node name="Inventario" parent="menu_screen" unique_id=1512594123 instance=ExtResource("22_inventario")]
+anchors_preset = -1
+anchor_left = 0.52
+anchor_top = 0.147
+anchor_right = 0.95
+anchor_bottom = 0.858
+offset_right = 0.0
+offset_bottom = 0.0
+grow_horizontal = 2
+grow_vertical = 2
+configuracoes_path = NodePath("../../ConfiguracoesMenu")
+
+[node name="ConfiguracoesMenu" type="Control" parent="." unique_id=1608016136]
+anchors_preset = 0
+offset_left = 627.0
+offset_top = 2.0
+offset_right = 1220.0
+offset_bottom = 685.0
+script = ExtResource("6_56db6")
+
+[node name="PainelConfig" type="Panel" parent="ConfiguracoesMenu" unique_id=1146694797]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BlocoAudio" type="VBoxContainer" parent="ConfiguracoesMenu/PainelConfig" unique_id=1375456932]
+visible = false
+layout_mode = 0
+offset_left = 1.0
+offset_top = 59.0
+offset_right = 589.0
+offset_bottom = 406.0
+
+[node name="titulo-audio" type="Label" parent="ConfiguracoesMenu/PainelConfig/BlocoAudio" unique_id=809569264]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("7_6cxug")
+theme_override_font_sizes/font_size = 25
+text = "Definições de Volume e Áudio"
+horizontal_alignment = 1
+
+[node name="op-volume" type="HBoxContainer" parent="ConfiguracoesMenu/PainelConfig/BlocoAudio" unique_id=394901791]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="labels" type="VBoxContainer" parent="ConfiguracoesMenu/PainelConfig/BlocoAudio/op-volume" unique_id=1392258295]
+layout_mode = 2
+
+[node name="volume-geral" type="Label" parent="ConfiguracoesMenu/PainelConfig/BlocoAudio/op-volume/labels" unique_id=349879035]
+layout_mode = 2
+theme = ExtResource("8_lwuwt")
+text = "Volume Geral:"
+horizontal_alignment = 2
+
+[node name="volume-musica" type="Label" parent="ConfiguracoesMenu/PainelConfig/BlocoAudio/op-volume/labels" unique_id=263076077]
+layout_mode = 2
+theme = ExtResource("8_lwuwt")
+text = "Volume da Música:"
+horizontal_alignment = 2
+
+[node name="volume-inimigos" type="Label" parent="ConfiguracoesMenu/PainelConfig/BlocoAudio/op-volume/labels" unique_id=1287234369]
+layout_mode = 2
+theme = ExtResource("8_lwuwt")
+text = "Volume dos Inimigos:"
+horizontal_alignment = 2
+
+[node name="volume-instrumentos" type="Label" parent="ConfiguracoesMenu/PainelConfig/BlocoAudio/op-volume/labels" unique_id=282059318]
+layout_mode = 2
+theme = ExtResource("8_lwuwt")
+text = "Volume dos Instrumentos:"
+horizontal_alignment = 2
+
+[node name="volume-efeitos-sonidos" type="Label" parent="ConfiguracoesMenu/PainelConfig/BlocoAudio/op-volume/labels" unique_id=889747715]
+layout_mode = 2
+theme = ExtResource("8_lwuwt")
+text = "Volume dos Efeitos Sonoros:"
+horizontal_alignment = 2
+
+[node name="sliders" type="VBoxContainer" parent="ConfiguracoesMenu/PainelConfig/BlocoAudio/op-volume" unique_id=140197512]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="HSlider-master" type="HSlider" parent="ConfiguracoesMenu/PainelConfig/BlocoAudio/op-volume/sliders" unique_id=809736816]
+layout_mode = 2
+size_flags_vertical = 3
+min_value = 0.001
+max_value = 1.0
+step = 0.05
+value = 1.0
+script = ExtResource("9_dn077")
+
+[node name="HSlider-music" type="HSlider" parent="ConfiguracoesMenu/PainelConfig/BlocoAudio/op-volume/sliders" unique_id=644745668]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+min_value = 0.001
+max_value = 1.0
+step = 0.05
+value = 1.0
+script = ExtResource("10_e6oxq")
+
+[node name="HSlider-enemies" type="HSlider" parent="ConfiguracoesMenu/PainelConfig/BlocoAudio/op-volume/sliders" unique_id=1879140958]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+min_value = 0.001
+max_value = 1.0
+step = 0.05
+value = 1.0
+script = ExtResource("11_2jj3v")
+
+[node name="HSlider-weapons" type="HSlider" parent="ConfiguracoesMenu/PainelConfig/BlocoAudio/op-volume/sliders" unique_id=599579620]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+min_value = 0.001
+max_value = 1.0
+step = 0.05
+value = 1.0
+script = ExtResource("12_fgq8c")
+
+[node name="HSlider-SFX" type="HSlider" parent="ConfiguracoesMenu/PainelConfig/BlocoAudio/op-volume/sliders" unique_id=780288966]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+min_value = 0.001
+max_value = 1.0
+step = 0.05
+value = 1.0
+script = ExtResource("13_ri3jo")
+
+[node name="volumes-opcionais" type="Label" parent="ConfiguracoesMenu/PainelConfig/BlocoAudio" unique_id=1190490841]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("7_6cxug")
+theme_override_font_sizes/font_size = 25
+text = "Informações opcionais de Volume"
+horizontal_alignment = 1
+
+[node name="ad-audio" type="VBoxContainer" parent="ConfiguracoesMenu/PainelConfig/BlocoAudio" unique_id=1877636591]
+layout_mode = 2
+
+[node name="audio-metronomo" type="HBoxContainer" parent="ConfiguracoesMenu/PainelConfig/BlocoAudio/ad-audio" unique_id=514254599]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Label" type="Label" parent="ConfiguracoesMenu/PainelConfig/BlocoAudio/ad-audio/audio-metronomo" unique_id=271692784]
+layout_mode = 2
+theme = ExtResource("8_lwuwt")
+text = "Volume do metrônomo:"
+
+[node name="MetronomeSlider" type="HSlider" parent="ConfiguracoesMenu/PainelConfig/BlocoAudio/ad-audio/audio-metronomo" unique_id=78629944]
+custom_minimum_size = Vector2(140, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+max_value = 1.0
+step = 0.01
+value = 1.0
+script = ExtResource("14_oqpht")
+
+[node name="audio-errar-nota" type="HBoxContainer" parent="ConfiguracoesMenu/PainelConfig/BlocoAudio/ad-audio" unique_id=2109650478]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Label" type="Label" parent="ConfiguracoesMenu/PainelConfig/BlocoAudio/ad-audio/audio-errar-nota" unique_id=858257001]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("8_lwuwt")
+text = "Feedback ao errar uma nota:"
+
+[node name="FeedbackOption" type="OptionButton" parent="ConfiguracoesMenu/PainelConfig/BlocoAudio/ad-audio/audio-errar-nota" unique_id=789633776]
+custom_minimum_size = Vector2(260, 0)
+layout_mode = 2
+theme = ExtResource("8_lwuwt")
+theme_override_fonts/font = ExtResource("2_p6tjx")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_5y667")
+flat = true
+selected = 0
+item_count = 3
+popup/item_0/text = "Normal"
+popup/item_0/id = 0
+popup/item_1/text = "Sem Feedback"
+popup/item_1/id = 1
+popup/item_2/text = "Sem Notas Erradas"
+popup/item_2/id = 2
+script = ExtResource("15_dt5ef")
+
+[node name="BlocoVideo" type="VBoxContainer" parent="ConfiguracoesMenu/PainelConfig" unique_id=1245204626]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 71.0
+offset_right = 576.0
+offset_bottom = 566.0
+theme_override_constants/separation = 4
+
+[node name="gap-telas" type="Label" parent="ConfiguracoesMenu/PainelConfig/BlocoVideo" unique_id=1585258566]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("7_6cxug")
+theme_override_font_sizes/font_size = 25
+text = "Definições de tela"
+horizontal_alignment = 1
+
+[node name="op-def" type="VBoxContainer" parent="ConfiguracoesMenu/PainelConfig/BlocoVideo" unique_id=2084219636]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="resolution_option_button" type="OptionButton" parent="ConfiguracoesMenu/PainelConfig/BlocoVideo/op-def" unique_id=641930973]
+layout_mode = 2
+theme = ExtResource("8_lwuwt")
+theme_override_constants/h_separation = 4
+theme_override_fonts/font = ExtResource("2_p6tjx")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_71gxq")
+toggle_mode = false
+flat = true
+selected = 0
+fit_to_longest_item = false
+item_count = 1
+popup/item_0/text = "Resolução"
+popup/item_0/id = 0
+script = ExtResource("16_ri3jo")
+
+[node name="fullscreen_check_button" type="CheckButton" parent="ConfiguracoesMenu/PainelConfig/BlocoVideo/op-def" unique_id=1907846792]
+layout_mode = 2
+theme_override_constants/h_separation = 0
+theme_override_fonts/font = ExtResource("2_p6tjx")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_387qv")
+action_mode = 0
+text = "Tela cheia"
+script = ExtResource("17_oqpht")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ConfiguracoesMenu/PainelConfig/BlocoVideo/op-def" unique_id=1017862545]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="brightness_label" type="Label" parent="ConfiguracoesMenu/PainelConfig/BlocoVideo/op-def/HBoxContainer" unique_id=1700625220]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("7_6cxug")
+theme_override_font_sizes/font_size = 25
+text = "Brilho:"
+
+[node name="brightness_slider" type="HSlider" parent="ConfiguracoesMenu/PainelConfig/BlocoVideo/op-def/HBoxContainer" unique_id=1468958880]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme = ExtResource("8_lwuwt")
+min_value = 0.5
+max_value = 1.5
+step = 0.05
+value = 1.0
+script = ExtResource("18_dt5ef")
+
+[node name="fps_option_button" type="OptionButton" parent="ConfiguracoesMenu/PainelConfig/BlocoVideo/op-def" unique_id=1279136084]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("7_6cxug")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_4kefm")
+flat = true
+selected = 0
+item_count = 1
+popup/item_0/text = "Limite de quadros"
+popup/item_0/id = 0
+script = ExtResource("19_5y667")
+
+[node name="gap-opcionais" type="Label" parent="ConfiguracoesMenu/PainelConfig/BlocoVideo" unique_id=340126164]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("7_6cxug")
+theme_override_font_sizes/font_size = 25
+text = "Informações opcionais do Hud"
+horizontal_alignment = 1
+
+[node name="ad-telas" type="VBoxContainer" parent="ConfiguracoesMenu/PainelConfig/BlocoVideo" unique_id=1508476907]
+layout_mode = 2
+
+[node name="nd-baixas" type="CheckButton" parent="ConfiguracoesMenu/PainelConfig/BlocoVideo/ad-telas" unique_id=1621138348]
+layout_mode = 2
+theme = ExtResource("8_lwuwt")
+theme_override_fonts/font = ExtResource("2_p6tjx")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_387qv")
+button_pressed = true
+text = "Mostrar danos causados"
+script = ExtResource("20_4qks8")
+
+[node name="ind-tempo-run" type="CheckButton" parent="ConfiguracoesMenu/PainelConfig/BlocoVideo/ad-telas" unique_id=1643174759]
+layout_mode = 2
+theme = ExtResource("8_lwuwt")
+theme_override_fonts/font = ExtResource("2_p6tjx")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_387qv")
+button_pressed = true
+text = "Mostrar o tempo de jogo"
+script = ExtResource("21_k8l5q")
+
+[node name="BlocoAcessibilidade" type="VBoxContainer" parent="ConfiguracoesMenu/PainelConfig"]
+visible = false
+layout_mode = 0
+offset_left = 24.0
+offset_top = 71.0
+offset_right = 576.0
+offset_bottom = 566.0
+theme_override_constants/separation = 4
+
+[node name="titulo-acessibilidade" type="Label" parent="ConfiguracoesMenu/PainelConfig/BlocoAcessibilidade"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("7_6cxug")
+theme_override_font_sizes/font_size = 25
+text = "Opções de acessibilidade"
+horizontal_alignment = 1
+
+[node name="DestacarPortas" type="CheckButton" parent="ConfiguracoesMenu/PainelConfig/BlocoAcessibilidade"]
+layout_mode = 2
+theme = ExtResource("8_lwuwt")
+theme_override_fonts/font = ExtResource("2_p6tjx")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_387qv")
+button_pressed = true
+text = "Destacar portas não exploradas"
+script = ExtResource("accessibility_option")
+option = 0
+
+[node name="MiraAutomatica" type="CheckButton" parent="ConfiguracoesMenu/PainelConfig/BlocoAcessibilidade"]
+layout_mode = 2
+theme = ExtResource("8_lwuwt")
+theme_override_fonts/font = ExtResource("2_p6tjx")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_387qv")
+text = "Mira automática"
+script = ExtResource("accessibility_option")
+option = 1
+
+[node name="MostrarTutorial" type="CheckButton" parent="ConfiguracoesMenu/PainelConfig/BlocoAcessibilidade"]
+layout_mode = 2
+theme = ExtResource("8_lwuwt")
+theme_override_fonts/font = ExtResource("2_p6tjx")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_387qv")
+button_pressed = true
+text = "Mostrar tutorial no começo da partida"
+script = ExtResource("accessibility_option")
+option = 2
+
+[node name="BlocoControles" parent="ConfiguracoesMenu/PainelConfig" instance=ExtResource("23_controls")]
+visible = false
+layout_mode = 0
+offset_left = 24.0
+offset_top = 58.0
+offset_right = 576.0
+offset_bottom = 605.0
+
+[node name="BotaoAudio" type="Button" parent="ConfiguracoesMenu/PainelConfig" unique_id=1609559346]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 7.0
+offset_right = 110.0
+offset_bottom = 38.0
+text = "Áudio"
+
+[node name="BotaoVideo" type="Button" parent="ConfiguracoesMenu/PainelConfig" unique_id=816876365]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 7.0
+offset_right = 212.0
+offset_bottom = 38.0
+text = "Vídeo"
+
+[node name="BotaoControles" type="Button" parent="ConfiguracoesMenu/PainelConfig"]
+layout_mode = 0
+offset_left = 222.0
+offset_top = 7.0
+offset_right = 350.0
+offset_bottom = 38.0
+text = "Controles"
+
+[node name="BotaoAcessibilidade" type="Button" parent="ConfiguracoesMenu/PainelConfig"]
+layout_mode = 0
+offset_left = 360.0
+offset_top = 7.0
+offset_right = 576.0
+offset_bottom = 38.0
+text = "Acessibilidade"
+
+[node name="BotaoFechar" type="Button" parent="ConfiguracoesMenu/PainelConfig" unique_id=1573267491]
+layout_mode = 0
+offset_left = 522.0
+offset_top = 625.0
+offset_right = 583.0
+offset_bottom = 656.0
+text = "Fechar
+"
+
+[connection signal="pressed" from="menu_screen/TextureRect/buttons/resume" to="." method="_on_resume_pressed"]
+[connection signal="pressed" from="menu_screen/TextureRect/buttons/save" to="." method="_on_save_pressed"]
+[connection signal="pressed" from="menu_screen/TextureRect/buttons/settings" to="." method="_on_settings_pressed"]
+[connection signal="pressed" from="menu_screen/TextureRect/buttons/quit" to="." method="_on_quit_pressed"]
+[connection signal="mouse_entered" from="ConfiguracoesMenu/PainelConfig/BlocoVideo/op-def/resolution_option_button" to="ConfiguracoesMenu" method="_on_resolution_option_button_mouse_entered"]
+[connection signal="mouse_exited" from="ConfiguracoesMenu/PainelConfig/BlocoVideo/op-def/resolution_option_button" to="ConfiguracoesMenu" method="_on_resolution_option_button_mouse_exited"]
+[connection signal="drag_ended" from="ConfiguracoesMenu/PainelConfig/BlocoVideo/op-def/HBoxContainer/brightness_slider" to="ConfiguracoesMenu" method="_on_brightness_slider_drag_ended"]
+[connection signal="drag_started" from="ConfiguracoesMenu/PainelConfig/BlocoVideo/op-def/HBoxContainer/brightness_slider" to="ConfiguracoesMenu" method="_on_brightness_slider_drag_started"]
+[connection signal="mouse_entered" from="ConfiguracoesMenu/PainelConfig/BlocoVideo/op-def/HBoxContainer/brightness_slider" to="ConfiguracoesMenu" method="_on_brightness_slider_mouse_entered"]
+[connection signal="mouse_exited" from="ConfiguracoesMenu/PainelConfig/BlocoVideo/op-def/HBoxContainer/brightness_slider" to="ConfiguracoesMenu" method="_on_brightness_slider_mouse_exited"]
+[connection signal="mouse_entered" from="ConfiguracoesMenu/PainelConfig/BlocoVideo/op-def/fps_option_button" to="ConfiguracoesMenu" method="_on_fps_option_button_mouse_entered"]
+[connection signal="mouse_exited" from="ConfiguracoesMenu/PainelConfig/BlocoVideo/op-def/fps_option_button" to="ConfiguracoesMenu" method="_on_fps_option_button_mouse_exited"]
+[connection signal="pressed" from="ConfiguracoesMenu/PainelConfig/BotaoAudio" to="ConfiguracoesMenu" method="_on_botao_audio_pressed"]
+[connection signal="pressed" from="ConfiguracoesMenu/PainelConfig/BotaoVideo" to="ConfiguracoesMenu" method="_on_botao_video_pressed"]
+[connection signal="pressed" from="ConfiguracoesMenu/PainelConfig/BotaoControles" to="ConfiguracoesMenu" method="_on_botao_controles_pressed"]
+[connection signal="pressed" from="ConfiguracoesMenu/PainelConfig/BotaoAcessibilidade" to="ConfiguracoesMenu" method="_on_botao_acessibilidade_pressed"]
+[connection signal="pressed" from="ConfiguracoesMenu/PainelConfig/BotaoFechar" to="ConfiguracoesMenu" method="fechar"]

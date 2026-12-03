@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dghddd25q4kor"
+path="res://.godot/imported/SFX - ApplauseAmbient1.wav-7fa84f5f7e877e1c317f0665ca4088e7.sample"
+
+[deps]
+
+source_file="res://Assets/Audio/SFX/Enemies/Touro/ambient/SFX - ApplauseAmbient1.wav"
+dest_files=["res://.godot/imported/SFX - ApplauseAmbient1.wav-7fa84f5f7e877e1c317f0665ca4088e7.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

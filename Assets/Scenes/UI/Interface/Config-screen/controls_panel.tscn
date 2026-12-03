@@ -1,0 +1,7 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Assets/Scripts/UI/Config/controls_panel.gd" id="1_controls"]
+
+[node name="ControlsPanel" type="VBoxContainer"]
+size_flags_horizontal = 3
+script = ExtResource("1_controls")

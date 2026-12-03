@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bme0bifm8f6tk"
+path="res://.godot/imported/Boss fight-Metronome.wav-ab08c893b67975cc141a9a00953a4bb8.sample"
+
+[deps]
+
+source_file="res://Assets/Audio/Music/Boss Fight Theme/Boss fight-Metronome.wav"
+dest_files=["res://.godot/imported/Boss fight-Metronome.wav-ab08c893b67975cc141a9a00953a4bb8.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

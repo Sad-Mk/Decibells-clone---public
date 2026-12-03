@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://ccqy4c387ugwy"]
+
+[ext_resource type="PackedScene" uid="uid://dqxhx3mqukom5" path="res://Assets/Scenes/3D/Props/prop-carcereiro/prop_barril.tscn" id="1_g4vf5"]
+[ext_resource type="PackedScene" uid="uid://cucd7tj4ijb7s" path="res://Assets/Scenes/3D/Props/prop-salas/prop_prisãoCilindrica.tscn" id="2_lr1nn"]
+[ext_resource type="PackedScene" uid="uid://dhmo2dllkoyqb" path="res://Assets/Scenes/3D/Props/prop-salas/prop_lanterna.tscn" id="3_scqve"]
+
+[node name="CJTP-CSE-01" type="Node3D" unique_id=317863341]
+
+[node name="prop_barril" parent="." unique_id=1462482013 instance=ExtResource("1_g4vf5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.49405873, 0, 0.4372272)
+
+[node name="prop_barril2" parent="." unique_id=1740295050 instance=ExtResource("1_g4vf5")]
+transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, 0.7956409, 0.40688556, 0.3885237)
+
+[node name="prop_barril3" parent="." unique_id=813318951 instance=ExtResource("1_g4vf5")]
+transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, 0.014006913, 0.40688556, 1.1798803)
+
+[node name="prop_prisão_cilindrica" parent="." unique_id=1147675333 instance=ExtResource("2_lr1nn")]
+transform = Transform3D(0.4, 0, 0, 0, 0.4, 0, 0, 0, 0.4, 1.4369057, 0, 1.0839895)
+
+[node name="Prop-Lanterna" parent="." unique_id=391731555 instance=ExtResource("3_scqve")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.37281716, 1.1689636, 0.36538672)
+
+[node name="Prop-Lanterna2" parent="." unique_id=217956573 instance=ExtResource("3_scqve")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7202897, -0.01345031, 0.83306205)

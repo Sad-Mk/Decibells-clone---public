@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://cbb6hybrx8mku"]
+
+[ext_resource type="Script" uid="uid://bryvwhaq24yxn" path="res://Assets/Scripts/UI/hud/run_time_hud.gd" id="1_clock"]
+[ext_resource type="FontFile" uid="uid://gmpg6hlilrrc" path="res://Assets/Fonts/Kelly_Slab/KellySlab-Regular.ttf" id="2_font"]
+
+[node name="RunTimeHUD" type="CanvasLayer" unique_id=700746633]
+layer = 4
+script = ExtResource("1_clock")
+
+[node name="Screen" type="Control" parent="." unique_id=1661809041]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="TimeLabel" type="Label" parent="Screen" unique_id=2029256896]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -754.0
+offset_top = 2.0
+offset_right = -538.0
+offset_bottom = 42.0
+grow_horizontal = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.05, 0.02, 0.02, 0.95)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 28
+text = "00:00"
+horizontal_alignment = 1

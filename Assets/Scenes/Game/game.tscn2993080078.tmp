@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://t0f0psl61g53"]
+
+[ext_resource type="PackedScene" uid="uid://b217tv367qswo" path="res://Assets/Scenes/UI/hud/menu_pausa.tscn" id="1_e4vwg"]
+[ext_resource type="PackedScene" uid="uid://wgx42wpnalpt" path="res://Assets/Scenes/map/wordMap.tscn" id="1_i81w5"]
+[ext_resource type="Script" uid="uid://bvbgfvw1m818" path="res://Assets/Scripts/Systems/Game-initialize/game_iniciar.gd" id="1_rktl3"]
+[ext_resource type="Script" uid="uid://b40utqonlugt3" path="res://Assets/Scripts/Player/camera_2d_player.gd" id="3_3856v"]
+[ext_resource type="PackedScene" uid="uid://ce63umslldktn" path="res://Assets/Scenes/UI/information/player-ig-info/LifeBar.tscn" id="3_rktl3"]
+[ext_resource type="PackedScene" uid="uid://cvj3jgmepqe7s" path="res://Assets/Scenes/UI/hud/sistema-ritmo/RhythmSystem.tscn" id="5_e4vwg"]
+
+[node name="Game" type="Node2D" unique_id=710368072]
+script = ExtResource("1_rktl3")
+
+[node name="RhythmSystem" parent="." unique_id=1511935454 instance=ExtResource("5_e4vwg")]
+
+[node name="LifeBar" parent="." unique_id=555410726 instance=ExtResource("3_rktl3")]
+
+[node name="MenuPausa" parent="." unique_id=300231887 instance=ExtResource("1_e4vwg")]
+metadata/_edit_use_anchors_ = true
+
+[node name="WordMap" parent="." unique_id=651798037 instance=ExtResource("1_i81w5")]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1577182777]
+visible = false
+position = Vector2(4, 1)
+zoom = Vector2(1.2, 1.2)
+script = ExtResource("3_3856v")

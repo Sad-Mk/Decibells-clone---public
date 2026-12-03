@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bq3xlvjkokrxn"]
+
+[ext_resource type="Script" uid="uid://hw21wenqsbhy" path="res://Assets/Scripts/Systems/GameWord/3D/word3d-generator.gd" id="1_bb2og"]
+[ext_resource type="Script" uid="uid://0547sytb102n" path="res://Assets/Scripts/Systems/Debug/camera3d.gd" id="2_gkwdu"]
+
+[node name="Word3Dmap" type="Node3D" unique_id=495370034]
+script = ExtResource("1_bb2og")
+main_room_count = null
+corridor_room_count = null
+branch_count = null
+loop_count = null
+rooms_path = null
+random_seed = null
+use_random_seed = null
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1487463172]
+script = ExtResource("2_gkwdu")

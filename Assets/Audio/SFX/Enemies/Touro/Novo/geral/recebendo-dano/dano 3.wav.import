@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c64k6udkjd11e"
+path="res://.godot/imported/dano 3.wav-343653dc617ca8a4c6a34a284f63b9fa.sample"
+
+[deps]
+
+source_file="res://Assets/Audio/SFX/Enemies/Touro/Novo/geral/recebendo-dano/dano 3.wav"
+dest_files=["res://.godot/imported/dano 3.wav-343653dc617ca8a4c6a34a284f63b9fa.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

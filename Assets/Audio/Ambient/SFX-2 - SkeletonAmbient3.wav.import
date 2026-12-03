@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bhj2sxnipf12d"
+path="res://.godot/imported/SFX-2 - SkeletonAmbient3.wav-048422e26b4e79e17cb81fbc80f9ed10.sample"
+
+[deps]
+
+source_file="res://Assets/Audio/Ambient/SFX-2 - SkeletonAmbient3.wav"
+dest_files=["res://.godot/imported/SFX-2 - SkeletonAmbient3.wav-048422e26b4e79e17cb81fbc80f9ed10.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

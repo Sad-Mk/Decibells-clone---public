@@ -1,0 +1,559 @@
+[gd_scene format=3 uid="uid://b5lg6b7ugbk5"]
+
+[ext_resource type="Script" uid="uid://bj7q570qf3hle" path="res://Assets/Scripts/UI/Config/config-screen.gd" id="1_kblky"]
+[ext_resource type="FontFile" uid="uid://gmpg6hlilrrc" path="res://Assets/Fonts/Kelly_Slab/KellySlab-Regular.ttf" id="2_237fu"]
+[ext_resource type="Theme" uid="uid://sh77f88k30c3" path="res://Assets/UI/Themes/config-screen/option-label.tres" id="2_tphma"]
+[ext_resource type="Theme" uid="uid://di5i2wn25ho3s" path="res://Assets/UI/Themes/config-screen/buttons.tres" id="2_uln5u"]
+[ext_resource type="FontFile" uid="uid://gh5qij5xspj2" path="res://Assets/Fonts/KellySlab-Regular.ttf" id="4_4wfka"]
+[ext_resource type="Texture2D" uid="uid://bx7p7fk8v3xt3" path="res://Assets/Tilles/telas-interface/background-config-screen.png" id="4_iw0uh"]
+[ext_resource type="Script" uid="uid://bgpe3jyrunsjt" path="res://Assets/Scripts/UI/Config/resolution_option.gd" id="5_4wfka"]
+[ext_resource type="Script" uid="uid://r2h6tlc2t4rh" path="res://Assets/Scripts/UI/Config/fullscreen_option.gd" id="6_kcn8y"]
+[ext_resource type="Script" uid="uid://0b4akqkmlnxk" path="res://Assets/Scripts/UI/Config/fps_option.gd" id="8_qsvqh"]
+[ext_resource type="Script" uid="uid://c8xcvxk6m1fiq" path="res://Assets/Scripts/UI/Config/brightness_slider.gd" id="8_v1pwn"]
+[ext_resource type="Script" uid="uid://bcg7q0rfb56q1" path="res://Assets/Scripts/Systems/Audio/slider_music_volume.gd" id="9_v1pwn"]
+[ext_resource type="Script" uid="uid://cmq40e371mcb3" path="res://Assets/Scripts/Systems/Audio/slider_volume_enemies.gd" id="10_4pbio"]
+[ext_resource type="Script" uid="uid://pqwim44n261q" path="res://Assets/Scripts/Systems/Audio/slider_master_volume.gd" id="10_ywbon"]
+[ext_resource type="Script" uid="uid://c6nrubfxjeta1" path="res://Assets/Scripts/Systems/Audio/slider_volume_weapons.gd" id="11_ddsnu"]
+[ext_resource type="Script" uid="uid://h541qbtpy4w3" path="res://Assets/Scripts/Systems/Audio/slider_volume_sfx.gd" id="12_8dgk2"]
+[ext_resource type="Script" uid="uid://cxm7a1ldk0skr" path="res://Assets/Scripts/UI/Config/damage_numbers_option.gd" id="13_damage_numbers"]
+[ext_resource type="Script" uid="uid://c06rqn81lvqdp" path="res://Assets/Scripts/UI/Config/run_time_option.gd" id="14_run_time"]
+[ext_resource type="Script" uid="uid://csxpgqhcxg5o4" path="res://Assets/Assets/Scripts/UI/Config/metronome_volume_slider.gd" id="15_metronome"]
+[ext_resource type="Script" uid="uid://bxs73gnk3xoh2" path="res://Assets/Assets/Scripts/UI/Config/rhythm_feedback_option.gd" id="16_feedback"]
+[ext_resource type="PackedScene" path="res://Assets/Scenes/UI/Interface/Config-screen/controls_panel.tscn" id="17_controls"]
+[ext_resource type="Script" path="res://Assets/Scripts/UI/Config/accessibility_option.gd" id="accessibility_option"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_no5bj"]
+bg_color = Color(0.606019, 0.024906162, 0, 1)
+
+[sub_resource type="Theme" id="Theme_bunfr"]
+Label/font_sizes/font_size = 30
+Label/fonts/font = null
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6vxay"]
+bg_color = Color(0.3647059, 0.05490196, 0.09019608, 0.6666667)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g4v7s"]
+draw_center = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v1pwn"]
+draw_center = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4grny"]
+draw_center = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_57qmd"]
+bg_color = Color(0.3647059, 0.05490196, 0.09019608, 0.6666667)
+
+[node name="ConfigScreen" type="Control" unique_id=1484845149]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_kblky")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1269641715]
+
+[node name="config-menu" type="Control" parent="CanvasLayer" unique_id=1710258380]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+
+[node name="Panel" type="Panel" parent="CanvasLayer/config-menu" unique_id=1241383889]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 0.028
+offset_top = 28.0
+offset_right = 312.0
+offset_bottom = 65.84
+theme_override_styles/panel = SubResource("StyleBoxFlat_no5bj")
+
+[node name="titulo" type="Label" parent="CanvasLayer/config-menu/Panel" unique_id=1399494304]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 4.0
+offset_right = 280.0
+offset_bottom = 52.0
+theme = SubResource("Theme_bunfr")
+theme_override_fonts/font = ExtResource("2_237fu")
+theme_override_font_sizes/font_size = 38
+text = "Configurações"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/config-menu" unique_id=889634786]
+layout_mode = 0
+offset_left = 69.0
+offset_top = 188.0
+offset_right = 348.0
+offset_bottom = 454.0
+theme_override_constants/separation = 4
+
+[node name="tela-e-video" type="Button" parent="CanvasLayer/config-menu/VBoxContainer" unique_id=786250708]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme = ExtResource("2_uln5u")
+text = "Tela e video"
+
+[node name="audio" type="Button" parent="CanvasLayer/config-menu/VBoxContainer" unique_id=193907620]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme = ExtResource("2_uln5u")
+text = "Audio"
+
+[node name="controles" type="Button" parent="CanvasLayer/config-menu/VBoxContainer" unique_id=981069807]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme = ExtResource("2_uln5u")
+text = "Controles"
+
+[node name="acessibilidade" type="Button" parent="CanvasLayer/config-menu/VBoxContainer"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme = ExtResource("2_uln5u")
+text = "Acessibilidade"
+
+[node name="voltar" type="Button" parent="CanvasLayer/config-menu/VBoxContainer" unique_id=1831496879]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme = ExtResource("2_uln5u")
+text = "Voltar"
+
+[node name="tela-e-video" type="CanvasLayer" parent="CanvasLayer/config-menu" unique_id=1750971200]
+
+[node name="Panel-tela-video" type="Panel" parent="CanvasLayer/config-menu/tela-e-video" unique_id=1786579012]
+offset_left = 435.0
+offset_top = 94.0
+offset_right = 1203.0
+offset_bottom = 589.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_6vxay")
+
+[node name="op-tela" type="VBoxContainer" parent="CanvasLayer/config-menu/tela-e-video/Panel-tela-video" unique_id=878961891]
+layout_mode = 0
+offset_left = 24.0
+offset_right = 744.0
+offset_bottom = 495.0
+theme_override_constants/separation = 4
+
+[node name="gap-telas" type="Label" parent="CanvasLayer/config-menu/tela-e-video/Panel-tela-video/op-tela" unique_id=1335250895]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_237fu")
+theme_override_font_sizes/font_size = 25
+text = "Definições de tela"
+horizontal_alignment = 1
+
+[node name="op-def" type="VBoxContainer" parent="CanvasLayer/config-menu/tela-e-video/Panel-tela-video/op-tela" unique_id=164379771]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="resolution_option_button" type="OptionButton" parent="CanvasLayer/config-menu/tela-e-video/Panel-tela-video/op-tela/op-def" unique_id=184347826]
+layout_mode = 2
+theme = ExtResource("2_tphma")
+theme_override_constants/h_separation = 4
+theme_override_fonts/font = ExtResource("4_4wfka")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_g4v7s")
+toggle_mode = false
+flat = true
+selected = 0
+fit_to_longest_item = false
+item_count = 1
+popup/item_0/text = "Resolução"
+popup/item_0/id = 0
+script = ExtResource("5_4wfka")
+
+[node name="fullscreen_check_button" type="CheckButton" parent="CanvasLayer/config-menu/tela-e-video/Panel-tela-video/op-tela/op-def" unique_id=993069947]
+layout_mode = 2
+theme_override_constants/h_separation = 0
+theme_override_fonts/font = ExtResource("4_4wfka")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_v1pwn")
+action_mode = 0
+text = "Tela cheia"
+script = ExtResource("6_kcn8y")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/config-menu/tela-e-video/Panel-tela-video/op-tela/op-def" unique_id=332407933]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="brightness_label" type="Label" parent="CanvasLayer/config-menu/tela-e-video/Panel-tela-video/op-tela/op-def/HBoxContainer" unique_id=958745166]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_237fu")
+theme_override_font_sizes/font_size = 25
+text = "Brilho:"
+
+[node name="brightness_slider" type="HSlider" parent="CanvasLayer/config-menu/tela-e-video/Panel-tela-video/op-tela/op-def/HBoxContainer" unique_id=275989158]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme = ExtResource("2_tphma")
+min_value = 0.5
+max_value = 1.5
+step = 0.05
+value = 1.0
+script = ExtResource("8_v1pwn")
+
+[node name="fps_option_button" type="OptionButton" parent="CanvasLayer/config-menu/tela-e-video/Panel-tela-video/op-tela/op-def" unique_id=1126665201]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_237fu")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_4grny")
+flat = true
+selected = 0
+item_count = 1
+popup/item_0/text = "Limite de quadros"
+popup/item_0/id = 0
+script = ExtResource("8_qsvqh")
+
+[node name="gap-opcionais" type="Label" parent="CanvasLayer/config-menu/tela-e-video/Panel-tela-video/op-tela" unique_id=1543610262]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_237fu")
+theme_override_font_sizes/font_size = 25
+text = "Informações opcionais do Hud"
+horizontal_alignment = 1
+
+[node name="ad-telas" type="VBoxContainer" parent="CanvasLayer/config-menu/tela-e-video/Panel-tela-video/op-tela" unique_id=1423485936]
+layout_mode = 2
+
+[node name="nd-baixas" type="CheckButton" parent="CanvasLayer/config-menu/tela-e-video/Panel-tela-video/op-tela/ad-telas" unique_id=235596823]
+layout_mode = 2
+theme = ExtResource("2_tphma")
+theme_override_fonts/font = ExtResource("4_4wfka")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_v1pwn")
+button_pressed = true
+text = "Mostrar danos causados"
+script = ExtResource("13_damage_numbers")
+
+[node name="ind-tempo-run" type="CheckButton" parent="CanvasLayer/config-menu/tela-e-video/Panel-tela-video/op-tela/ad-telas" unique_id=1228893230]
+layout_mode = 2
+theme = ExtResource("2_tphma")
+theme_override_fonts/font = ExtResource("4_4wfka")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_v1pwn")
+button_pressed = true
+text = "Mostrar o tempo de jogo"
+script = ExtResource("14_run_time")
+
+[node name="audio" type="CanvasLayer" parent="CanvasLayer/config-menu" unique_id=991923127]
+
+[node name="Panel-audio" type="Panel" parent="CanvasLayer/config-menu/audio" unique_id=1237672679]
+offset_left = 435.0
+offset_top = 94.0
+offset_right = 1203.0
+offset_bottom = 589.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_57qmd")
+
+[node name="op-audio" type="VBoxContainer" parent="CanvasLayer/config-menu/audio/Panel-audio" unique_id=1760369387]
+layout_mode = 0
+offset_left = 14.0
+offset_top = 11.0
+offset_right = 755.0
+offset_bottom = 358.0
+
+[node name="titulo-audio" type="Label" parent="CanvasLayer/config-menu/audio/Panel-audio/op-audio" unique_id=453448958]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_237fu")
+theme_override_font_sizes/font_size = 25
+text = "Definições de Volume e Áudio"
+horizontal_alignment = 1
+
+[node name="op-volume" type="HBoxContainer" parent="CanvasLayer/config-menu/audio/Panel-audio/op-audio" unique_id=1266746413]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="labels" type="VBoxContainer" parent="CanvasLayer/config-menu/audio/Panel-audio/op-audio/op-volume" unique_id=1269283154]
+layout_mode = 2
+
+[node name="volume-geral" type="Label" parent="CanvasLayer/config-menu/audio/Panel-audio/op-audio/op-volume/labels" unique_id=1870565157]
+layout_mode = 2
+theme = ExtResource("2_tphma")
+text = "Volume Geral:"
+horizontal_alignment = 2
+
+[node name="volume-musica" type="Label" parent="CanvasLayer/config-menu/audio/Panel-audio/op-audio/op-volume/labels" unique_id=635952669]
+layout_mode = 2
+theme = ExtResource("2_tphma")
+text = "Volume da Música:"
+horizontal_alignment = 2
+
+[node name="volume-inimigos" type="Label" parent="CanvasLayer/config-menu/audio/Panel-audio/op-audio/op-volume/labels" unique_id=1396983544]
+layout_mode = 2
+theme = ExtResource("2_tphma")
+text = "Volume dos Inimigos:"
+horizontal_alignment = 2
+
+[node name="volume-instrumentos" type="Label" parent="CanvasLayer/config-menu/audio/Panel-audio/op-audio/op-volume/labels" unique_id=829955233]
+layout_mode = 2
+theme = ExtResource("2_tphma")
+text = "Volume dos Instrumentos:"
+horizontal_alignment = 2
+
+[node name="volume-efeitos-sonidos" type="Label" parent="CanvasLayer/config-menu/audio/Panel-audio/op-audio/op-volume/labels" unique_id=1397360776]
+layout_mode = 2
+theme = ExtResource("2_tphma")
+text = "Volume dos Efeitos Sonoros:"
+horizontal_alignment = 2
+
+[node name="sliders" type="VBoxContainer" parent="CanvasLayer/config-menu/audio/Panel-audio/op-audio/op-volume" unique_id=1512174157]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="HSlider-master" type="HSlider" parent="CanvasLayer/config-menu/audio/Panel-audio/op-audio/op-volume/sliders" unique_id=1623357504]
+layout_mode = 2
+size_flags_vertical = 3
+min_value = 0.001
+max_value = 1.0
+step = 0.05
+value = 1.0
+script = ExtResource("10_ywbon")
+
+[node name="HSlider-music" type="HSlider" parent="CanvasLayer/config-menu/audio/Panel-audio/op-audio/op-volume/sliders" unique_id=1957958474]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+min_value = 0.001
+max_value = 1.0
+step = 0.05
+value = 1.0
+script = ExtResource("9_v1pwn")
+
+[node name="HSlider-enemies" type="HSlider" parent="CanvasLayer/config-menu/audio/Panel-audio/op-audio/op-volume/sliders" unique_id=1824939843]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+min_value = 0.001
+max_value = 1.0
+step = 0.05
+value = 1.0
+script = ExtResource("10_4pbio")
+
+[node name="HSlider-weapons" type="HSlider" parent="CanvasLayer/config-menu/audio/Panel-audio/op-audio/op-volume/sliders" unique_id=1302314241]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+min_value = 0.001
+max_value = 1.0
+step = 0.05
+value = 1.0
+script = ExtResource("11_ddsnu")
+
+[node name="HSlider-SFX" type="HSlider" parent="CanvasLayer/config-menu/audio/Panel-audio/op-audio/op-volume/sliders" unique_id=1708074793]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+min_value = 0.001
+max_value = 1.0
+step = 0.05
+value = 1.0
+script = ExtResource("12_8dgk2")
+
+[node name="volumes-opcionais" type="Label" parent="CanvasLayer/config-menu/audio/Panel-audio/op-audio" unique_id=1690435037]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_237fu")
+theme_override_font_sizes/font_size = 25
+text = "Informações opcionais de Volume"
+horizontal_alignment = 1
+
+[node name="ad-audio" type="VBoxContainer" parent="CanvasLayer/config-menu/audio/Panel-audio/op-audio" unique_id=1944467597]
+layout_mode = 2
+
+[node name="audio-metronomo" type="HBoxContainer" parent="CanvasLayer/config-menu/audio/Panel-audio/op-audio/ad-audio" unique_id=167411713]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Label" type="Label" parent="CanvasLayer/config-menu/audio/Panel-audio/op-audio/ad-audio/audio-metronomo" unique_id=876566516]
+layout_mode = 2
+theme = ExtResource("2_tphma")
+text = "Volume do metrônomo:"
+
+[node name="MetronomeSlider" type="HSlider" parent="CanvasLayer/config-menu/audio/Panel-audio/op-audio/ad-audio/audio-metronomo" unique_id=1379304708]
+custom_minimum_size = Vector2(140, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+max_value = 1.0
+step = 0.01
+value = 1.0
+script = ExtResource("15_metronome")
+
+[node name="audio-errar-nota" type="HBoxContainer" parent="CanvasLayer/config-menu/audio/Panel-audio/op-audio/ad-audio" unique_id=1576725672]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Label" type="Label" parent="CanvasLayer/config-menu/audio/Panel-audio/op-audio/ad-audio/audio-errar-nota" unique_id=1681968522]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("2_tphma")
+text = "Feedback ao errar uma nota:"
+
+[node name="FeedbackOption" type="OptionButton" parent="CanvasLayer/config-menu/audio/Panel-audio/op-audio/ad-audio/audio-errar-nota" unique_id=2110585160]
+custom_minimum_size = Vector2(260, 0)
+layout_mode = 2
+theme = ExtResource("2_tphma")
+theme_override_fonts/font = ExtResource("4_4wfka")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_4grny")
+flat = true
+selected = 0
+item_count = 3
+popup/item_0/text = "Normal"
+popup/item_0/id = 0
+popup/item_1/text = "Sem Feedback"
+popup/item_1/id = 1
+popup/item_2/text = "Sem Notas Erradas"
+popup/item_2/id = 2
+script = ExtResource("16_feedback")
+
+[node name="controles" type="CanvasLayer" parent="CanvasLayer/config-menu" unique_id=743901876]
+
+[node name="Panel-controles" type="Panel" parent="CanvasLayer/config-menu/controles" unique_id=1831374906]
+offset_left = 436.0
+offset_top = 92.0
+offset_right = 1204.0
+offset_bottom = 684.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_57qmd")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/config-menu/controles/Panel-controles" unique_id=423169521]
+layout_mode = 0
+offset_left = 24.0
+offset_right = 744.0
+offset_bottom = 590.0
+
+[node name="titulo-controles" type="Label" parent="CanvasLayer/config-menu/controles/Panel-controles/VBoxContainer" unique_id=2139539601]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_237fu")
+theme_override_font_sizes/font_size = 25
+text = "Definições de Controles"
+horizontal_alignment = 1
+
+[node name="ControlsPanel" parent="CanvasLayer/config-menu/controles/Panel-controles/VBoxContainer" instance=ExtResource("17_controls")]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="acessibilidade" type="CanvasLayer" parent="CanvasLayer/config-menu"]
+
+[node name="Panel-acessibilidade" type="Panel" parent="CanvasLayer/config-menu/acessibilidade"]
+visible = false
+offset_left = 435.0
+offset_top = 94.0
+offset_right = 1203.0
+offset_bottom = 589.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_6vxay")
+
+[node name="op-acessibilidade" type="VBoxContainer" parent="CanvasLayer/config-menu/acessibilidade/Panel-acessibilidade"]
+layout_mode = 0
+offset_left = 24.0
+offset_right = 744.0
+offset_top = 11.0
+offset_bottom = 358.0
+theme_override_constants/separation = 4
+
+[node name="titulo-acessibilidade" type="Label" parent="CanvasLayer/config-menu/acessibilidade/Panel-acessibilidade/op-acessibilidade"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_237fu")
+theme_override_font_sizes/font_size = 25
+text = "Opções de acessibilidade"
+horizontal_alignment = 1
+
+[node name="DestacarPortas" type="CheckButton" parent="CanvasLayer/config-menu/acessibilidade/Panel-acessibilidade/op-acessibilidade"]
+layout_mode = 2
+theme = ExtResource("2_tphma")
+theme_override_fonts/font = ExtResource("4_4wfka")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_v1pwn")
+button_pressed = true
+text = "Destacar portas não exploradas"
+script = ExtResource("accessibility_option")
+option = 0
+
+[node name="MiraAutomatica" type="CheckButton" parent="CanvasLayer/config-menu/acessibilidade/Panel-acessibilidade/op-acessibilidade"]
+layout_mode = 2
+theme = ExtResource("2_tphma")
+theme_override_fonts/font = ExtResource("4_4wfka")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_v1pwn")
+text = "Mira automática"
+script = ExtResource("accessibility_option")
+option = 1
+
+[node name="MostrarTutorial" type="CheckButton" parent="CanvasLayer/config-menu/acessibilidade/Panel-acessibilidade/op-acessibilidade"]
+layout_mode = 2
+theme = ExtResource("2_tphma")
+theme_override_fonts/font = ExtResource("4_4wfka")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_v1pwn")
+button_pressed = true
+text = "Mostrar tutorial no começo da partida"
+script = ExtResource("accessibility_option")
+option = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1386844322]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.2509804, 0.015686275, 0.043137256, 1)
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1085824935]
+layout_mode = 0
+offset_left = -1.0
+offset_top = -2.0
+offset_right = 1281.0
+offset_bottom = 719.0
+texture = ExtResource("4_iw0uh")
+expand_mode = 2
+
+[node name="Flash" type="CanvasLayer" parent="." unique_id=906514671]
+
+[node name="FlashRect" type="ColorRect" parent="Flash" unique_id=1446529949]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[connection signal="mouse_entered" from="CanvasLayer/config-menu/VBoxContainer/tela-e-video" to="." method="_on_telaevideo_mouse_entered"]
+[connection signal="pressed" from="CanvasLayer/config-menu/VBoxContainer/tela-e-video" to="." method="_on_telaevideo_pressed"]
+[connection signal="mouse_entered" from="CanvasLayer/config-menu/VBoxContainer/audio" to="." method="_on_audio_mouse_entered"]
+[connection signal="pressed" from="CanvasLayer/config-menu/VBoxContainer/audio" to="." method="_on_audio_pressed"]
+[connection signal="mouse_entered" from="CanvasLayer/config-menu/VBoxContainer/controles" to="." method="_on_controles_mouse_entered"]
+[connection signal="pressed" from="CanvasLayer/config-menu/VBoxContainer/controles" to="." method="_on_controles_pressed"]
+[connection signal="pressed" from="CanvasLayer/config-menu/VBoxContainer/acessibilidade" to="." method="_on_acessibilidade_pressed"]
+[connection signal="mouse_entered" from="CanvasLayer/config-menu/VBoxContainer/voltar" to="." method="_on_voltar_mouse_entered"]
+[connection signal="pressed" from="CanvasLayer/config-menu/VBoxContainer/voltar" to="." method="_on_voltar_pressed"]
+[connection signal="item_selected" from="CanvasLayer/config-menu/tela-e-video/Panel-tela-video/op-tela/op-def/resolution_option_button" to="." method="_on_resolution_option_button_item_selected"]
+[connection signal="mouse_entered" from="CanvasLayer/config-menu/tela-e-video/Panel-tela-video/op-tela/op-def/resolution_option_button" to="." method="_on_resolution_option_button_mouse_entered"]
+[connection signal="mouse_exited" from="CanvasLayer/config-menu/tela-e-video/Panel-tela-video/op-tela/op-def/resolution_option_button" to="." method="_on_resolution_option_button_mouse_exited"]
+[connection signal="toggled" from="CanvasLayer/config-menu/tela-e-video/Panel-tela-video/op-tela/op-def/fullscreen_check_button" to="." method="_on_fullscreen_check_button_toggled"]
+[connection signal="drag_ended" from="CanvasLayer/config-menu/tela-e-video/Panel-tela-video/op-tela/op-def/HBoxContainer/brightness_slider" to="." method="_on_brightness_slider_drag_ended"]
+[connection signal="drag_started" from="CanvasLayer/config-menu/tela-e-video/Panel-tela-video/op-tela/op-def/HBoxContainer/brightness_slider" to="." method="_on_brightness_slider_drag_started"]
+[connection signal="mouse_entered" from="CanvasLayer/config-menu/tela-e-video/Panel-tela-video/op-tela/op-def/HBoxContainer/brightness_slider" to="." method="_on_brightness_slider_mouse_entered"]
+[connection signal="mouse_exited" from="CanvasLayer/config-menu/tela-e-video/Panel-tela-video/op-tela/op-def/HBoxContainer/brightness_slider" to="." method="_on_brightness_slider_mouse_exited"]
+[connection signal="item_selected" from="CanvasLayer/config-menu/tela-e-video/Panel-tela-video/op-tela/op-def/fps_option_button" to="." method="_on_fps_option_button_item_selected"]
+[connection signal="mouse_entered" from="CanvasLayer/config-menu/tela-e-video/Panel-tela-video/op-tela/op-def/fps_option_button" to="." method="_on_fps_option_button_mouse_entered"]
+[connection signal="mouse_exited" from="CanvasLayer/config-menu/tela-e-video/Panel-tela-video/op-tela/op-def/fps_option_button" to="." method="_on_fps_option_button_mouse_exited"]
+[connection signal="drag_ended" from="CanvasLayer/config-menu/audio/Panel-audio/op-audio/op-volume/sliders/HSlider-master" to="." method="_on_h_slidermaster_drag_ended"]
+[connection signal="mouse_entered" from="CanvasLayer/config-menu/audio/Panel-audio/op-audio/op-volume/sliders/HSlider-master" to="." method="_on_h_slidermaster_mouse_entered"]
+[connection signal="mouse_exited" from="CanvasLayer/config-menu/audio/Panel-audio/op-audio/op-volume/sliders/HSlider-master" to="." method="_on_h_slidermaster_mouse_exited"]
+[connection signal="drag_ended" from="CanvasLayer/config-menu/audio/Panel-audio/op-audio/op-volume/sliders/HSlider-music" to="." method="_on_h_slidermusic_drag_ended"]
+[connection signal="mouse_entered" from="CanvasLayer/config-menu/audio/Panel-audio/op-audio/op-volume/sliders/HSlider-music" to="." method="_on_h_slidermusic_mouse_entered"]
+[connection signal="mouse_exited" from="CanvasLayer/config-menu/audio/Panel-audio/op-audio/op-volume/sliders/HSlider-music" to="." method="_on_h_slidermusic_mouse_exited"]
+[connection signal="drag_ended" from="CanvasLayer/config-menu/audio/Panel-audio/op-audio/op-volume/sliders/HSlider-enemies" to="." method="_on_h_sliderenemies_drag_ended"]
+[connection signal="mouse_entered" from="CanvasLayer/config-menu/audio/Panel-audio/op-audio/op-volume/sliders/HSlider-enemies" to="." method="_on_h_sliderenemies_mouse_entered"]
+[connection signal="mouse_exited" from="CanvasLayer/config-menu/audio/Panel-audio/op-audio/op-volume/sliders/HSlider-enemies" to="." method="_on_h_sliderenemies_mouse_exited"]
+[connection signal="drag_ended" from="CanvasLayer/config-menu/audio/Panel-audio/op-audio/op-volume/sliders/HSlider-weapons" to="." method="_on_h_sliderweapons_drag_ended"]
+[connection signal="mouse_entered" from="CanvasLayer/config-menu/audio/Panel-audio/op-audio/op-volume/sliders/HSlider-weapons" to="." method="_on_h_sliderweapons_mouse_entered"]
+[connection signal="mouse_exited" from="CanvasLayer/config-menu/audio/Panel-audio/op-audio/op-volume/sliders/HSlider-weapons" to="." method="_on_h_sliderweapons_mouse_exited"]
+[connection signal="drag_ended" from="CanvasLayer/config-menu/audio/Panel-audio/op-audio/op-volume/sliders/HSlider-SFX" to="." method="_on_h_slider_sfx_drag_ended"]
+[connection signal="mouse_entered" from="CanvasLayer/config-menu/audio/Panel-audio/op-audio/op-volume/sliders/HSlider-SFX" to="." method="_on_h_slider_sfx_mouse_entered"]
+[connection signal="mouse_exited" from="CanvasLayer/config-menu/audio/Panel-audio/op-audio/op-volume/sliders/HSlider-SFX" to="." method="_on_h_slider_sfx_mouse_exited"]

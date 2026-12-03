@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://bilcxp0nw7fl"]
+
+[ext_resource type="PackedScene" uid="uid://cpfo7pa7386g1" path="res://Assets/Models/Props/carcereiro-props/Cadeira.glb" id="1_c2w8i"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8kipb"]
+size = Vector3(1.1011467, 2.2480383, 1.1477556)
+
+[node name="prop_cadeira" type="Node3D" unique_id=581976295]
+
+[node name="model" type="Node3D" parent="." unique_id=498343393]
+
+[node name="Cadeira2" parent="model" unique_id=1505352311 instance=ExtResource("1_c2w8i")]
+
+[node name="Cadeira" parent="model/Cadeira2" index="0" unique_id=698300425]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.321657, 0, 0)
+
+[node name="Elastico cadeira" parent="model/Cadeira2" index="1" unique_id=1097778623]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.321657, 0, 0)
+
+[node name="Elastico cadeira_001" parent="model/Cadeira2" index="2" unique_id=2063893883]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.321657, 0, 0)
+
+[node name="colisao" type="StaticBody3D" parent="." unique_id=462002940]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="colisao" unique_id=1671541281]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00822258, 1.1261363, 0.16175413)
+shape = SubResource("BoxShape3D_8kipb")
+
+[editable path="model/Cadeira2"]

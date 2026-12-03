@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://7f7w2yixsw7b"]
+
+[ext_resource type="PackedScene" uid="uid://cwv2avutj4jq8" path="res://Assets/Models/Props/Corrente.glb" id="1_d4hc0"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(1.177185, 0.20968628, 0.37561035)
+
+[node name="prop_corrente" type="Node3D" unique_id=1218055737]
+
+[node name="model" type="Node3D" parent="." unique_id=1173843072]
+
+[node name="Corrente" parent="model" unique_id=947381644 instance=ExtResource("1_d4hc0")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0, 0.07437928, 0)
+
+[node name="colisao" type="StaticBody3D" parent="." unique_id=717709348]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="colisao" unique_id=1749837863]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.017730713, 0.078323364, 0.0635376)
+shape = SubResource("BoxShape3D_g4v7s")

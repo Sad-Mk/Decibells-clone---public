@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dbyyt1rdbq4ab"]
+
+[ext_resource type="PackedScene" uid="uid://d2hq7evj4sw8i" path="res://Assets/Models/Characters/Enemies/Olho Perigoso/modelo/olho perigoso.glb" id="1_jujdr"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rpt7x"]
+size = Vector3(3.1047668, 2.6507492, 2.8630981)
+
+[node name="Olho-maligno" type="Node3D" unique_id=1767146203]
+
+[node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=1293777499]
+
+[node name="olho perigoso" parent="CharacterBody3D" unique_id=1811214712 instance=ExtResource("1_jujdr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0695945, -1.4737419, 0.38628197)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D" unique_id=490143107]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0129852295, 1.0007993, 0.18917847)
+shape = SubResource("BoxShape3D_rpt7x")

@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://b6rwt4y1sd5y7"]
+
+[ext_resource type="Script" uid="uid://y331jjojrdu3" path="res://Assets/Scripts/UI/Hud/Economia/EconomiaHUD.gd" id="1_e334v"]
+[ext_resource type="Texture2D" uid="uid://cbi77w25dldcw" path="res://Assets/Tilles/hud/economia/economia-hud-background-nova.png" id="2_3w85m"]
+[ext_resource type="FontFile" uid="uid://gmpg6hlilrrc" path="res://Assets/Fonts/Kelly_Slab/KellySlab-Regular.ttf" id="2_olyvw"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dhq3i"]
+bg_color = Color(0.74509805, 0.12156863, 0.2784314, 1)
+corner_radius_top_left = 1
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 1
+
+[sub_resource type="Theme" id="Theme_nyab5"]
+ProgressBar/styles/fill = SubResource("StyleBoxFlat_dhq3i")
+
+[node name="EconomiaHud" type="CanvasLayer" unique_id=482058463]
+scale = Vector2(0.9, 0.9)
+transform = Transform2D(0.9, 0, 0, 0.9, 0, 0)
+script = ExtResource("1_e334v")
+
+[node name="Painel" type="TextureRect" parent="." unique_id=1720920318]
+texture_filter = 1
+offset_left = 1102.2223
+offset_top = 401.25
+offset_right = 1413.3333
+offset_bottom = 513.25
+texture = ExtResource("2_3w85m")
+
+[node name="Margem" type="MarginContainer" parent="Painel" unique_id=2030159419]
+layout_mode = 0
+offset_left = 17.222168
+offset_top = 20.0
+offset_right = 398.22217
+offset_bottom = 97.0
+
+[node name="Coluna" type="Control" parent="Painel/Margem" unique_id=502656492]
+layout_mode = 2
+
+[node name="LinhaSuperior" type="Control" parent="Painel/Margem/Coluna" unique_id=1875766260]
+custom_minimum_size = Vector2(0, 20)
+anchors_preset = 0
+offset_right = 380.0
+offset_bottom = 20.0
+
+[node name="LabelNivel" type="Label" parent="Painel/Margem/Coluna/LinhaSuperior" unique_id=2103766963]
+layout_mode = 0
+offset_left = 6.666626
+offset_top = 2.2221985
+offset_right = 101.666626
+offset_bottom = 22.222198
+theme_override_fonts/font = ExtResource("2_olyvw")
+
+[node name="LabelDinheiro" type="Label" parent="Painel/Margem/Coluna/LinhaSuperior" unique_id=1043912748]
+layout_mode = 0
+offset_left = 188.22217
+offset_top = 2.2221985
+offset_right = 250.55542
+offset_bottom = 22.222198
+theme_override_fonts/font = ExtResource("2_olyvw")
+
+[node name="BarraXP" type="ProgressBar" parent="Painel/Margem/Coluna" unique_id=86693909]
+layout_mode = 0
+offset_left = 0.555542
+offset_top = 24.0
+offset_right = 276.1112
+offset_bottom = 48.0
+theme = SubResource("Theme_nyab5")
+theme_override_fonts/font = ExtResource("2_olyvw")
+value = 90.0
+
+[node name="LinhaInferior" type="Control" parent="Painel/Margem/Coluna" unique_id=357539688]
+custom_minimum_size = Vector2(0, 20)
+anchors_preset = 0
+offset_top = 52.0
+offset_right = 380.0
+offset_bottom = 72.0
+
+[node name="LabelXP" type="Label" parent="Painel/Margem/Coluna/LinhaInferior" unique_id=457071426]
+layout_mode = 0
+offset_left = 6.666809
+offset_top = -1.1111145
+offset_right = 116.111145
+offset_bottom = 18.888885
+theme_override_fonts/font = ExtResource("2_olyvw")
+
+[node name="LabelPontosUpgrade" type="Label" parent="Painel/Margem/Coluna/LinhaInferior" unique_id=343808755]
+layout_mode = 0
+offset_left = 111.77771
+offset_top = -1.1111145
+offset_right = 270.55566
+offset_bottom = 18.888885
+theme_override_fonts/font = ExtResource("2_olyvw")
+text = "|"

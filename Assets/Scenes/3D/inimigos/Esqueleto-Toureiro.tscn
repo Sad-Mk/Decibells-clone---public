@@ -1,0 +1,119 @@
+[gd_scene format=3 uid="uid://dxxf57y2dw5vf"]
+
+[ext_resource type="Script" uid="uid://dw0mrach006lf" path="res://Assets/Scripts/Enemies/3D/toureiro/esqueleto_toureiro3D-geral.gd" id="1_1ddtj"]
+[ext_resource type="PackedScene" uid="uid://d07cjo7fj8ge6" path="res://Assets/Models/Characters/Enemies/Esqueletos/Toureiro/toureiro.glb" id="1_58cw2"]
+[ext_resource type="Script" uid="uid://bhvilhcgdmfr5" path="res://Assets/Scripts/Enemies/3D/enemy_ai.gd" id="1_ltcq7"]
+[ext_resource type="Script" uid="uid://gjwvx8ihaslk" path="res://Assets/Scripts/Systems/Progreção/RecompensaInimigo.gd" id="4_gui7t"]
+[ext_resource type="Script" path="res://Assets/Scripts/Enemies/3D/enemy_hit_feedback.gd" id="7_hit_feedback"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_58cw2"]
+height = 1.6065063
+radius = 0.2705078
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_1ddtj"]
+height = 1.7808228
+radius = 0.30908203
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gui7t"]
+size = Vector3(0.3320923, 1.7920799, 1)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_kotaw"]
+height = 0.24523926
+radius = 2.4111328
+
+[node name="EsqueletoToureiro" type="CharacterBody3D" unique_id=287558602 groups=["inimigos"]]
+script = ExtResource("1_1ddtj")
+vida_max = 70.0
+dano = 15.0
+speed = 3.0
+velocidade_recuo = 6.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=919175722]
+transform = Transform3D(0.99999976, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, -0.05218321, 0.89546275, 0.006659378)
+shape = SubResource("CylinderShape3D_58cw2")
+
+[node name="Model" type="Node3D" parent="." unique_id=1061123991]
+transform = Transform3D(0.67, 0, 0, 0, 0.67, 0, 0, 0, 0.67, 0, 0, 0)
+
+[node name="toureiro" parent="Model" unique_id=1764852914 instance=ExtResource("1_58cw2")]
+
+[node name="Armature" parent="Model/toureiro" index="0" unique_id=1100489550]
+transform = Transform3D(0.14616711, 0, 0, 0, 0.14616711, 0, 0, 0, 0.14616711, 0.00042259693, 1.3103294, 0.36475325)
+
+[node name="Skeleton3D" parent="Model/toureiro/Armature" index="0" unique_id=1233843111]
+bones/2/rotation = Quaternion(0.0007387556, -1.1892308e-07, -0.0020539782, 0.9999976)
+bones/3/rotation = Quaternion(0.003003549, 8.6610873e-07, 0.00082839996, 0.9999952)
+bones/4/rotation = Quaternion(0.3146653, -0.00016486934, -0.0004895558, 0.94920266)
+bones/5/rotation = Quaternion(0.0012066199, -0.00014188794, 0.8122167, 0.5833546)
+bones/6/rotation = Quaternion(-0.0008261286, 0.00046875028, 0.5014133, 0.86520743)
+bones/7/rotation = Quaternion(0.65766233, -0.016689517, -0.019105967, 0.75288564)
+bones/8/rotation = Quaternion(-0.0020508773, 0.00015050764, 0.0059234165, 0.99998033)
+bones/9/rotation = Quaternion(0.83420783, 0.050161604, -0.03012076, 0.54833734)
+bones/10/rotation = Quaternion(-0.6270834, -0.2966324, 0.009329741, 0.72020036)
+bones/11/rotation = Quaternion(0.03382322, 0.0025551706, -0.055313878, 0.99789274)
+bones/12/rotation = Quaternion(-0.028004697, 0.06058178, -0.039105915, 0.9970037)
+bones/13/rotation = Quaternion(0.008227215, -0.0055566872, 0.63396984, 0.7732941)
+bones/14/rotation = Quaternion(-0.03268058, -0.01726617, 0.8744483, 0.48370868)
+bones/15/rotation = Quaternion(0.06248469, -0.04387194, -0.8095471, 0.58206904)
+bones/16/rotation = Quaternion(-0.18317445, 0.1598543, -0.48655805, 0.8391395)
+bones/17/rotation = Quaternion(0.13131209, 0.07207941, -0.531039, 0.8340021)
+bones/18/rotation = Quaternion(-0.0020508815, -0.00015051027, -0.005923377, 0.99998033)
+bones/19/rotation = Quaternion(0.6385804, -9.086551e-08, -0.029248178, 0.76899916)
+bones/22/rotation = Quaternion(-0.009720974, 0.0009480834, -0.017761208, 0.99979454)
+bones/25/rotation = Quaternion(0.5370946, 0.45992318, 0.5370947, -0.4599232)
+bones/26/rotation = Quaternion(-0.6238267, 0.0031498075, 0.0038070825, 0.78154707)
+bones/27/rotation = Quaternion(-0.012051048, 0.0027120963, 0.024341734, 0.9996275)
+bones/29/rotation = Quaternion(0.001255477, 0.0068883486, -0.66184515, 0.74960786)
+bones/30/rotation = Quaternion(-0.5370946, 0.45992318, 0.5370947, 0.4599232)
+bones/31/rotation = Quaternion(-0.621463, 0.05932023, 0.064246155, 0.7785482)
+bones/32/rotation = Quaternion(-0.011173137, -0.026154902, -0.4376317, 0.8987044)
+bones/33/rotation = Quaternion(-0.0047500315, 0.0019336655, -0.01410382, 0.9998874)
+bones/34/rotation = Quaternion(0.00092565484, -0.007235404, 0.65303665, 0.7572912)
+
+[node name="Bone_017_R" parent="Model/toureiro/Armature/Skeleton3D" index="0" unique_id=1656342625]
+transform = Transform3D(-0.98688495, -0.10919482, 0.118889436, 0.13728458, -0.18029787, 0.9739842, -0.08491854, 0.97753215, 0.1929241, -1.9288876, 0.31360278, -0.12178266)
+
+[node name="Hurtbox" type="Area3D" parent="." unique_id=1144291290]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Hurtbox" unique_id=2019391599]
+transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0.8215518, 0)
+shape = SubResource("CylinderShape3D_1ddtj")
+
+[node name="Hitbox" type="Area3D" parent="." unique_id=533973665]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09932518, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Hitbox" unique_id=844127197]
+transform = Transform3D(0.99999976, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, -0.030069098, 0.89585537, 0.5953039)
+shape = SubResource("BoxShape3D_gui7t")
+
+[node name="DetectionArea" type="Area3D" parent="." unique_id=371450344]
+transform = Transform3D(1.6, 0, 0, 0, 1.6, 0, 0, 0, 1.6, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DetectionArea" unique_id=2010064146]
+transform = Transform3D(0.99999976, 0, 2.8066438e-13, 0, 0.99999976, 0, -2.8066438e-13, 0, 0.99999976, 0, 0.117602445, 0)
+shape = SubResource("CylinderShape3D_kotaw")
+
+[node name="RayCast3D" type="RayCast3D" parent="." unique_id=1229939349]
+transform = Transform3D(0.99999976, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, 0.22376525, 1.3952088, 0)
+target_position = Vector3(1, 0, 0)
+
+[node name="TimerAttack" type="Timer" parent="." unique_id=1929738959]
+
+[node name="TimerInvulnerability" type="Timer" parent="." unique_id=593795084]
+wait_time = 0.1
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=1788856264]
+path_desired_distance = 0.5
+
+[node name="EnemyAI" type="Node3D" parent="." unique_id=362373936]
+script = ExtResource("1_ltcq7")
+
+[node name="RecompensaInimigo" type="Node" parent="." unique_id=17730485]
+script = ExtResource("4_gui7t")
+dinheiro_maximo = 1
+xp_concedido = 10
+
+[node name="ImpactoVisual" type="Node" parent="."]
+script = ExtResource("7_hit_feedback")
+
+[editable path="Model/toureiro"]

@@ -1,0 +1,47 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://Assets/Scripts/UI/Debug/LinhaDebug.gd" id="1_linha"]
+
+[node name="LinhaDebug" type="HBoxContainer"]
+custom_minimum_size = Vector2(0, 40)
+theme_override_constants/separation = 8
+script = ExtResource("1_linha")
+
+[node name="Icone" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+size_flags_vertical = 4
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Nome" type="Label" parent="."]
+custom_minimum_size = Vector2(220, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Item"
+
+[node name="Menos10" type="Button" parent="."]
+layout_mode = 2
+text = "−10"
+
+[node name="Menos1" type="Button" parent="."]
+custom_minimum_size = Vector2(38, 0)
+layout_mode = 2
+text = "−"
+
+[node name="Quantidade" type="SpinBox" parent="."]
+custom_minimum_size = Vector2(120, 0)
+layout_mode = 2
+max_value = 1000.0
+allow_greater = true
+rounded = true
+update_on_text_changed = false
+alignment = 1
+
+[node name="Mais1" type="Button" parent="."]
+custom_minimum_size = Vector2(38, 0)
+layout_mode = 2
+text = "+"
+
+[node name="Mais10" type="Button" parent="."]
+layout_mode = 2
+text = "+10"

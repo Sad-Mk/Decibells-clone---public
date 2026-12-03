@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://do6y8cpoibw7p"]
+
+[ext_resource type="PackedScene" uid="uid://u1y86fvyotkx" path="res://Assets/Scenes/3D/Props/prop-salas/prop_caixa.tscn" id="1_v446l"]
+[ext_resource type="PackedScene" uid="uid://cuqk6wqe5hkep" path="res://Assets/Scenes/3D/Props/prop-salas/prop_balde.tscn" id="3_kkdtw"]
+[ext_resource type="PackedScene" uid="uid://dqxhx3mqukom5" path="res://Assets/Scenes/3D/Props/prop-carcereiro/prop_barril.tscn" id="5_56v3d"]
+[ext_resource type="PackedScene" uid="uid://cucd7tj4ijb7s" path="res://Assets/Scenes/3D/Props/prop-salas/prop_prisãoCilindrica.tscn" id="5_h3voi"]
+[ext_resource type="PackedScene" uid="uid://dhmo2dllkoyqb" path="res://Assets/Scenes/3D/Props/prop-salas/prop_lanterna.tscn" id="6_7jg85"]
+
+[node name="CJTP-CSC-04" type="Node3D" unique_id=145580277]
+
+[node name="PropCaixa" parent="." unique_id=2141107993 instance=ExtResource("1_v446l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6283407, 0, 0.36653185)
+
+[node name="prop_balde" parent="." unique_id=1615182640 instance=ExtResource("3_kkdtw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8821892, 0.5775989, 0.36888635)
+
+[node name="prop_barril" parent="." unique_id=1462482013 instance=ExtResource("5_56v3d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6571283, 0, 0.5650474)
+
+[node name="Prop-Lanterna" parent="." unique_id=391731555 instance=ExtResource("6_7jg85")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.24179721, 0.56542206, 0.32060146)
+
+[node name="Prop-Lanterna2" parent="." unique_id=804112498 instance=ExtResource("6_7jg85")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.522333, 1.1564347, 0.45855808)
+
+[node name="prop_prisão_cilindrica" parent="." unique_id=1147675333 instance=ExtResource("5_h3voi")]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 1.0191518, -5.9604645e-08, 1.0125463)
+
+[node name="Prop-Lanterna3" parent="." unique_id=906721470 instance=ExtResource("6_7jg85")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.52536535, -0.007371068, 0.7054063)

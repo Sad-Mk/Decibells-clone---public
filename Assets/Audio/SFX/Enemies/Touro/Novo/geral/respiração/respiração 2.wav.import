@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://iopac8fi3gks"
+path="res://.godot/imported/respiração 2.wav-db5d5e28ffc2646799da611ec9463391.sample"
+
+[deps]
+
+source_file="res://Assets/Audio/SFX/Enemies/Touro/Novo/geral/respiração/respiração 2.wav"
+dest_files=["res://.godot/imported/respiração 2.wav-db5d5e28ffc2646799da611ec9463391.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

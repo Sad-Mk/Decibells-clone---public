@@ -1,0 +1,206 @@
+[gd_scene format=3 uid="uid://dtp0xj8s5em3p"]
+
+[ext_resource type="Script" uid="uid://cb4gla06syfwe" path="res://Assets/Scripts/Enemies/3D/touro/touro.gd" id="1_e6n7q"]
+[ext_resource type="PackedScene" uid="uid://f3uwkx6s34hj" path="res://Assets/Models/Characters/Enemies/Touro/Chefe.glb" id="2_rp83u"]
+[ext_resource type="Script" uid="uid://bhvilhcgdmfr5" path="res://Assets/Scripts/Enemies/3D/enemy_ai.gd" id="3_skcwf"]
+[ext_resource type="Script" uid="uid://gjwvx8ihaslk" path="res://Assets/Scripts/Systems/Progreção/RecompensaInimigo.gd" id="4_rp83u"]
+[ext_resource type="Script" path="res://Assets/Scripts/Enemies/3D/enemy_hit_feedback.gd" id="7_hit_feedback"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_e6n7q"]
+size = Vector3(1.1450195, 1.4989014, 2.3975677)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_neadb"]
+size = Vector3(1.0770264, 1, 2.1831665)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_4cn4h"]
+height = 4.0
+radius = 12.0
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(0.60980225, 0.6134033, 0.355011)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yf5fn"]
+size = Vector3(1, 1, 0.76379395)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_yf5fn"]
+height = 0.57214355
+radius = 1.793457
+
+[node name="Touro" type="CharacterBody3D" unique_id=490196775 groups=["chefes", "inimigos"]]
+script = ExtResource("1_e6n7q")
+intervalo_ondas_pisao = 1.2
+velocidade_ondas_pisao = 6.0
+aberturas_por_onda_pisao = 5
+largura_aberturas_pisao_graus = 15.0
+distancia_desejada_rochas = 10.0
+quantidade_rochas = 14
+abertura_cone_rochas_graus = 80.0
+velocidade_rochas = 20.0
+alcance_rochas = 25.0
+raio_rochas = 0.3
+velocidade_corrida = 15.0
+velocidade_corrida_fase_2 = 17.0
+duracao_stun_touro = 4.0
+intervalo_entre_tomates = 0.1
+
+[node name="Chefe" parent="." unique_id=759419290 instance=ExtResource("2_rp83u")]
+transform = Transform3D(-2, 0, -3.019916e-07, 0, 2, 0, 3.019916e-07, 0, -2, 0, -0.37393093, 0)
+
+[node name="Skeleton3D" parent="Chefe/Armature_011" parent_id_path=PackedInt32Array(759419290, 1597080672) index="0" unique_id=952841419]
+bones/0/position = Vector3(0.15098079, -0.7803487, -0.7652726)
+bones/0/rotation = Quaternion(-0.35023567, 5.00586e-07, 0.60806066, 0.7124586)
+bones/1/position = Vector3(-1.7411885e-08, 1.3830211e-07, 1.2204687e-08)
+bones/1/rotation = Quaternion(0.7227992, -0.15251969, -0.50893384, -0.44191113)
+bones/2/position = Vector3(0.22639176, -0.28176737, 0.9786685)
+bones/2/rotation = Quaternion(0.47848213, -0.04524073, -0.7052175, 0.5212259)
+bones/3/position = Vector3(1.270037, 0.030575978, -0.53351367)
+bones/3/rotation = Quaternion(0.11114606, 0.026870523, -0.76664805, 0.63180315)
+bones/4/position = Vector3(0.9742764, -0.24969153, -0.31193137)
+bones/4/rotation = Quaternion(0.2943527, 0.009381126, -0.79632986, 0.5283251)
+bones/5/position = Vector3(0.56638014, -0.33384654, 0.3756804)
+bones/5/rotation = Quaternion(0.42889726, 0.0015196393, -0.7459899, 0.5094545)
+bones/6/position = Vector3(0.23400223, 0.030559, 1.2801076)
+bones/6/rotation = Quaternion(0.39040315, -0.20786177, -0.6686973, 0.5976812)
+bones/7/position = Vector3(-0.37525898, 0.15224831, 0.45527387)
+bones/7/rotation = Quaternion(0.49157855, -0.052000597, -0.70651305, 0.50644433)
+bones/8/position = Vector3(0.27973247, 0.3094705, -0.68279314)
+bones/8/rotation = Quaternion(0.1194639, 0.047680218, -0.8056251, 0.5782934)
+bones/9/position = Vector3(0.21315391, 0.17904557, -0.5597502)
+bones/9/rotation = Quaternion(0.2885081, 0.011053642, -0.8091136, 0.511836)
+bones/10/position = Vector3(-0.10665735, 0.13117722, -0.016203418)
+bones/10/rotation = Quaternion(0.4385774, 0.00041243806, -0.7520271, 0.49204177)
+bones/11/position = Vector3(-0.45336157, 0.30947015, 0.55272025)
+bones/11/rotation = Quaternion(0.36974117, -0.24087831, -0.72566855, 0.52789617)
+bones/12/position = Vector3(-0.5661993, -0.7803496, -1.1783592)
+bones/12/rotation = Quaternion(-0.38122037, -0.0076289386, 0.6192314, 0.68641484)
+bones/13/position = Vector3(1.2789758, -0.18633294, -0.57633024)
+bones/13/rotation = Quaternion(0.11464509, 0.030857144, -0.7016475, 0.70256335)
+bones/14/position = Vector3(1.2204303, 0.42157677, -0.61707544)
+bones/14/rotation = Quaternion(0.096554846, 0.023725454, -0.65982115, 0.7448157)
+bones/15/position = Vector3(0.19558056, -0.2119736, 1.2603395)
+bones/15/rotation = Quaternion(0.4081029, -0.1910834, -0.58587104, 0.6735684)
+bones/16/position = Vector3(0.1216381, 0.39552438, 1.2469032)
+bones/16/rotation = Quaternion(0.39853957, -0.1874628, -0.5387367, 0.718183)
+bones/17/rotation = Quaternion(-0.02534155, 0.00027761338, 0.035793047, 0.9990378)
+bones/18/position = Vector3(1.1705009, 0.1648801, -0.6527539)
+bones/18/rotation = Quaternion(0.07611899, 0.010282797, -0.6185043, 0.7820183)
+bones/19/position = Vector3(1.0813227, 0.76410955, -0.62760925)
+bones/19/rotation = Quaternion(0.029443713, -0.02864499, -0.5422058, 0.839241)
+bones/20/position = Vector3(0.21335678, 1.0155431, 1.0286003)
+bones/20/rotation = Quaternion(0.5789704, 0.50213146, -0.08556125, 0.63666064)
+bones/21/position = Vector3(0.9866524, 1.1480337, -0.25104097)
+bones/21/rotation = Quaternion(0.4466774, 0.39683488, -0.3581656, 0.71743906)
+bones/22/position = Vector3(0.60867167, 1.1549702, 0.38860047)
+bones/22/rotation = Quaternion(0.5301741, 0.46924722, -0.2197758, 0.6711343)
+bones/23/position = Vector3(0.050261475, 0.124409474, 1.2404284)
+bones/23/rotation = Quaternion(0.38361484, -0.19168538, -0.49790215, 0.7537837)
+bones/24/position = Vector3(-0.07220088, 0.71849823, 1.2812937)
+bones/24/rotation = Quaternion(0.33063164, -0.23706314, -0.43842983, 0.80141324)
+bones/25/rotation = Quaternion(0.09310286, -0.21189232, -0.25149783, 0.93977785)
+bones/26/position = Vector3(0.2963841, 0.09386193, -0.69887537)
+bones/26/rotation = Quaternion(0.09733094, 0.032277085, -0.6665449, 0.73837847)
+bones/27/position = Vector3(0.29352966, 0.52512485, -0.6181202)
+bones/27/rotation = Quaternion(0.052443013, -0.0059902044, -0.5950944, 0.80192053)
+bones/28/position = Vector3(-0.41449496, 0.6873939, 0.41465437)
+bones/28/rotation = Quaternion(0.5695526, 0.5624724, -0.024237864, 0.5988717)
+bones/29/position = Vector3(0.17474936, 0.7961162, -0.5605172)
+bones/29/rotation = Quaternion(0.4473943, 0.44336927, -0.33487114, 0.70080197)
+bones/30/position = Vector3(-0.1365897, 0.80595094, -0.060375422)
+bones/30/rotation = Quaternion(0.5264252, 0.52051574, -0.19163181, 0.6443735)
+bones/31/position = Vector3(-0.45282614, 0.06585733, 0.5251503)
+bones/31/rotation = Quaternion(0.38737127, -0.21824239, -0.55786717, 0.7007839)
+bones/32/position = Vector3(-0.47957775, 0.49678248, 0.603184)
+bones/32/rotation = Quaternion(0.33982423, -0.25379494, -0.49881178, 0.75584036)
+bones/33/position = Vector3(0.30286887, -0.06799177, -0.7115276)
+bones/33/rotation = Quaternion(0.13040619, 0.05176495, -0.7444288, 0.6527943)
+bones/34/position = Vector3(0.28789905, 0.44222727, -0.7099009)
+bones/34/rotation = Quaternion(0.11577223, 0.04496154, -0.70524806, 0.6979975)
+bones/35/position = Vector3(-0.44399303, -0.086753175, 0.5141088)
+bones/35/rotation = Quaternion(0.40050122, -0.2229516, -0.64488375, 0.6115687)
+bones/36/position = Vector3(-0.45706484, 0.4235169, 0.51230943)
+bones/36/rotation = Quaternion(0.397475, -0.2173806, -0.59825647, 0.6609451)
+
+[node name="Bone" parent="Chefe/Armature_011/Skeleton3D" index="0" unique_id=63695063]
+transform = Transform3D(0.26052445, -0.8664366, -0.4259284, 0.86643577, 0.015194418, 0.4990575, -0.42592978, -0.4990563, 0.7546701, 0.15098079, -0.7803487, -0.7652726)
+
+[node name="Bone_003" parent="Chefe/Armature_011/Skeleton3D" index="1" unique_id=1366802037]
+transform = Transform3D(0.17316583, -0.8332743, -0.5250404, 0.84839004, -0.1445673, 0.50924903, -0.50024784, -0.53362364, 0.6819075, -1.3256328, -0.8321186, -1.6576124)
+
+[node name="Bone_002" parent="Chefe/Armature_011/Skeleton3D" index="2" unique_id=1188124905]
+transform = Transform3D(0.23298854, -0.84428257, -0.48260042, 0.8559159, -0.05755305, 0.5139024, -0.46165404, -0.53279877, 0.7092256, -0.5661993, -0.7803496, -1.1783592)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=659490058]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -0.007017195, 1.5458113, 0.55873764)
+shape = SubResource("BoxShape3D_e6n7q")
+
+[node name="Hurtbox" type="Area3D" parent="." unique_id=223839676]
+transform = Transform3D(-2.2, 0, -3.3219078e-07, 0, 2.2, 0, 3.3219078e-07, 0, -2.2, 0, -0.21792042, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Hurtbox" unique_id=844735648]
+transform = Transform3D(1.1, 0, 0, 0, 1.1, 0, 0, 0, 1.1, 0.0014445088, 0.6241429, -0.38384122)
+shape = SubResource("BoxShape3D_neadb")
+
+[node name="DetectionArea" type="Area3D" parent="." unique_id=1787968357]
+transform = Transform3D(-2, 0, -3.019916e-07, 0, 2, 0, 3.019916e-07, 0, -2, 0, -0.21792042, 0)
+visible = false
+collision_layer = 0
+collision_mask = 0
+monitoring = false
+monitorable = false
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DetectionArea" unique_id=868929626]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+shape = SubResource("CylinderShape3D_4cn4h")
+
+[node name="Hitbox_Coice" type="Area3D" parent="." unique_id=482661752]
+transform = Transform3D(-2, 0, -3.019916e-07, 0, 2, 0, 3.019916e-07, 0, -2, 0, -0.21792042, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Hitbox_Coice" unique_id=1331250912]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -0.074890144, 0.7179327, 0.9772442)
+shape = SubResource("BoxShape3D_g4v7s")
+debug_color = Color(1.0039686, 0, 0, 0.41960785)
+
+[node name="Hitbox_Chifrada" type="Area3D" parent="." unique_id=261244101]
+transform = Transform3D(-2, 0, -3.019916e-07, 0, 2, 0, 3.019916e-07, 0, -2, 0, -0.21792042, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Hitbox_Chifrada" unique_id=928424517]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.59784603, -1.3091302)
+shape = SubResource("BoxShape3D_yf5fn")
+debug_color = Color(1, 0, 0, 0.41960785)
+
+[node name="Hitbox_Pisao" type="Area3D" parent="." unique_id=176587779]
+transform = Transform3D(-2, 0, -3.019916e-07, 0, 2, 0, 3.019916e-07, 0, -2, 0, -0.21792042, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Hitbox_Pisao" unique_id=427357478]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0.43865967, 0)
+shape = SubResource("CylinderShape3D_yf5fn")
+debug_color = Color(1, 0, 0, 0.41960785)
+
+[node name="RayCast3D" type="RayCast3D" parent="." unique_id=930563423]
+transform = Transform3D(0.99999976, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, 0.22376525, 1.3952088, 0)
+visible = false
+enabled = false
+target_position = Vector3(1, 0, 0)
+
+[node name="TimerAttack" type="Timer" parent="." unique_id=805727959]
+
+[node name="TimerInvulnerability" type="Timer" parent="." unique_id=1911757187]
+wait_time = 0.1
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=891174509]
+path_desired_distance = 0.5
+
+[node name="EnemyAI" type="Node3D" parent="." unique_id=1885112297]
+script = ExtResource("3_skcwf")
+
+[node name="RecompensaInimigo" type="Node" parent="." unique_id=454845089]
+script = ExtResource("4_rp83u")
+dinheiro_minimo = 12
+dinheiro_maximo = 12
+xp_concedido = 300
+
+[node name="ImpactoVisual" type="Node" parent="."]
+script = ExtResource("7_hit_feedback")
+forca_tremida = 0.035
+
+[editable path="Chefe"]

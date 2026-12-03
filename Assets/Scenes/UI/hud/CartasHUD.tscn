@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://cyiog46pxp5kt"]
+
+[ext_resource type="Script" uid="uid://cvp6j2t4snwxc" path="res://Assets/Scripts/UI/Hud/CartasHUD.gd" id="1_hud"]
+[ext_resource type="Texture2D" uid="uid://b8dy26xrwcfg0" path="res://Assets/Tilles/hud/cartas/PausNormal.png" id="2_0ae3r"]
+[ext_resource type="Texture2D" uid="uid://cuaqhfuse8ect" path="res://Assets/Tilles/hud/cartas/PausFigura.png" id="3_sqjcg"]
+[ext_resource type="Texture2D" uid="uid://dsc8vs3xk0a17" path="res://Assets/Tilles/hud/cartas/CopasNormal.png" id="4_bx7vv"]
+[ext_resource type="Texture2D" uid="uid://duhvcrrc0kcco" path="res://Assets/Tilles/hud/cartas/CopasFigura.png" id="5_5lcwk"]
+[ext_resource type="Texture2D" uid="uid://3qakixes8xp1" path="res://Assets/Tilles/hud/cartas/EspadasNormal.png" id="6_wpnhc"]
+[ext_resource type="Texture2D" uid="uid://21vo31tbbhn8" path="res://Assets/Tilles/hud/cartas/EspadasFigura.png" id="7_2qsoq"]
+[ext_resource type="Texture2D" uid="uid://dbmjnjpqgj4do" path="res://Assets/Tilles/hud/cartas/OuroNormal.png" id="8_a657r"]
+[ext_resource type="Texture2D" uid="uid://cpvwj4vfxhru2" path="res://Assets/Tilles/hud/cartas/OuroFigura.png" id="9_v1gio"]
+
+[node name="CartasHUD" type="HBoxContainer" unique_id=915261285]
+offset_right = 380.0
+offset_bottom = 60.0
+mouse_filter = 2
+theme_override_constants/separation = 4
+script = ExtResource("1_hud")
+paus_normal = ExtResource("2_0ae3r")
+paus_figura = ExtResource("3_sqjcg")
+copas_normal = ExtResource("4_bx7vv")
+copas_figura = ExtResource("5_5lcwk")
+espadas_normal = ExtResource("6_wpnhc")
+espadas_figura = ExtResource("7_2qsoq")
+ouros_normal = ExtResource("8_a657r")
+ouros_figura = ExtResource("9_v1gio")

@@ -1,0 +1,287 @@
+[gd_scene format=3 uid="uid://cswwystptkjd3"]
+
+[ext_resource type="Texture2D" uid="uid://dbh1ocuwhb18l" path="res://Assets/Tilles/player/sonata.png" id="1_gmlor"]
+[ext_resource type="Script" uid="uid://sspo1rdu6qgm" path="res://Assets/Scripts/Player/sonata3d-geral.gd" id="1_tfmoo"]
+[ext_resource type="Texture2D" uid="uid://pd80u8t7yid1" path="res://Assets/Tilles/player/animation/wallk/left/sonata_walk_left_1.png" id="2_1l2yi"]
+[ext_resource type="Texture2D" uid="uid://0pbkqfayo0l4" path="res://Assets/Tilles/player/animation/dash/dashDown.png" id="2_c86q1"]
+[ext_resource type="Texture2D" uid="uid://dmeancxqorrvq" path="res://Assets/Tilles/player/animation/wallk/down/sonata_walk_2.png" id="2_tw4ky"]
+[ext_resource type="Texture2D" uid="uid://60vmyymk4nhc" path="res://Assets/Tilles/player/animation/dash/dashLeft.png" id="3_gwwyc"]
+[ext_resource type="Texture2D" uid="uid://poo1rlhq4637" path="res://Assets/Tilles/player/animation/wallk/down/sonata_walk_3.png" id="3_mg06i"]
+[ext_resource type="Texture2D" uid="uid://d34weljdche5l" path="res://Assets/Tilles/player/animation/wallk/left/sonata_walk_left_2.png" id="3_tw4ky"]
+[ext_resource type="Texture2D" uid="uid://d1cpl1pxpp327" path="res://Assets/Tilles/player/animation/run/esquerda/sonata-run-esquerda-01.png" id="4_6cv72"]
+[ext_resource type="Texture2D" uid="uid://3qbehtsh1ycq" path="res://Assets/Tilles/player/animation/wallk/left/sonata_walk_left_3.png" id="4_mg06i"]
+[ext_resource type="Texture2D" uid="uid://cw57iugd3vfon" path="res://Assets/Tilles/player/animation/dash/dashRight.png" id="4_r4ce4"]
+[ext_resource type="Texture2D" uid="uid://bbicyhyo1s81c" path="res://Assets/Tilles/player/animation/run/esquerda/sonata-run-esquerda-03.png" id="5_c86q1"]
+[ext_resource type="Texture2D" uid="uid://7w860gi8a680" path="res://Assets/Tilles/player/animation/dash/dashUp.png" id="5_qu3tu"]
+[ext_resource type="Texture2D" uid="uid://vc1frj5jov7h" path="res://Assets/Tilles/player/animation/wallk/right/sonata_walk_right_1.png" id="6_70b6g"]
+[ext_resource type="Texture2D" uid="uid://bb6d2svkeum4k" path="res://Assets/Tilles/player/animation/run/esquerda/sonata-run-esuquerda-02.png" id="6_gwwyc"]
+[ext_resource type="Texture2D" uid="uid://duofl8mp80c02" path="res://Assets/Tilles/player/animation/wallk/right/sonata_walk_right_2.png" id="7_2vj27"]
+[ext_resource type="Texture2D" uid="uid://7nk6hjk787lk" path="res://Assets/Tilles/player/animation/wallk/right/sonata_walk_right_3.png" id="8_mcwr1"]
+[ext_resource type="Texture2D" uid="uid://b2cclc2xxog53" path="res://Assets/Tilles/player/animation/wallk/top/sonata_walk_back_1.png" id="9_f7vsl"]
+[ext_resource type="Texture2D" uid="uid://bvubsgh8ujc2e" path="res://Assets/Tilles/player/animation/wallk/top/sonata_walk_back_2.png" id="10_ddyff"]
+[ext_resource type="Texture2D" uid="uid://dmmjq4gy1grxi" path="res://Assets/Tilles/player/animation/wallk/top/sonata_walk_back_3.png" id="11_kmspq"]
+[ext_resource type="Texture2D" uid="uid://wahvi2je03g8" path="res://Assets/Tilles/player/attack/trompete/animation/anim-frame-1.png" id="15_ddyff"]
+[ext_resource type="Texture2D" uid="uid://hcav646x77xj" path="res://Assets/Tilles/player/attack/trompete/animation/anim-frame-2.png" id="16_kmspq"]
+[ext_resource type="Texture2D" uid="uid://ktrpy8fmo327" path="res://Assets/Tilles/player/attack/trompete/animation/anim-frame-3.png" id="17_2itlm"]
+[ext_resource type="Texture2D" uid="uid://bp380302uuufk" path="res://Assets/Tilles/player/attack/trompete/animation/anim-frame-4.png" id="18_8upi4"]
+[ext_resource type="Texture2D" uid="uid://b1c8d6ru28cct" path="res://Assets/Tilles/player/attack/trompete/animation/anim-frame-5.png" id="19_hxmeh"]
+[ext_resource type="Texture2D" uid="uid://bdjt45rq0kdgo" path="res://Assets/Tilles/player/attack/trompete/animation/vazio.png" id="20_7uw3r"]
+[ext_resource type="Texture2D" uid="uid://bonnkbbfvs1dr" path="res://Assets/Tilles/Testes/teste de cursor/pixil-frame-0.png" id="21_c86q1"]
+[ext_resource type="Texture2D" uid="uid://0iwbh7p7oov7" path="res://Assets/Tilles/player/attack/pandeiro/animation/frame_0.png" id="28_fgyjq"]
+[ext_resource type="Texture2D" uid="uid://1v025fy40006" path="res://Assets/Tilles/player/attack/pandeiro/animation/frame_1.png" id="29_c1adj"]
+[ext_resource type="Texture2D" uid="uid://bhijponafu7lr" path="res://Assets/Tilles/player/attack/pandeiro/animation/frame_2.png" id="30_sne23"]
+[ext_resource type="Texture2D" uid="uid://dlvv45tg8lpq3" path="res://Assets/Tilles/player/attack/pandeiro/animation/frame_3.png" id="31_3n206"]
+[ext_resource type="Texture2D" uid="uid://do4d1re5g6su6" path="res://Assets/Tilles/player/attack/pandeiro/animation/frame_4.png" id="32_wxmoa"]
+[ext_resource type="Texture2D" uid="uid://je6q3kdywfo6" path="res://Assets/Tilles/player/attack/pandeiro/animation/pandeiroVazio.png" id="33_8i7il"]
+[ext_resource type="Texture2D" uid="uid://b2my8xi55vka8" path="res://Assets/Tilles/Testes/notas-ritmo/teste_nota.png" id="34_c1adj"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_c1adj"]
+size = Vector3(1.2719727, 0.95729065, 0.98999023)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_c86q1")
+}],
+"loop": 1,
+"name": &"dodge_down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_gwwyc")
+}],
+"loop": 1,
+"name": &"dodge_left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_r4ce4")
+}],
+"loop": 1,
+"name": &"dodge_right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_qu3tu")
+}],
+"loop": 1,
+"name": &"dodge_up",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_tw4ky")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_mg06i")
+}],
+"loop": 1,
+"name": &"down_walk",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_6cv72")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_c86q1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_gwwyc")
+}],
+"loop": 1,
+"name": &"left_run",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_1l2yi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_tw4ky")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_mg06i")
+}],
+"loop": 1,
+"name": &"left_walk",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_gmlor")
+}],
+"loop": 1,
+"name": &"parado",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"right_run",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_70b6g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_2vj27")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_mcwr1")
+}],
+"loop": 1,
+"name": &"right_walk",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_f7vsl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_ddyff")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_kmspq")
+}],
+"loop": 1,
+"name": &"up_walk",
+"speed": 5.0
+}]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_57qmd"]
+radius = 0.9624127
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yf5fn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_ddyff")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_kmspq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_2itlm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_8upi4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_hxmeh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_7uw3r")
+}],
+"loop": 0,
+"name": &"atacando",
+"speed": 18.0
+}]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_tgmnc"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_c1adj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("28_fgyjq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_c1adj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_sne23")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_3n206")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_wxmoa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_8i7il")
+}],
+"loop": 0,
+"name": &"atacando",
+"speed": 18.0
+}]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_g4v7s"]
+
+[node name="SonataPlayer3d" type="CharacterBody3D" unique_id=473982220 groups=["Player3d"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.027909815, 0)
+script = ExtResource("1_tfmoo")
+
+[node name="ArmaVisual" type="Sprite3D" parent="." unique_id=1059595975]
+transform = Transform3D(1, 0, 0, 0, 0.8660254, 0.5, 0, -0.5, 0.8660254, 0.006740868, 0.313375, -0.0029189289)
+shaded = true
+no_depth_test = true
+texture_filter = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1169902550]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0.009399414, 0.30558664, -0.014343262)
+shape = SubResource("BoxShape3D_c1adj")
+debug_color = Color(0, 0.64214486, 0.32788438, 0.41960785)
+
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="." unique_id=1156272147]
+transform = Transform3D(1.5, 0, 0, 0, 1.299038, 0.75, 0, -0.75, 1.299038, -0.0005669594, 0.48175204, -0.010576278)
+shaded = true
+alpha_cut = 2
+texture_filter = 2
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+animation = &"parado"
+
+[node name="WeaponPivot" type="Node3D" parent="." unique_id=238719280]
+
+[node name="Weapon" type="Area3D" parent="WeaponPivot" unique_id=1261021503]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.1499517)
+
+[node name="Sprite3D" type="Sprite3D" parent="WeaponPivot/Weapon" unique_id=1273059866]
+transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, 0.004, 0.305, 0.808555)
+texture_filter = 2
+texture = ExtResource("21_c86q1")
+
+[node name="Hitbox" type="Area3D" parent="WeaponPivot/Weapon" unique_id=1824721927]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WeaponPivot/Weapon/Hitbox" unique_id=475028375]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -0.016526043, 0.36445445, 1.9306629)
+shape = SubResource("SphereShape3D_57qmd")
+debug_color = Color(0.9712345, 0.13112852, 0.28446454, 0.41960785)
+
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="WeaponPivot/Weapon" unique_id=61057694]
+transform = Transform3D(3, 0, 0, 0, -1.3113416e-07, -3, 0, 3, -1.3113416e-07, -0.0016257465, 0.3074187, 1.9805996)
+texture_filter = 4
+sprite_frames = SubResource("SpriteFrames_yf5fn")
+animation = &"atacando"
+frame = 5
+frame_progress = 1.0
+
+[node name="Hurtbox" type="Area3D" parent="." unique_id=1336618348]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Hurtbox" unique_id=170808582]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0.32403564, 0)
+shape = SubResource("SphereShape3D_tgmnc")
+
+[node name="TambourineAttack" type="Area3D" parent="." unique_id=1755483538]
+
+[node name="effectTambourine" type="AnimatedSprite3D" parent="TambourineAttack" unique_id=1203084796]
+transform = Transform3D(3.2, 0, 0, 0, -1.3987645e-07, -3.2, 0, 3.2, -1.3987645e-07, 0, 0.17985666, 0.25771743)
+texture_filter = 2
+sprite_frames = SubResource("SpriteFrames_c1adj")
+animation = &"atacando"
+frame = 5
+frame_progress = 1.0
+
+[node name="hitbox" type="CollisionShape3D" parent="TambourineAttack" unique_id=666862917]
+transform = Transform3D(4.5, 0, 0, 0, 4.5, 0, 0, 0, 4.5, 0, 0.008351266, 0)
+shape = SubResource("SphereShape3D_g4v7s")
+debug_color = Color(0.64705884, 0.52156866, 0, 0.9098039)
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=187680010]
+transform = Transform3D(0.07, 0, 0, 0, -2.1855695e-09, -0.08, 0, 0.05, -3.496911e-09, 0.015645176, 0, 0.13914907)
+modulate = Color(0, 0, 0, 0.627451)
+texture = ExtResource("34_c1adj")

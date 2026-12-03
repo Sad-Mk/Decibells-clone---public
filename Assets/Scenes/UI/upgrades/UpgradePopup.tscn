@@ -1,0 +1,317 @@
+[gd_scene format=3 uid="uid://d4iwhw7s2py35"]
+
+[ext_resource type="Script" uid="uid://s5iv2lcl0k3c" path="res://Assets/Scripts/Systems/Upgrades/melhoria_definicao.gd" id="1_j3thb"]
+[ext_resource type="FontFile" uid="uid://gmpg6hlilrrc" path="res://Assets/Fonts/Kelly_Slab/KellySlab-Regular.ttf" id="2_0507m"]
+[ext_resource type="Texture2D" uid="uid://1x6cmmcvfv2c" path="res://Assets/Tilles/telas-interface/bgchange_game.png" id="2_mgq3y"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hh8ro"]
+bg_color = Color(0.35686275, 0.003921569, 0.16862746, 0.7294118)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pl682"]
+content_margin_left = 25.0
+content_margin_right = 25.0
+bg_color = Color(0.5058824, 0.011764706, 0.24313726, 0.53333336)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oc0un"]
+bg_color = Color(0.20516413, 0.0018363505, 0.08327895, 0.53333336)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_n81cd"]
+bg_color = Color(0.34935784, 0.0052736686, 0.15991446, 0.53333336)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mgq3y"]
+content_margin_left = 5.0
+content_margin_top = 5.0
+content_margin_right = 5.0
+content_margin_bottom = 5.0
+bg_color = Color(0.5058824, 0.011764706, 0.24313726, 0.53333336)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xfvev"]
+bg_color = Color(0.20392157, 0, 0.08235294, 0.53333336)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uif8l"]
+bg_color = Color(0.34901962, 0.003921569, 0.16078432, 0.53333336)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[node name="UpgradePopup" type="CanvasLayer" unique_id=585644618]
+script = ExtResource("1_j3thb")
+abrir_ao_iniciar_para_teste = false
+
+[node name="Raiz" type="Control" parent="." unique_id=2087144435]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="FundoEscuro" type="TextureRect" parent="Raiz" unique_id=504458389]
+layout_mode = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+texture = ExtResource("2_mgq3y")
+expand_mode = 1
+
+[node name="Centralizador" type="CenterContainer" parent="Raiz" unique_id=28501203]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Painel" type="PanelContainer" parent="Raiz/Centralizador" unique_id=1045752508]
+custom_minimum_size = Vector2(1100, 600)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hh8ro")
+
+[node name="Margem" type="MarginContainer" parent="Raiz/Centralizador/Painel" unique_id=684767770]
+layout_mode = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_right = 8
+
+[node name="Conteudo" type="VBoxContainer" parent="Raiz/Centralizador/Painel/Margem" unique_id=1689255765]
+layout_mode = 2
+
+[node name="Cabecalho" type="HBoxContainer" parent="Raiz/Centralizador/Painel/Margem/Conteudo" unique_id=825006993]
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+theme_override_constants/separation = 345
+alignment = 1
+
+[node name="Titulo" type="Label" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cabecalho" unique_id=2140736615]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_0507m")
+text = "Titulo"
+
+[node name="PontosLabel" type="Label" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cabecalho" unique_id=925805517]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_0507m")
+text = "Pontos Para distribuir"
+
+[node name="FecharButton" type="Button" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cabecalho" unique_id=1633566267]
+layout_mode = 2
+layout_direction = 2
+theme_override_fonts/font = ExtResource("2_0507m")
+theme_override_styles/normal = SubResource("StyleBoxFlat_pl682")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_oc0un")
+theme_override_styles/hover = SubResource("StyleBoxFlat_n81cd")
+text = "Fechar"
+
+[node name="Cards" type="HBoxContainer" parent="Raiz/Centralizador/Painel/Margem/Conteudo" unique_id=1523157321]
+custom_minimum_size = Vector2(0, 500)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="FolegoCard" type="PanelContainer" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cards" unique_id=759074723]
+custom_minimum_size = Vector2(350, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_mgq3y")
+
+[node name="Conteudo" type="VBoxContainer" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cards/FolegoCard" unique_id=1562721821]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="NomeLabel" type="Label" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cards/FolegoCard/Conteudo" unique_id=953138990]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_0507m")
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 1
+
+[node name="DescricaoLabel" type="Label" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cards/FolegoCard/Conteudo" unique_id=1497862882]
+autowrap_mode = 2
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_0507m")
+
+[node name="NivelLabel" type="Label" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cards/FolegoCard/Conteudo" unique_id=1225744331]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_0507m")
+
+[node name="DanoLabel" type="Label" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cards/FolegoCard/Conteudo" unique_id=729581033]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_0507m")
+
+[node name="BeneficioSecundarioLabel" type="Label" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cards/FolegoCard/Conteudo" unique_id=2021922393]
+autowrap_mode = 2
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_0507m")
+
+[node name="AlcanceLabel" type="Label" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cards/FolegoCard/Conteudo" unique_id=1502075984]
+autowrap_mode = 2
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_0507m")
+
+[node name="ProximoNivelLabel" type="Label" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cards/FolegoCard/Conteudo" unique_id=319176618]
+autowrap_mode = 2
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_0507m")
+
+[node name="MelhorarButton" type="Button" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cards/FolegoCard/Conteudo" unique_id=843096791]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_0507m")
+theme_override_styles/normal = SubResource("StyleBoxFlat_pl682")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xfvev")
+theme_override_styles/hover = SubResource("StyleBoxFlat_uif8l")
+
+[node name="RitmoCard" type="PanelContainer" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cards" unique_id=1477456274]
+custom_minimum_size = Vector2(350, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_mgq3y")
+
+[node name="Conteudo" type="VBoxContainer" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cards/RitmoCard" unique_id=917473563]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="NomeLabel" type="Label" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cards/RitmoCard/Conteudo" unique_id=1243763071]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_0507m")
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 1
+
+[node name="DescricaoLabel" type="Label" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cards/RitmoCard/Conteudo" unique_id=2064569326]
+autowrap_mode = 2
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_0507m")
+
+[node name="NivelLabel" type="Label" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cards/RitmoCard/Conteudo" unique_id=659257740]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_0507m")
+
+[node name="DanoLabel" type="Label" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cards/RitmoCard/Conteudo" unique_id=976582757]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_0507m")
+
+[node name="BeneficioSecundarioLabel" type="Label" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cards/RitmoCard/Conteudo" unique_id=918659115]
+autowrap_mode = 2
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_0507m")
+
+[node name="AlcanceLabel" type="Label" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cards/RitmoCard/Conteudo" unique_id=385908675]
+autowrap_mode = 2
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_0507m")
+
+[node name="ProximoNivelLabel" type="Label" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cards/RitmoCard/Conteudo" unique_id=796395689]
+autowrap_mode = 2
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_0507m")
+
+[node name="MelhorarButton" type="Button" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cards/RitmoCard/Conteudo" unique_id=151796676]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_0507m")
+theme_override_styles/normal = SubResource("StyleBoxFlat_pl682")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xfvev")
+theme_override_styles/hover = SubResource("StyleBoxFlat_uif8l")
+
+[node name="FinesseCard" type="PanelContainer" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cards" unique_id=1476941085]
+custom_minimum_size = Vector2(350, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_mgq3y")
+
+[node name="Conteudo" type="VBoxContainer" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cards/FinesseCard" unique_id=2092748487]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="NomeLabel" type="Label" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cards/FinesseCard/Conteudo" unique_id=757056508]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_0507m")
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 1
+
+[node name="DescricaoLabel" type="Label" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cards/FinesseCard/Conteudo" unique_id=2051533060]
+autowrap_mode = 2
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_0507m")
+
+[node name="NivelLabel" type="Label" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cards/FinesseCard/Conteudo" unique_id=806131171]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_0507m")
+
+[node name="DanoLabel" type="Label" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cards/FinesseCard/Conteudo" unique_id=1225283102]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_0507m")
+
+[node name="BeneficioSecundarioLabel" type="Label" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cards/FinesseCard/Conteudo" unique_id=109980208]
+autowrap_mode = 2
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_0507m")
+
+[node name="AlcanceLabel" type="Label" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cards/FinesseCard/Conteudo" unique_id=1997625956]
+autowrap_mode = 2
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_0507m")
+
+[node name="ProximoNivelLabel" type="Label" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cards/FinesseCard/Conteudo" unique_id=1979989610]
+autowrap_mode = 2
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_0507m")
+
+[node name="MelhorarButton" type="Button" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Cards/FinesseCard/Conteudo" unique_id=1223847691]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_0507m")
+theme_override_styles/normal = SubResource("StyleBoxFlat_pl682")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xfvev")
+theme_override_styles/hover = SubResource("StyleBoxFlat_uif8l")
+
+[node name="Rodape" type="HBoxContainer" parent="Raiz/Centralizador/Painel/Margem/Conteudo" unique_id=808507790]
+layout_mode = 2
+
+[node name="StatusLabel" type="Label" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Rodape" unique_id=1423641435]
+autowrap_mode = 2
+size_flags_horizontal = 3
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_0507m")
+
+[node name="TextoAjuda" type="Label" parent="Raiz/Centralizador/Painel/Margem/Conteudo/Rodape" unique_id=588280428]
+autowrap_mode = 2
+size_flags_horizontal = 3
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_0507m")

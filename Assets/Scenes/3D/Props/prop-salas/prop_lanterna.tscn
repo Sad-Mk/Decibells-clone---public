@@ -1,0 +1,103 @@
+[gd_scene format=3 uid="uid://dhmo2dllkoyqb"]
+
+[ext_resource type="PackedScene" uid="uid://btapey6ytrrws" path="res://Assets/Models/Props/Lanterna.glb" id="1_0rk13"]
+[ext_resource type="Script" uid="uid://dd3vwd758cde3" path="res://Assets/Scenes/3D/Props/Tocha/chamascript.gd" id="2_kcjhu"]
+[ext_resource type="Shader" uid="uid://d3tnqeoxnh1u0" path="res://Assets/Scenes/3D/Props/Tocha/chamaexterna.gdshader" id="3_cfw0e"]
+[ext_resource type="Shader" uid="uid://c2u708qehkcgu" path="res://Assets/Scenes/3D/Props/Tocha/chamainterna.gdshader" id="4_fowth"]
+[ext_resource type="Shader" uid="uid://cbfpcnw248amx" path="res://Assets/Scenes/3D/Props/Tocha/chamanucleo.gdshader" id="5_lt133"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(0.19042969, 0.43981934, 0.20220947)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_en4cy"]
+top_radius = 0.0
+bottom_radius = 0.22
+height = 0.9
+radial_segments = 5
+rings = 5
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_yesdk"]
+render_priority = 0
+shader = ExtResource("3_cfw0e")
+shader_parameter/cor_base = Color(0.9, 0, 0.014999771, 1)
+shader_parameter/cor_ponta = Color(1, 0.33333337, 0, 1)
+shader_parameter/movimento = 0.09
+shader_parameter/velocidade = 2.8
+shader_parameter/emissao = 1.0
+shader_parameter/altura = 0.9
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_dk7b3"]
+top_radius = 0.0
+bottom_radius = 0.14
+height = 0.65
+radial_segments = 5
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_6yl2j"]
+render_priority = 0
+shader = ExtResource("4_fowth")
+shader_parameter/cor_base = Color(0.79654837, 0.34042034, 0, 1)
+shader_parameter/cor_ponta = Color(0.7675073, 0.37837744, 0, 1)
+shader_parameter/movimento = 0.04
+shader_parameter/velocidade = 2.8
+shader_parameter/emissao = 1.0
+shader_parameter/altura = 0.65
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_y3y30"]
+top_radius = 0.0
+bottom_radius = 0.08
+height = 0.38
+radial_segments = 4
+rings = 3
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_oa3d1"]
+render_priority = 0
+shader = ExtResource("5_lt133")
+shader_parameter/cor_base = Color(0.81, 0.702, 0, 1)
+shader_parameter/cor_ponta = Color(1, 0.9666667, 0, 1)
+shader_parameter/movimento = 0.05
+shader_parameter/velocidade = 2.8
+shader_parameter/emissao = 1.0
+shader_parameter/altura = 0.65
+
+[node name="Prop-Lanterna" type="Node3D" unique_id=391731555]
+
+[node name="model" type="Node3D" parent="." unique_id=691994586]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0.09252477, -0.07235122, 0.11101399)
+
+[node name="Lanterna" parent="model" unique_id=1228468513 instance=ExtResource("1_0rk13")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=381338718]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.09252477, -0.07235122, -0.12096812)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=2119473841]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0024414063, 0.29510498, 0.23202515)
+shape = SubResource("BoxShape3D_g4v7s")
+
+[node name="Node3D" type="Node3D" parent="." unique_id=798733484]
+transform = Transform3D(0.2, 0, 0, 0, 0.4, 0, 0, 0, 0.2, 0.09429757, -0.0023471266, 0.104738936)
+script = ExtResource("2_kcjhu")
+
+[node name="Externa" type="MeshInstance3D" parent="Node3D" unique_id=1298259568]
+transform = Transform3D(0.86191636, 0, 0, 0, 0.93140084, -0.03148052, 0, 0.029050596, 1.0093096, -0.0015439764, 0.6365614, 0.027988195)
+transparency = 0.65
+mesh = SubResource("CylinderMesh_en4cy")
+surface_material_override/0 = SubResource("ShaderMaterial_yesdk")
+
+[node name="Interna" type="MeshInstance3D" parent="Node3D" unique_id=939339310]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0031588525, 0.6051183, 0.023380041)
+transparency = 0.05
+mesh = SubResource("CylinderMesh_dk7b3")
+surface_material_override/0 = SubResource("ShaderMaterial_6yl2j")
+
+[node name="Nucleo" type="MeshInstance3D" parent="Node3D" unique_id=512784931]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.013691604, 0.4956813, 0.020929337)
+mesh = SubResource("CylinderMesh_y3y30")
+surface_material_override/0 = SubResource("ShaderMaterial_oa3d1")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Node3D" unique_id=741254705 groups=["LuzesTochas"]]
+transform = Transform3D(5, 0, 0, 0, 2.5, -1.8203849e-07, 0, 3.6407698e-07, 5, -0.022991091, 0.44562107, 0.047081172)
+light_color = Color(0.7541218, 0.3210263, 0, 1)
+light_energy = 1.297
+light_volumetric_fog_energy = 0.353
+light_cull_mask = 4293918721
+omni_range = 1.5081195

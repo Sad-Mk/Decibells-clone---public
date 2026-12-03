@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bsl6xilia1lue"
+path="res://.godot/imported/SFX-2 - SadAmbient5.wav-b1501e8e647de0f520894154f8e3af1c.sample"
+
+[deps]
+
+source_file="res://Assets/Audio/Ambient/SFX-2 - SadAmbient5.wav"
+dest_files=["res://.godot/imported/SFX-2 - SadAmbient5.wav-b1501e8e647de0f520894154f8e3af1c.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

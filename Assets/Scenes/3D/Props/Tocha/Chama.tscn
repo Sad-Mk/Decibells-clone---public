@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://bhonp3qbpbchc"]
+
+[ext_resource type="Shader" uid="uid://d3tnqeoxnh1u0" path="res://Assets/Scenes/3D/Props/Tocha/chamaexterna.gdshader" id="1_iy34d"]
+[ext_resource type="Script" uid="uid://dd3vwd758cde3" path="res://Assets/Scenes/3D/Props/Tocha/chamascript.gd" id="1_ue8u0"]
+[ext_resource type="Shader" uid="uid://c2u708qehkcgu" path="res://Assets/Scenes/3D/Props/Tocha/chamainterna.gdshader" id="2_uwssd"]
+[ext_resource type="Shader" uid="uid://cbfpcnw248amx" path="res://Assets/Scenes/3D/Props/Tocha/chamanucleo.gdshader" id="3_0bbvj"]
+[ext_resource type="PackedScene" uid="uid://bc4ycsuodib6f" path="res://Assets/Scenes/3D/Props/Tocha/Tocha.glb" id="4_ue8u0"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_g4v7s"]
+top_radius = 0.0
+bottom_radius = 0.22
+height = 0.9
+radial_segments = 5
+rings = 5
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_tqx6b"]
+render_priority = 0
+shader = ExtResource("1_iy34d")
+shader_parameter/cor_base = Color(0.9, 0, 0.014999771, 1)
+shader_parameter/cor_ponta = Color(1, 0.33333337, 0, 1)
+shader_parameter/movimento = 0.09
+shader_parameter/velocidade = 2.8
+shader_parameter/emissao = 1.0
+shader_parameter/altura = 0.9
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_yf5fn"]
+top_radius = 0.0
+bottom_radius = 0.14
+height = 0.65
+radial_segments = 5
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_uwssd"]
+render_priority = 0
+shader = ExtResource("2_uwssd")
+shader_parameter/cor_base = Color(0.79654837, 0.34042034, 0, 1)
+shader_parameter/cor_ponta = Color(0.7675073, 0.37837744, 0, 1)
+shader_parameter/movimento = 0.04
+shader_parameter/velocidade = 2.8
+shader_parameter/emissao = 1.0
+shader_parameter/altura = 0.65
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_57qmd"]
+top_radius = 0.0
+bottom_radius = 0.08
+height = 0.38
+radial_segments = 4
+rings = 3
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_0bbvj"]
+render_priority = 0
+shader = ExtResource("3_0bbvj")
+shader_parameter/cor_base = Color(0.81, 0.702, 0, 1)
+shader_parameter/cor_ponta = Color(1, 0.9666667, 0, 1)
+shader_parameter/movimento = 0.05
+shader_parameter/velocidade = 2.8
+shader_parameter/emissao = 1.0
+shader_parameter/altura = 0.65
+
+[node name="Tocha" type="Node3D" unique_id=520945165]
+transform = Transform3D(1, 0, 0, 0, 0.6, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Node3D" type="Node3D" parent="." unique_id=103517440]
+transform = Transform3D(1, 0, 0, 0, 1.9794244, -0.1430732, 0, 0.2861464, 0.9897121, -0.01473701, 2.2653933, -2.0063577)
+script = ExtResource("1_ue8u0")
+
+[node name="Externa" type="MeshInstance3D" parent="Node3D" unique_id=1334763446]
+transform = Transform3D(0.86191636, 0, 0, 0, 0.93140084, -0.03148052, 0, 0.029050596, 1.0093096, -0.0015439764, 0.6365614, 0.027988195)
+transparency = 0.65
+mesh = SubResource("CylinderMesh_g4v7s")
+surface_material_override/0 = SubResource("ShaderMaterial_tqx6b")
+
+[node name="Interna" type="MeshInstance3D" parent="Node3D" unique_id=1863896565]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0031588525, 0.6051183, 0.023380041)
+transparency = 0.05
+mesh = SubResource("CylinderMesh_yf5fn")
+surface_material_override/0 = SubResource("ShaderMaterial_uwssd")
+
+[node name="Nucleo" type="MeshInstance3D" parent="Node3D" unique_id=598153832]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.013691604, 0.4956813, 0.020929337)
+mesh = SubResource("CylinderMesh_57qmd")
+surface_material_override/0 = SubResource("ShaderMaterial_0bbvj")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Node3D" unique_id=608913386]
+transform = Transform3D(1, 0, 0, 0, 0.81857204, -0.123638324, 0, 1.1920929e-07, 1.018033, 0.2936511, 0.22099257, 2.5977163)
+light_color = Color(0.7541218, 0.3210263, 0, 1)
+light_energy = 2.5
+light_cull_mask = 4293918721
+omni_range = 9.0
+
+[node name="Tocha" parent="." unique_id=26940863 instance=ExtResource("4_ue8u0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3841858e-07, -0.5622101, -2.5814483)
+
+[node name="chama" parent="Tocha" index="3" unique_id=874649118]
+visible = false
+
+[editable path="Tocha"]

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cp7voolrolcs5"
+path="res://.godot/imported/SFX-2 - Dash3.wav-9703deb9c28564d155739664d2fce221.sample"
+
+[deps]
+
+source_file="res://Assets/Audio/SFX/Player/SFX-2 - Dash3.wav"
+dest_files=["res://.godot/imported/SFX-2 - Dash3.wav-9703deb9c28564d155739664d2fce221.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

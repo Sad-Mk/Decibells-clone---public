@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://be2t3v31c5u4h"
+path="res://.godot/imported/tomate (2).wav-aab9446ad3e45b9cc13d177ef155f58f.sample"
+
+[deps]
+
+source_file="res://Assets/Audio/SFX/Enemies/Touro/Novo/tomates/queda/tomate (2).wav"
+dest_files=["res://.godot/imported/tomate (2).wav-aab9446ad3e45b9cc13d177ef155f58f.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

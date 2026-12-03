@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bptufnw845nh1"]
+
+[ext_resource type="PackedScene" uid="uid://brngtjbeap3dd" path="res://Assets/Models/Props/carcereiro-props/Mesa.glb" id="1_3ua7n"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xikyx"]
+size = Vector3(3.7655754, 3.5268512, 2.2551775)
+
+[node name="prop_mesa" type="Node3D" unique_id=1698204658]
+
+[node name="model" type="Node3D" parent="." unique_id=798516221]
+
+[node name="Mesa2" parent="model" unique_id=1433460960 instance=ExtResource("1_3ua7n")]
+
+[node name="Mesa" parent="model/Mesa2" index="0" unique_id=1683786246]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5, 0, 0)
+
+[node name="colisao" type="StaticBody3D" parent="." unique_id=1150949786]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="colisao" unique_id=611842428]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0069904327, 1.7655427, 0.0015978813)
+shape = SubResource("BoxShape3D_xikyx")
+
+[editable path="model/Mesa2"]

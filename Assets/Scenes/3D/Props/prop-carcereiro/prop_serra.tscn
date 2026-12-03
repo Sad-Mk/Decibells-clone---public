@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://8dugks1eow0q"]
+
+[ext_resource type="PackedScene" uid="uid://63so4yi7quds" path="res://Assets/Models/Props/carcereiro-props/Serra.glb" id="1_14bfk"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xumxe"]
+size = Vector3(0.75815105, 1.6810683, 0.8317208)
+
+[node name="prop_serra" type="Node3D" unique_id=1365247689]
+
+[node name="model" type="Node3D" parent="." unique_id=207542156]
+
+[node name="Serra2" parent="model" unique_id=2123089158 instance=ExtResource("1_14bfk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.41966, -1.458015, -0.3447712)
+
+[node name="colisao" type="StaticBody3D" parent="." unique_id=1211036893]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="colisao" unique_id=659365317]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36070633, 0.87198776, -0.4361843)
+shape = SubResource("BoxShape3D_xumxe")

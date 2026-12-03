@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://8ikfe34tk6x"]
+
+[ext_resource type="Script" uid="uid://b36v7uiqjuvvl" path="res://Assets/Scripts/Systems/UI/hud/breath_bar.gd" id="1_i1n7t"]
+[ext_resource type="Texture2D" uid="uid://bxxv0ikxmgubm" path="res://Assets/Tilles/hud/new-hud-sprites-2/Bempty.png" id="2_7j5o3"]
+[ext_resource type="Texture2D" uid="uid://clxpm0p10tuym" path="res://Assets/Tilles/hud/new-hud-sprites-2/Bdamage.png" id="3_py836"]
+[ext_resource type="Texture2D" uid="uid://c43thboekvvx6" path="res://Assets/Tilles/hud/new-hud-sprites-2/Bfull.png" id="4_sb6i5"]
+
+[node name="BreathBar" type="Control" unique_id=2122846323]
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_i1n7t")
+
+[node name="barra-folego-1" type="TextureProgressBar" parent="." unique_id=1137666974]
+layout_mode = 0
+offset_right = 308.0
+offset_bottom = 472.0
+value = 90.0
+nine_patch_stretch = true
+texture_under = ExtResource("2_7j5o3")
+texture_progress = ExtResource("3_py836")
+
+[node name="barra-folego-2" type="TextureProgressBar" parent="." unique_id=1790590266]
+layout_mode = 0
+offset_right = 308.0
+offset_bottom = 472.0
+value = 80.0
+nine_patch_stretch = true
+texture_progress = ExtResource("4_sb6i5")
+
+[node name="Timer" type="Timer" parent="." unique_id=2087605100]
+one_shot = true

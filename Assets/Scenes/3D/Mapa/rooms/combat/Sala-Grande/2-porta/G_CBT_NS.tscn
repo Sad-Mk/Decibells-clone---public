@@ -1,0 +1,306 @@
+[gd_scene format=3 uid="uid://dvnfht3e7ejpq"]
+
+[ext_resource type="Script" uid="uid://bus6srfs0a8xt" path="res://Assets/Scripts/Systems/RoomConfig/3D/RMC-3D-ALL.gd" id="1_1a21e"]
+[ext_resource type="PackedScene" uid="uid://dcos1jyugmmg0" path="res://Assets/Models/Mapa/new-rooms/grandes/Sala Grande 2 Saidas Opostas.glb" id="2_wifqv"]
+[ext_resource type="PackedScene" uid="uid://b3vbj6yq4wqgg" path="res://Assets/Scenes/3D/Mapa/EnemySpawnPredefinido.tscn" id="3_jf6mm"]
+[ext_resource type="PackedScene" uid="uid://dxxf57y2dw5vf" path="res://Assets/Scenes/3D/inimigos/Esqueleto-Toureiro.tscn" id="4_wifqv"]
+[ext_resource type="PackedScene" uid="uid://dppv8n4qhg1n6" path="res://Assets/Scenes/3D/inimigos/Carcere-perigoso.tscn" id="5_khvk4"]
+[ext_resource type="PackedScene" uid="uid://bhonp3qbpbchc" path="res://Assets/Scenes/3D/Props/Tocha/Chama.tscn" id="6_wifqv"]
+[ext_resource type="PackedScene" uid="uid://dx7cgv31bn60p" path="res://Assets/Scenes/3D/Mapa/Pops-PreMontados/canto-superior-direito/CJTP-CSD-03.tscn" id="6_y0rj8"]
+[ext_resource type="PackedScene" uid="uid://cjummkd48fwto" path="res://Assets/Scenes/3D/Mapa/Pops-PreMontados/canto-superior-direito/CJTP-CSD-01.tscn" id="7_25sie"]
+[ext_resource type="PackedScene" uid="uid://ct88p4p0t3r6l" path="res://Assets/Scenes/3D/Mapa/Pops-PreMontados/canto-superior-esquerdo/CJTP-CSE-03.tscn" id="8_f5kox"]
+[ext_resource type="PackedScene" uid="uid://ccqy4c387ugwy" path="res://Assets/Scenes/3D/Mapa/Pops-PreMontados/canto-superior-esquerdo/CJTP-CSE-01.tscn" id="9_wkb1r"]
+[ext_resource type="PackedScene" uid="uid://c4alineckr05o" path="res://Assets/Scenes/3D/Mapa/Pops-PreMontados/canto-superior-direito/CJTP-CSD-02.tscn" id="10_soaf5"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wifqv"]
+size = Vector3(1.3915405, 1.9785767, 0.0435791)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1a21e"]
+size = Vector3(15.825241, 0.28466797, 15.51712)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lcl6r"]
+size = Vector3(16.052063, 0.22454834, 16.14917)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_72ve8"]
+size = Vector3(16.112122, 2.8210144, 0.3117981)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jf6mm"]
+size = Vector3(15.980299, 2.7739868, 0.39172363)
+
+[sub_resource type="NavigationMesh" id="NavigationMesh_wifqv"]
+vertices = PackedVector3Array(-6.289917, 0.47348022, -3.147461, -6.039917, 0.47348022, -2.397461, -5.289917, 0.47348022, -2.147461, -4.039917, 0.47348022, -5.897461, -5.789917, 0.47348022, -5.397461, -6.539917, 0.47348022, 2.602539, -7.039917, 0.47348022, 2.852539, -7.039917, 0.47348022, 4.102539, -5.539917, 0.47348022, 1.3525391, -6.539917, 0.7234802, 1.6025391, 3.460083, 0.47348022, 6.102539, 4.960083, 0.47348022, 5.852539, 5.210083, 0.47348022, 5.352539, 6.960083, 0.47348022, 5.352539, 6.960083, 0.47348022, 3.852539, 6.210083, 0.47348022, 3.602539, -1.039917, 0.47348022, 7.102539, 2.960083, 0.47348022, 7.102539, -2.289917, 0.47348022, 5.602539, 4.960083, 0.47348022, -7.147461, 3.710083, 0.47348022, -7.147461, 3.210083, 0.47348022, -5.897461, 5.960083, 0.47348022, -2.897461, 6.960083, 0.47348022, -3.897461, 5.960083, 0.47348022, -5.897461, 6.960083, 0.47348022, 0.60253906, 6.960083, 0.47348022, -0.64746094, 5.960083, 0.47348022, -1.3974609, 5.960083, 0.47348022, 1.6025391, 6.960083, 0.47348022, -5.897461, -5.539917, 0.47348022, 5.102539, -5.539917, 0.47348022, 7.102539, -4.289917, 0.47348022, 7.102539, -3.539917, 0.47348022, 5.602539, 1.460083, 0.47348022, -5.897461, -7.039917, 0.47348022, -5.647461, -7.039917, 0.47348022, -3.147461, 0.460083, 0.47348022, -7.147461, -3.039917, 0.47348022, -7.147461, -7.039917, 1.4734802, -1.1474609, -6.289917, 1.4734802, -0.89746094, -6.289917, 1.4734802, -1.3974609, -7.039917, 1.4734802, -1.6474609)
+polygons = [PackedInt32Array(1, 0, 2), PackedInt32Array(2, 0, 4), PackedInt32Array(2, 4, 3), PackedInt32Array(7, 6, 5), PackedInt32Array(5, 9, 8), PackedInt32Array(12, 11, 10), PackedInt32Array(14, 13, 15), PackedInt32Array(15, 13, 12), PackedInt32Array(17, 16, 10), PackedInt32Array(10, 16, 18), PackedInt32Array(20, 19, 21), PackedInt32Array(21, 19, 24), PackedInt32Array(21, 24, 23), PackedInt32Array(21, 23, 22), PackedInt32Array(26, 25, 27), PackedInt32Array(27, 25, 28), PackedInt32Array(24, 29, 23), PackedInt32Array(32, 31, 33), PackedInt32Array(33, 31, 30), PackedInt32Array(22, 27, 21), PackedInt32Array(21, 27, 34), PackedInt32Array(0, 36, 4), PackedInt32Array(4, 36, 35), PackedInt32Array(8, 2, 18), PackedInt32Array(18, 2, 10), PackedInt32Array(10, 2, 27), PackedInt32Array(27, 2, 34), PackedInt32Array(7, 5, 30), PackedInt32Array(30, 5, 8), PackedInt32Array(30, 8, 33), PackedInt32Array(33, 8, 18), PackedInt32Array(12, 10, 15), PackedInt32Array(15, 10, 28), PackedInt32Array(27, 28, 10), PackedInt32Array(37, 34, 38), PackedInt32Array(38, 34, 3), PackedInt32Array(3, 34, 2), PackedInt32Array(42, 41, 39), PackedInt32Array(39, 41, 40)]
+geometry_parsed_geometry_type = 1
+geometry_source_geometry_mode = 1
+geometry_source_group_name = &"NavigationSource"
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_khvk4"]
+size = Vector3(15, 0.2, 15)
+
+[node name="G_CBT_NS" type="Node3D" unique_id=1478161928 groups=["NavigationSource"]]
+script = ExtResource("1_1a21e")
+connections = 3
+
+[node name="Model" type="Node3D" parent="." unique_id=949166040]
+
+[node name="Sala Grande 2 Saidas Opostas" parent="Model" unique_id=199411559 instance=ExtResource("2_wifqv")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+
+[node name="SpawnPoints" type="Node3D" parent="." unique_id=473121846]
+
+[node name="EnemySpawns" type="Node3D" parent="SpawnPoints" unique_id=1501622749]
+
+[node name="EnemySpawn1" type="Marker3D" parent="SpawnPoints/EnemySpawns" unique_id=1779048699]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.1709924, 0.3000005, 5.048168)
+
+[node name="EnemySpawn2" type="Marker3D" parent="SpawnPoints/EnemySpawns" unique_id=2056155139]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.2431293, 0.3000005, -0.3673439)
+
+[node name="EnemySpawn3" type="Marker3D" parent="SpawnPoints/EnemySpawns" unique_id=1594467146]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.3440156, 0.3000005, -5.617796)
+
+[node name="EnemySpawn4" type="Marker3D" parent="SpawnPoints/EnemySpawns" unique_id=1179491571]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.8041863, 0.3000005, 5.048168)
+
+[node name="EnemySpawn5" type="Marker3D" parent="SpawnPoints/EnemySpawns" unique_id=333453155]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.7320495, 0.3000005, -0.3673439)
+
+[node name="EnemySpawn6" type="Marker3D" parent="SpawnPoints/EnemySpawns" unique_id=1456835605]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.631163, 0.3000005, -5.617796)
+
+[node name="EnemySpawnPredefinido" parent="SpawnPoints/EnemySpawns" unique_id=1911646609 instance=ExtResource("3_jf6mm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5267305, 0.68208086, 5.01689)
+cena_inimigo = ExtResource("4_wifqv")
+
+[node name="EnemySpawnPredefinido2" parent="SpawnPoints/EnemySpawns" unique_id=1050957629 instance=ExtResource("3_jf6mm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9282987, 0.68208086, 3.4992898)
+cena_inimigo = ExtResource("5_khvk4")
+
+[node name="EnemySpawnPredefinido3" parent="SpawnPoints/EnemySpawns" unique_id=1087678831 instance=ExtResource("3_jf6mm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0662146, 0.68208086, 0.3920834)
+cena_inimigo = ExtResource("4_wifqv")
+
+[node name="EnemySpawnPredefinido4" parent="SpawnPoints/EnemySpawns" unique_id=1764314762 instance=ExtResource("3_jf6mm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6163849, 0.6820804, -2.742674)
+cena_inimigo = ExtResource("5_khvk4")
+
+[node name="EnemySpawnPredefinido5" parent="SpawnPoints/EnemySpawns" unique_id=1073676068 instance=ExtResource("3_jf6mm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.1919281, 0.68208086, -5.0690413)
+cena_inimigo = ExtResource("4_wifqv")
+
+[node name="Doors" type="Node3D" parent="." unique_id=116963269]
+
+[node name="North" type="Marker3D" parent="Doors" unique_id=1590315385]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.13957572, 0.20926827, -7.8811164)
+
+[node name="East" type="Marker3D" parent="Doors" unique_id=1886454014]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.908493, 0.23526332, 0)
+
+[node name="South" type="Marker3D" parent="Doors" unique_id=1182245438]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.21341306, 7.914963)
+
+[node name="West" type="Marker3D" parent="Doors" unique_id=172205381]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.9264627, 0.20517397, 0)
+
+[node name="PhysicalDoors" type="Node3D" parent="." unique_id=760805052]
+
+[node name="Portas" type="Node3D" parent="PhysicalDoors" unique_id=278172614]
+
+[node name="North" type="StaticBody3D" parent="PhysicalDoors/Portas" unique_id=1065662062]
+
+[node name="StaticBody3D" type="CollisionShape3D" parent="PhysicalDoors/Portas/North" unique_id=1431394030]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.052642822, 1.1426697, -7.846369)
+shape = SubResource("BoxShape3D_wifqv")
+debug_color = Color(18.821728, 0, 3.890784, 1)
+
+[node name="East" type="StaticBody3D" parent="PhysicalDoors/Portas" unique_id=1076958767]
+
+[node name="StaticBody3D" type="CollisionShape3D" parent="PhysicalDoors/Portas/East" unique_id=1769055756]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 7.8306456, 1.1426697, 0.0043822825)
+shape = SubResource("BoxShape3D_wifqv")
+debug_color = Color(18.821728, 0, 3.890784, 1)
+
+[node name="South" type="StaticBody3D" parent="PhysicalDoors/Portas" unique_id=110409355]
+
+[node name="StaticBody3D" type="CollisionShape3D" parent="PhysicalDoors/Portas/South" unique_id=2061831828]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.052642822, 1.1426697, 7.834628)
+shape = SubResource("BoxShape3D_wifqv")
+debug_color = Color(18.821728, 0, 3.890784, 1)
+
+[node name="West" type="StaticBody3D" parent="PhysicalDoors/Portas" unique_id=1445098900]
+
+[node name="StaticBody3D" type="CollisionShape3D" parent="PhysicalDoors/Portas/West" unique_id=953391944]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -7.8306465, 1.1426697, 0.0043822825)
+shape = SubResource("BoxShape3D_wifqv")
+debug_color = Color(18.821728, 0, 3.890784, 1)
+
+[node name="CombatArea" type="Area3D" parent="." unique_id=711420865]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CombatArea" unique_id=1123015500]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.033699036, 0.13906235, 0.003982544)
+shape = SubResource("BoxShape3D_1a21e")
+
+[node name="CameraAnchor" type="Marker3D" parent="." unique_id=332394456]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.0531697, -0.4270804)
+
+[node name="Camera3D" type="Camera3D" parent="CameraAnchor" unique_id=433671263]
+transform = Transform3D(1, 0, 0, 0, 0.49999997, 0.86602545, 0, -0.86602545, 0.49999997, -0.10206151, 6.480966, 7.459594)
+fov = 74.75497
+
+[node name="DecorationSpawns" type="Node3D" parent="." unique_id=1795952736]
+
+[node name="CJTP-CSD-03" parent="DecorationSpawns" unique_id=1920793584 instance=ExtResource("6_y0rj8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.620181, 0.21317339, -7.687472)
+
+[node name="CJTP-CSD-01" parent="DecorationSpawns" unique_id=1521001031 instance=ExtResource("7_25sie")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.7631307, 0, -7.585119)
+
+[node name="CJTP-CSE-03" parent="DecorationSpawns" unique_id=407429449 instance=ExtResource("8_f5kox")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8048663, 0.21001899, -7.672836)
+
+[node name="CJTP-CSD-04" parent="DecorationSpawns" unique_id=1126402710 instance=ExtResource("6_y0rj8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.032476, 0.21882522, -7.6530137)
+
+[node name="CJTP-CSE-01" parent="DecorationSpawns" unique_id=317863341 instance=ExtResource("9_wkb1r")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -7.6267905, 0.25463295, 0.39543855)
+
+[node name="CJTP-CSE-02" parent="DecorationSpawns" unique_id=249236839 instance=ExtResource("9_wkb1r")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -7.7861395, 0.20566219, 7.671287)
+
+[node name="CJTP-CSD-01-2" parent="DecorationSpawns" unique_id=465444464 instance=ExtResource("7_25sie")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -7.7726336, 0.17852068, 2.2999167)
+
+[node name="CJTP-CSD-04-2" parent="DecorationSpawns" unique_id=944672564 instance=ExtResource("6_y0rj8")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 7.783622, 0.21882498, 1.1124058)
+
+[node name="CJTP-CSD-04-3" parent="DecorationSpawns" unique_id=1005447167 instance=ExtResource("6_y0rj8")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 5.6994104, 0.16386914, 7.827727)
+
+[node name="CJTP-CSE-03-2" parent="DecorationSpawns" unique_id=520013171 instance=ExtResource("9_wkb1r")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 7.7539325, 0.19967687, 7.6547875)
+
+[node name="CJTP-CSD-02" parent="DecorationSpawns" unique_id=1369608281 instance=ExtResource("10_soaf5")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -1.5021956, 0.1968323, 7.695401)
+
+[node name="CJTP-CSD-03-2" parent="DecorationSpawns" unique_id=1687327452 instance=ExtResource("6_y0rj8")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 7.736686, 0.22411954, -3.4081035)
+
+[node name="Lights" type="Node3D" parent="." unique_id=1090576158]
+
+[node name="Tochas" type="Node3D" parent="Lights" unique_id=1410754363]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, 0, 0)
+
+[node name="Tocha4" parent="Lights/Tochas" unique_id=520945165 instance=ExtResource("6_wifqv")]
+transform = Transform3D(-1.7484556e-08, 0, -0.4, 0, 0.24, 0, 0.4, 0, -1.7484556e-08, 6.749961, 1.0648546, -1.105535)
+
+[node name="OmniLight3D" parent="Lights/Tochas/Tocha4/Node3D" parent_id_path=PackedInt32Array(520945165, 103517440) index="3" unique_id=608913386 groups=["LuzesTochas"]]
+shadow_blur = 0.38
+omni_attenuation = 1.2
+
+[node name="Tocha5" parent="Lights/Tochas" unique_id=417317142 instance=ExtResource("6_wifqv")]
+transform = Transform3D(-1.7484556e-08, 0, -0.4, 0, 0.24, 0, 0.4, 0, -1.7484556e-08, 6.749962, 1.0648546, 1.1053305)
+
+[node name="OmniLight3D" parent="Lights/Tochas/Tocha5/Node3D" parent_id_path=PackedInt32Array(417317142, 103517440) index="3" unique_id=608913386 groups=["LuzesTochas"]]
+shadow_blur = 0.38
+omni_attenuation = 1.2
+
+[node name="Tocha6" parent="Lights/Tochas" unique_id=344392932 instance=ExtResource("6_wifqv")]
+transform = Transform3D(0.4, 0, 0, 0, 0.24, 0, 0, 0, 0.4, -1.1320918, 1.0648546, -6.7823024)
+
+[node name="OmniLight3D" parent="Lights/Tochas/Tocha6/Node3D" parent_id_path=PackedInt32Array(344392932, 103517440) index="3" unique_id=608913386 groups=["LuzesTochas"]]
+shadow_blur = 0.38
+omni_attenuation = 1.2
+
+[node name="Tocha7" parent="Lights/Tochas" unique_id=1232102227 instance=ExtResource("6_wifqv")]
+transform = Transform3D(0.4, 0, 0, 0, 0.24, 0, 0, 0, 0.4, 1.1767144, 1.0648546, -6.768899)
+
+[node name="OmniLight3D" parent="Lights/Tochas/Tocha7/Node3D" parent_id_path=PackedInt32Array(1232102227, 103517440) index="3" unique_id=608913386 groups=["LuzesTochas"]]
+shadow_blur = 0.38
+omni_attenuation = 1.2
+
+[node name="Tocha8" parent="Lights/Tochas" unique_id=715994599 instance=ExtResource("6_wifqv")]
+transform = Transform3D(-1.7484552e-08, 0, 0.4, 0, 0.24, 0, -0.4, 0, -1.7484552e-08, -6.75674, 1.0648546, -1.1798283)
+
+[node name="OmniLight3D" parent="Lights/Tochas/Tocha8/Node3D" parent_id_path=PackedInt32Array(715994599, 103517440) index="3" unique_id=608913386 groups=["LuzesTochas"]]
+shadow_blur = 0.38
+omni_attenuation = 1.2
+
+[node name="Tocha9" parent="Lights/Tochas" unique_id=73528627 instance=ExtResource("6_wifqv")]
+transform = Transform3D(-1.7484552e-08, 0, 0.4, 0, 0.24, 0, -0.4, 0, -1.7484552e-08, -6.75674, 1.0648546, 1.1498713)
+
+[node name="OmniLight3D" parent="Lights/Tochas/Tocha9/Node3D" parent_id_path=PackedInt32Array(73528627, 103517440) index="3" unique_id=608913386 groups=["LuzesTochas"]]
+shadow_blur = 0.38
+omni_attenuation = 1.2
+
+[node name="Tocha10" parent="Lights/Tochas" unique_id=253191701 instance=ExtResource("6_wifqv")]
+transform = Transform3D(-0.4, 0, -3.4969112e-08, 0, 0.24, 0, 3.4969112e-08, 0, -0.4, -1.1573812, 1.0648546, 6.774924)
+
+[node name="OmniLight3D" parent="Lights/Tochas/Tocha10/Node3D" parent_id_path=PackedInt32Array(253191701, 103517440) index="3" unique_id=608913386 groups=["LuzesTochas"]]
+shadow_blur = 0.38
+omni_attenuation = 1.2
+
+[node name="Tocha11" parent="Lights/Tochas" unique_id=610631790 instance=ExtResource("6_wifqv")]
+transform = Transform3D(-0.4, 0, -3.4969112e-08, 0, 0.24, 0, 3.4969112e-08, 0, -0.4, 1.1588712, 1.0648546, 6.774924)
+
+[node name="OmniLight3D" parent="Lights/Tochas/Tocha11/Node3D" parent_id_path=PackedInt32Array(610631790, 103517440) index="3" unique_id=608913386 groups=["LuzesTochas"]]
+shadow_blur = 0.38
+omni_attenuation = 1.2
+
+[node name="Collision" type="Node3D" parent="." unique_id=1688574629]
+
+[node name="Floor" type="StaticBody3D" parent="Collision" unique_id=1996307533 groups=["NavigationSource"]]
+collision_layer = 3
+collision_mask = 3
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Collision/Floor" unique_id=1213705443]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.013885498, 0.09561157, -0.07287598)
+shape = SubResource("BoxShape3D_lcl6r")
+
+[node name="Wall" type="StaticBody3D" parent="Collision" unique_id=196656494]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Collision/Wall" unique_id=59617790]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.015594482, 1.3946075, 7.855343)
+shape = SubResource("BoxShape3D_72ve8")
+
+[node name="CollisionPolygon3D2" type="CollisionPolygon3D" parent="Collision/Wall" unique_id=1134538096]
+transform = Transform3D(-4.371138e-08, 0, 1, 0, 1, 0, -1, 0, -4.371138e-08, -7.856006, 0.01839137, -0.12889954)
+depth = 0.3
+polygon = PackedVector2Array(7.8116646, 2.8122778, -8.219621, 2.8782482, -8.232836, 0.2614584, -0.8671353, 0.0924328, -0.8227917, 2.0640128, 0.4318239, 2.0613031, 0.42846358, 0.055382967, 7.8257923, 0.15733099)
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Collision/Wall" unique_id=1124894722]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.012927055, 1.3900452, -7.8098497)
+shape = SubResource("BoxShape3D_jf6mm")
+
+[node name="CollisionPolygon3D" type="CollisionPolygon3D" parent="Collision/Wall" unique_id=643579855]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 7.8149776, 0, -0.17800164)
+depth = 0.3
+polygon = PackedVector2Array(7.8116646, 2.8122778, -8.219621, 2.8782482, -8.232836, 0.2614584, -0.8671353, 0.0924328, -0.8227917, 2.0640128, 0.4318239, 2.0613031, 0.42846358, 0.055382967, 7.8257923, 0.15733099)
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=1267503930]
+navigation_mesh = SubResource("NavigationMesh_wifqv")
+
+[node name="RoomTrigger" type="Area3D" parent="." unique_id=1868632720]
+visible = false
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RoomTrigger" unique_id=120452579]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.054596007, 0.252, -0.090768754)
+shape = SubResource("BoxShape3D_khvk4")
+debug_color = Color(0, 0.9767407, 0.411956, 1)
+
+[editable path="Lights/Tochas/Tocha4"]
+[editable path="Lights/Tochas/Tocha4/Tocha"]
+[editable path="Lights/Tochas/Tocha5"]
+[editable path="Lights/Tochas/Tocha5/Tocha"]
+[editable path="Lights/Tochas/Tocha6"]
+[editable path="Lights/Tochas/Tocha6/Tocha"]
+[editable path="Lights/Tochas/Tocha7"]
+[editable path="Lights/Tochas/Tocha7/Tocha"]
+[editable path="Lights/Tochas/Tocha8"]
+[editable path="Lights/Tochas/Tocha8/Tocha"]
+[editable path="Lights/Tochas/Tocha9"]
+[editable path="Lights/Tochas/Tocha9/Tocha"]
+[editable path="Lights/Tochas/Tocha10"]
+[editable path="Lights/Tochas/Tocha10/Tocha"]
+[editable path="Lights/Tochas/Tocha11"]
+[editable path="Lights/Tochas/Tocha11/Tocha"]

@@ -1,0 +1,358 @@
+[gd_scene format=3 uid="uid://dl184mdy6wsmb"]
+
+[ext_resource type="Script" uid="uid://c2qq18oquv7wq" path="res://Assets/Scripts/UI/save-screen/save_screen.gd" id="1_kkcj8"]
+[ext_resource type="FontFile" uid="uid://gh5qij5xspj2" path="res://Assets/Fonts/KellySlab-Regular.ttf" id="1_llvnp"]
+[ext_resource type="Theme" uid="uid://crerrdgg1588c" path="res://Assets/UI/Themes/save-screen/panel-bg.tres" id="2_ni0n8"]
+[ext_resource type="Texture2D" uid="uid://dbh1ocuwhb18l" path="res://Assets/Tilles/player/sonata.png" id="2_yo1ln"]
+[ext_resource type="Theme" uid="uid://dym2x50h051ns" path="res://Assets/UI/Buttons/themes/button_theme.tres" id="3_0reno"]
+
+[node name="SaveScreen" type="Control" unique_id=1861979233]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_kkcj8")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=634391317]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.2509804, 0.015686275, 0.043137256, 1)
+
+[node name="Save Slots" type="CanvasLayer" parent="." unique_id=1271351039]
+
+[node name="save-slot-1" type="Panel" parent="Save Slots" unique_id=241496704]
+custom_minimum_size = Vector2(344, 520)
+offset_left = 101.0
+offset_top = 65.0
+offset_right = 445.0
+offset_bottom = 608.0
+theme = ExtResource("2_ni0n8")
+
+[node name="labels-save1" type="Control" parent="Save Slots/save-slot-1" unique_id=238048675]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="tituloSave1" type="Label" parent="Save Slots/save-slot-1/labels-save1" unique_id=1394988644]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 20.0
+offset_top = 17.0
+offset_right = 147.0
+offset_bottom = 60.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(1, 0.96862745, 0.7176471, 1)
+theme_override_fonts/font = ExtResource("1_llvnp")
+theme_override_font_sizes/font_size = 35
+text = "Espaço 1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="n-mortes-save1" type="Label" parent="Save Slots/save-slot-1/labels-save1" unique_id=2019789304]
+modulate = Color(1, 0.96862745, 0.7176471, 1)
+layout_mode = 1
+offset_left = 3.0
+offset_top = 71.0
+offset_right = 347.0
+offset_bottom = 119.0
+theme_override_font_sizes/font_size = 27
+text = "Mortes: 4"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Panel" type="Panel" parent="Save Slots/save-slot-1" unique_id=552673335]
+layout_mode = 0
+offset_left = 27.0
+offset_top = 127.0
+offset_right = 323.0
+offset_bottom = 359.0
+
+[node name="Sonata" type="Sprite2D" parent="Save Slots/save-slot-1/Panel" unique_id=257783278]
+position = Vector2(152, 112)
+scale = Vector2(2.625, 2.5625)
+texture = ExtResource("2_yo1ln")
+
+[node name="buttons-save1" type="Control" parent="Save Slots/save-slot-1" unique_id=379870922]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="continuar-save1" type="Button" parent="Save Slots/save-slot-1/buttons-save1" unique_id=55119054]
+layout_mode = 0
+offset_left = 27.0
+offset_top = 367.0
+offset_right = 323.0
+offset_bottom = 431.0
+theme = ExtResource("3_0reno")
+text = "Continuar Jogo"
+
+[node name="excluir-save1" type="Button" parent="Save Slots/save-slot-1/buttons-save1" unique_id=1731862254]
+layout_mode = 0
+offset_left = 27.0
+offset_top = 439.0
+offset_right = 323.0
+offset_bottom = 503.0
+theme = ExtResource("3_0reno")
+text = "Excluir Save"
+
+[node name="save-slot-2" type="Panel" parent="Save Slots" unique_id=677742374]
+custom_minimum_size = Vector2(344, 520)
+offset_left = 469.0
+offset_top = 65.0
+offset_right = 813.0
+offset_bottom = 608.0
+theme = ExtResource("2_ni0n8")
+
+[node name="labels-save2" type="Control" parent="Save Slots/save-slot-2" unique_id=463403638]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="tituloSave2" type="Label" parent="Save Slots/save-slot-2/labels-save2" unique_id=430499728]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 88.5
+offset_right = 215.5
+offset_bottom = 43.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(1, 0.96862745, 0.7176471, 1)
+theme_override_fonts/font = ExtResource("1_llvnp")
+theme_override_font_sizes/font_size = 35
+text = "Espaço 1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="n-mortes-save2" type="Label" parent="Save Slots/save-slot-2/labels-save2" unique_id=1164734306]
+modulate = Color(1, 0.96862745, 0.7176471, 1)
+layout_mode = 0
+offset_left = 3.0
+offset_top = 71.0
+offset_right = 347.0
+offset_bottom = 119.0
+theme_override_font_sizes/font_size = 27
+text = "Mortes: 7"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Panel" type="Panel" parent="Save Slots/save-slot-2" unique_id=1299034537]
+layout_mode = 0
+offset_left = 27.0
+offset_top = 127.0
+offset_right = 323.0
+offset_bottom = 359.0
+
+[node name="Sonata" type="Sprite2D" parent="Save Slots/save-slot-2/Panel" unique_id=1370663690]
+position = Vector2(149, 112)
+scale = Vector2(2.625, 2.5625)
+texture = ExtResource("2_yo1ln")
+
+[node name="buttons-save2" type="Control" parent="Save Slots/save-slot-2" unique_id=1627889189]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="continuar-save2" type="Button" parent="Save Slots/save-slot-2/buttons-save2" unique_id=1148946588]
+layout_mode = 0
+offset_left = 27.0
+offset_top = 367.0
+offset_right = 323.0
+offset_bottom = 431.0
+theme = ExtResource("3_0reno")
+text = "Continuar Jogo"
+
+[node name="excluir-save2" type="Button" parent="Save Slots/save-slot-2/buttons-save2" unique_id=958371397]
+layout_mode = 0
+offset_left = 27.0
+offset_top = 439.0
+offset_right = 323.0
+offset_bottom = 503.0
+theme = ExtResource("3_0reno")
+text = "Excluir Save"
+
+[node name="save-slot-3" type="Panel" parent="Save Slots" unique_id=207593229]
+custom_minimum_size = Vector2(344, 520)
+offset_left = 837.0
+offset_top = 64.0
+offset_right = 1181.0
+offset_bottom = 608.0
+theme = ExtResource("2_ni0n8")
+
+[node name="labels-save3" type="Control" parent="Save Slots/save-slot-3" unique_id=517822238]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="tituloSave3" type="Label" parent="Save Slots/save-slot-3/labels-save3" unique_id=945724784]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 88.5
+offset_right = 215.5
+offset_bottom = 43.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(1, 0.96862745, 0.7176471, 1)
+theme_override_fonts/font = ExtResource("1_llvnp")
+theme_override_font_sizes/font_size = 35
+text = "Espaço 1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="n-mortes-save3" type="Label" parent="Save Slots/save-slot-3/labels-save3" unique_id=411500468]
+modulate = Color(1, 0.96862745, 0.7176471, 1)
+layout_mode = 0
+offset_left = 3.0
+offset_top = 71.0
+offset_right = 347.0
+offset_bottom = 119.0
+theme_override_font_sizes/font_size = 27
+text = "Mortes: 4"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Panel" type="Panel" parent="Save Slots/save-slot-3" unique_id=694931363]
+layout_mode = 0
+offset_left = 27.0
+offset_top = 127.0
+offset_right = 323.0
+offset_bottom = 359.0
+
+[node name="Sonata" type="Sprite2D" parent="Save Slots/save-slot-3/Panel" unique_id=76082015]
+position = Vector2(149, 112)
+scale = Vector2(2.625, 2.5625)
+texture = ExtResource("2_yo1ln")
+
+[node name="buttons-save3" type="Control" parent="Save Slots/save-slot-3" unique_id=2015533780]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="continuar-save3" type="Button" parent="Save Slots/save-slot-3/buttons-save3" unique_id=180688487]
+layout_mode = 0
+offset_left = 27.0
+offset_top = 367.0
+offset_right = 323.0
+offset_bottom = 431.0
+theme = ExtResource("3_0reno")
+text = "Continuar Jogo"
+
+[node name="excluir-save3" type="Button" parent="Save Slots/save-slot-3/buttons-save3" unique_id=1586825167]
+layout_mode = 0
+offset_left = 27.0
+offset_top = 439.0
+offset_right = 323.0
+offset_bottom = 503.0
+theme = ExtResource("3_0reno")
+text = "Excluir Save"
+
+[node name="Confirmação" type="CanvasLayer" parent="." unique_id=135473556]
+
+[node name="Panel-confirmação" type="Panel" parent="Confirmação" unique_id=169604940]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -262.625
+offset_top = -130.75
+offset_right = 262.625
+offset_bottom = 130.75
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="labels" type="Control" parent="Confirmação/Panel-confirmação" unique_id=615311163]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -127.75
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="msg-aviso" type="Label" parent="Confirmação/Panel-confirmação/labels" unique_id=680141699]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -150.0
+offset_top = 21.0
+offset_right = 150.0
+offset_bottom = 58.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("1_llvnp")
+theme_override_font_sizes/font_size = 30
+text = "Deseja excluir o save ?"
+
+[node name="texto-confirmação" type="Label" parent="Confirmação/Panel-confirmação/labels" unique_id=345826388]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -200.5
+offset_top = -49.0
+offset_right = 200.5
+grow_horizontal = 2
+grow_vertical = 0
+text = "\"lembrando a você que não será possivel recuperar 
+esse save após a exclusão\""
+horizontal_alignment = 1
+
+[node name="buttons" type="Control" parent="Confirmação/Panel-confirmação" unique_id=848633337]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -264.0
+offset_top = -82.75
+offset_right = 260.0
+offset_bottom = -2.75
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="cancelar" type="Button" parent="Confirmação/Panel-confirmação/buttons" unique_id=2015492632]
+layout_mode = 0
+offset_left = 272.0
+offset_right = 387.0
+offset_bottom = 40.0
+text = "Cancelar"
+
+[node name="excluir" type="Button" parent="Confirmação/Panel-confirmação/buttons" unique_id=714676791]
+layout_mode = 0
+offset_left = 136.0
+offset_right = 252.0
+offset_bottom = 40.0
+text = "Excluir"
+
+[node name="voltar" type="Button" parent="." unique_id=22713829]
+layout_mode = 0
+offset_left = 984.0
+offset_top = 624.0
+offset_right = 1184.0
+offset_bottom = 696.0
+theme = ExtResource("3_0reno")
+theme_override_font_sizes/font_size = 25
+text = "Voltar"
+
+[connection signal="pressed" from="Save Slots/save-slot-1/buttons-save1/continuar-save1" to="." method="_on_continuarsave_1_pressed"]
+[connection signal="pressed" from="Save Slots/save-slot-1/buttons-save1/excluir-save1" to="." method="_on_excluirsave_1_pressed"]
+[connection signal="pressed" from="Save Slots/save-slot-2/buttons-save2/continuar-save2" to="." method="_on_continuarsave_2_pressed"]
+[connection signal="pressed" from="Save Slots/save-slot-2/buttons-save2/excluir-save2" to="." method="_on_excluirsave_2_pressed"]
+[connection signal="pressed" from="Save Slots/save-slot-3/buttons-save3/continuar-save3" to="." method="_on_continuarsave_3_pressed"]
+[connection signal="pressed" from="Save Slots/save-slot-3/buttons-save3/excluir-save3" to="." method="_on_excluirsave_3_pressed"]
+[connection signal="pressed" from="voltar" to="." method="_on_voltar_pressed"]

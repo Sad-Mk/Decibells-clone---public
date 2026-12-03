@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bq3xlvjkokrxn"]
+
+[ext_resource type="Script" uid="uid://hw21wenqsbhy" path="res://Assets/Scripts/Systems/GameWord/3D/word3d-generator.gd" id="1_bb2og"]
+[ext_resource type="PackedScene" uid="uid://cswwystptkjd3" path="res://Assets/Scenes/Player/Sonata-Player3d.tscn" id="2_gkwdu"]
+
+[node name="Word3Dmap" type="Node3D" unique_id=495370034]
+script = ExtResource("1_bb2og")
+player_scene = ExtResource("2_gkwdu")

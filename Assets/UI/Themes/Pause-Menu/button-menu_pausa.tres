@@ -1,0 +1,14 @@
+[gd_resource type="Theme" format=3 uid="uid://by70f237luv8r"]
+
+[ext_resource type="FontFile" uid="uid://gh5qij5xspj2" path="res://Assets/Fonts/KellySlab-Regular.ttf" id="1_ad7op"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_p6tjx"]
+bg_color = Color(1, 1, 1, 0)
+
+[resource]
+Button/colors/font_color = Color(1, 0.9490196, 0.7882353, 1)
+Button/colors/font_hover_color = Color(0.9999996, 0.943955, 0.51112413, 1)
+Button/font_sizes/font_size = 56
+Button/fonts/font = ExtResource("1_ad7op")
+Button/styles/focus = null
+Button/styles/normal = SubResource("StyleBoxFlat_p6tjx")

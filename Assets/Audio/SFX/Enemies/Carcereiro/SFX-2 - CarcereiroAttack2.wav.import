@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://isaopub3qgdm"
+path="res://.godot/imported/SFX-2 - CarcereiroAttack2.wav-9eab79dce0a064f8dca21847440bf301.sample"
+
+[deps]
+
+source_file="res://Assets/Audio/SFX/Enemies/Carcereiro/SFX-2 - CarcereiroAttack2.wav"
+dest_files=["res://.godot/imported/SFX-2 - CarcereiroAttack2.wav-9eab79dce0a064f8dca21847440bf301.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,364 @@
+[gd_scene format=3 uid="uid://bq44g8nowx6r1"]
+
+[ext_resource type="Texture2D" uid="uid://g0ckq8cheo65" path="res://Assets/Tilles/cutscene_textures/frame_1_cutscene.png" id="1_3ewgk"]
+[ext_resource type="Texture2D" uid="uid://bgts31w2jba01" path="res://Assets/Tilles/cutscene_textures/cutscene_sonata_textures/frame_1_sonata_cutscene.png" id="2_08n53"]
+[ext_resource type="Texture2D" uid="uid://c4aa4weaxo2qi" path="res://Assets/Tilles/cutscene_textures/cutscene_sonata_textures/frame_2_sonata_cutscene.png" id="3_yemk6"]
+[ext_resource type="Texture2D" uid="uid://3iwcbjee732w" path="res://Assets/Tilles/cutscene_textures/cutscene_portas/frame_porta_vazia.png" id="4_a8l2m"]
+[ext_resource type="Texture2D" uid="uid://cjq5rv5wpcrsj" path="res://Assets/Tilles/cutscene_textures/frame_3_cutscene.png" id="5_ab6p3"]
+[ext_resource type="Texture2D" uid="uid://b5lbup6oav6au" path="res://Assets/Tilles/cutscene_textures/frame_4_cutscene.png" id="6_jh4db"]
+[ext_resource type="Texture2D" uid="uid://cy0q4uerp1sku" path="res://Assets/Tilles/cutscene_textures/frame_5_cutscene.png" id="7_a8l2m"]
+[ext_resource type="Texture2D" uid="uid://dh3xm15p4k42s" path="res://Assets/Tilles/cutscene_textures/frame_7_cutscene.png" id="8_ubu4d"]
+[ext_resource type="Texture2D" uid="uid://b35qnuaeuqfko" path="res://Assets/Tilles/cutscene_textures/cutscene_olho_fechando/frame_1_olho_fechando.png" id="10_1db6t"]
+[ext_resource type="Texture2D" uid="uid://cniq574yq766y" path="res://Assets/Tilles/cutscene_textures/cutscene_portas/frame_1_porta.png" id="10_ubu4d"]
+[ext_resource type="Texture2D" uid="uid://cn45g04eegnlj" path="res://Assets/Tilles/cutscene_textures/cutscene_portas/frame_2_porta.png" id="11_a175s"]
+[ext_resource type="Texture2D" uid="uid://sjyrumgxsxle" path="res://Assets/Tilles/cutscene_textures/cutscene_olho_fechando/frame_2_olho_fechando.png" id="11_mtww1"]
+[ext_resource type="Texture2D" uid="uid://cd17vawa1616b" path="res://Assets/Tilles/cutscene_textures/cutscene_portas/frame_3_porta.png" id="12_1db6t"]
+[ext_resource type="Texture2D" uid="uid://iynam4wp5t5j" path="res://Assets/Tilles/cutscene_textures/cutscene_olho_fechando/frame_3_olho_fechando.png" id="12_ajo1p"]
+[ext_resource type="Texture2D" uid="uid://dw4660y4qep3e" path="res://Assets/Tilles/cutscene_textures/cutscene_olho_fechando/frame_4_olho_fechando.png" id="13_kldp2"]
+[ext_resource type="Texture2D" uid="uid://chr36qq5trf35" path="res://Assets/Tilles/cutscene_textures/cutscene_portas/frame_4_porta.png" id="13_mtww1"]
+[ext_resource type="Texture2D" uid="uid://bkqcioorp3i1f" path="res://Assets/Tilles/cutscene_textures/cutscene_portas/frame_5_porta.png" id="14_ajo1p"]
+[ext_resource type="Texture2D" uid="uid://b0esom2tvbywo" path="res://Assets/Tilles/cutscene_textures/cutscene_olho_fechando/frame_5_olho_fechando.png" id="14_ftpa8"]
+[ext_resource type="Texture2D" uid="uid://ioo7gki3cuda" path="res://Assets/Tilles/cutscene_textures/cutscene_sonata_textures/frame_3_sonata_cutscene.png" id="15_0vlam"]
+[ext_resource type="Texture2D" uid="uid://djnu5ouvaloce" path="res://Assets/Tilles/cutscene_textures/cutscene_sonata_textures/frame_4_sonata_cutscene.png" id="16_enbx1"]
+[ext_resource type="Texture2D" uid="uid://mpdypj3oh32g" path="res://Assets/Tilles/cutscene_textures/cutscene_portas/frame_batente.png" id="22_kldp2"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g4v7s"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yf5fn"]
+bg_color = Color(1, 1, 1, 1)
+
+[sub_resource type="Animation" id="Animation_6ik6v"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TextureCenario:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("1_3ewgk")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("TextureSonata:texture")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("2_08n53")]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("TextureEfeitos:texture")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [null]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("TextureSonata_2:texture")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("3_yemk6")]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("PanelFade:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("TextureBatente:texture")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [null]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("TextureSonata:modulate")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("TextureSonata_2:modulate")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("PanelFlash:modulate")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("TextureBatente:modulate")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_vb2al"]
+resource_name = "transicao"
+length = 16.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TextureCenario:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 4, 6.5, 8, 14),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("4_a8l2m"), ExtResource("5_ab6p3"), ExtResource("6_jh4db"), ExtResource("7_a8l2m"), ExtResource("8_ubu4d")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("TextureSonata:texture")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 2, 4, 8),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [null, ExtResource("2_08n53"), null, null]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("TextureEfeitos:texture")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 1.2333333, 1.3666667, 1.5, 1.6333333, 1.7666667, 2.627652, 2.7, 2.766667, 2.8333333, 2.9, 4, 6, 6.0666666, 6.133333, 6.2, 6.266667, 6.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("10_ubu4d"), ExtResource("10_ubu4d"), ExtResource("11_a175s"), ExtResource("12_1db6t"), ExtResource("13_mtww1"), ExtResource("14_ajo1p"), ExtResource("14_ajo1p"), ExtResource("13_mtww1"), ExtResource("12_1db6t"), ExtResource("11_a175s"), ExtResource("10_ubu4d"), null, ExtResource("10_1db6t"), ExtResource("11_mtww1"), ExtResource("12_ajo1p"), ExtResource("13_kldp2"), ExtResource("14_ftpa8"), null]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("TextureSonata_2:texture")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 8, 10, 12, 14),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [null, ExtResource("3_yemk6"), ExtResource("15_0vlam"), ExtResource("16_enbx1"), null]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("PanelFade:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.3, 3.4333334, 4, 4.1, 6.499, 6.5, 7, 7.5666666, 8, 8.5, 15, 16),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 1), Color(0, 0, 0, 0), Color(0, 0, 0, 0), Color(0, 0, 0, 1), Color(0, 0, 0, 0), Color(0, 0, 0, 0), Color(0, 0, 0, 1), Color(0, 0, 0, 0), Color(0, 0, 0, 0), Color(0, 0, 0, 1), Color(0, 0, 0, 0), Color(0, 0, 0, 0), Color(0, 0, 0, 1)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("TextureBatente:texture")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 4),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [ExtResource("22_kldp2"), null]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("TextureSonata:modulate")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(2, 2.2666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("TextureSonata_2:modulate")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(8, 8.233334, 9.766666, 10, 10.233334, 11.766666, 12, 12.233334),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("PanelFlash:modulate")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(3.999, 4, 4.3333335, 14.000106, 14.001106, 14.501106),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0.2509804), Color(1, 1, 1, 0), Color(0, 0, 0, 0), Color(1, 1, 1, 0.22745098), Color(0, 0, 0, 0)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("TextureBatente:modulate")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_83ldu"]
+_data = {
+&"RESET": SubResource("Animation_6ik6v"),
+&"transicao": SubResource("Animation_vb2al")
+}
+
+[node name="Cutscene_1" type="Control" unique_id=1444251858]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureCenario" type="TextureRect" parent="." unique_id=2131770566]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_3ewgk")
+expand_mode = 1
+
+[node name="TextureSonata_2" type="TextureRect" parent="." unique_id=341863723]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_yemk6")
+expand_mode = 1
+
+[node name="TextureEfeitos" type="TextureRect" parent="." unique_id=653235253]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+
+[node name="TextureBatente" type="TextureRect" parent="." unique_id=925948066]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+
+[node name="TextureSonata" type="TextureRect" parent="." unique_id=728524489]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 215.00002
+offset_top = 252.00002
+offset_right = 215.0
+offset_bottom = 252.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.65, 0.65)
+texture = ExtResource("2_08n53")
+expand_mode = 1
+
+[node name="PanelFade" type="Panel" parent="." unique_id=765439477]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_g4v7s")
+
+[node name="PanelFlash" type="Panel" parent="." unique_id=1810523217]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_yf5fn")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=767104785]
+libraries/ = SubResource("AnimationLibrary_83ldu")

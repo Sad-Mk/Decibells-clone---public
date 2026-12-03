@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://yuhpj0cpnxqv"]
+
+[ext_resource type="Script" uid="uid://ddsf308jwe18s" path="res://Assets/Scripts/UI/information/damage_text.gd" id="1_n6fre"]
+[ext_resource type="Script" path="res://Assets/Scripts/UI/information/damage_text_visibility.gd" id="2_visibility"]
+
+[node name="DamageText" type="Control" unique_id=2132629607]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_n6fre")
+
+[node name="Label" type="Label" parent="." unique_id=1713045202]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 1.0
+offset_right = 53.0
+offset_bottom = 24.0
+
+[node name="Timer" type="Timer" parent="." unique_id=64140073]
+one_shot = true
+
+[node name="DamageTextVisibility" type="Node" parent="."]
+script = ExtResource("2_visibility")
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

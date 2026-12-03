@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://b3vbj6yq4wqgg"]
+
+[ext_resource type="Script" uid="uid://dkpfl5bwudh2p" path="res://Assets/Scripts/Systems/RoomConfig/3D/enemy_spawn_predefinido.gd" id="1_spawn"]
+
+[node name="EnemySpawnPredefinido" type="Marker3D" unique_id=1911646609]
+script = ExtResource("1_spawn")

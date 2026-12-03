@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dw1wrmmqytaki"
+path="res://.godot/imported/SFX - OptionButton.wav-c8b7e453a9ab6b1e1aff6b5fcab7dd09.sample"
+
+[deps]
+
+source_file="res://Assets/Audio/SFX/SFX - OptionButton.wav"
+dest_files=["res://.godot/imported/SFX - OptionButton.wav-c8b7e453a9ab6b1e1aff6b5fcab7dd09.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

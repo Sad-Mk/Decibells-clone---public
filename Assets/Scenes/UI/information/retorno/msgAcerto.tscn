@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bagngstpr60i0"]
+
+[node name="MsgAcerto" type="Node2D" unique_id=1603058752]
+
+[node name="Label" type="Label" parent="." unique_id=1247609148]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="Timer" type="Timer" parent="." unique_id=488393662]

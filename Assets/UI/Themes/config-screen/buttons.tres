@@ -1,0 +1,22 @@
+[gd_resource type="Theme" format=3 uid="uid://di5i2wn25ho3s"]
+
+[ext_resource type="FontFile" uid="uid://gmpg6hlilrrc" path="res://Assets/Fonts/Kelly_Slab/KellySlab-Regular.ttf" id="1_6vxay"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1ak3b"]
+bg_color = Color(0.42352942, 0, 0.05882353, 1)
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g24ns"]
+bg_color = Color(0.5254902, 0, 0.043137256, 1)
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[resource]
+Button/colors/font_color = Color(0.875, 0.875, 0.875, 1)
+Button/font_sizes/font_size = 25
+Button/fonts/font = ExtResource("1_6vxay")
+Button/styles/hover = SubResource("StyleBoxFlat_1ak3b")
+Button/styles/normal = SubResource("StyleBoxFlat_g24ns")

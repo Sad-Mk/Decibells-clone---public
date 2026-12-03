@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://r2wvnmnl6yaa"]
+
+[ext_resource type="PackedScene" uid="uid://d2hq7evj4sw8i" path="res://Assets/Models/Characters/Enemies/Olho Perigoso/modelo/olho perigoso.glb" id="1_k486i"]
+
+[node name="olho perigoso" unique_id=753194480 instance=ExtResource("1_k486i")]

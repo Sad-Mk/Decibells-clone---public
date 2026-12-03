@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://83rusmnaeiak"]
+
+[ext_resource type="Script" uid="uid://bdse0qjsdpvs3" path="res://Assets/Scripts/UI/Hud/menu-pausa/inventario-pausa.gd" id="1_script"]
+[ext_resource type="FontFile" uid="uid://gmpg6hlilrrc" path="res://Assets/Fonts/Kelly_Slab/KellySlab-Regular.ttf" id="2_cur21"]
+
+[sub_resource type="StyleBoxFlat" id="Style_item"]
+content_margin_left = 8.0
+content_margin_top = 8.0
+content_margin_right = 8.0
+content_margin_bottom = 8.0
+bg_color = Color(0.2, 0.15, 0.11, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="Theme" id="Theme_inventario"]
+default_font_size = 22
+Button/styles/hover = SubResource("Style_item")
+Button/styles/normal = SubResource("Style_item")
+Button/styles/pressed = SubResource("Style_item")
+
+[sub_resource type="StyleBoxFlat" id="Style_painel"]
+bg_color = Color(0.09, 0.065, 0.06, 0.96)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.5372549, 0.05882353, 0.16470589, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[node name="Inventario" type="PanelContainer" unique_id=1672059925]
+texture_filter = 1
+offset_right = 500.0
+offset_bottom = 512.0
+theme = SubResource("Theme_inventario")
+theme_override_styles/panel = SubResource("Style_painel")
+script = ExtResource("1_script")
+
+[node name="Margem" type="MarginContainer" parent="." unique_id=889010323]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 18
+
+[node name="Coluna" type="VBoxContainer" parent="Margem" unique_id=272153140]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Titulo" type="Label" parent="Margem/Coluna" unique_id=734858233]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.949, 0.788, 1)
+theme_override_fonts/font = ExtResource("2_cur21")
+theme_override_font_sizes/font_size = 36
+text = "Inventário"
+
+[node name="Quantidade" type="Label" parent="Margem/Coluna" unique_id=1608525385]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_cur21")
+text = "0 itens"
+
+[node name="Vazio" type="Label" parent="Margem/Coluna" unique_id=845954394]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_cur21")
+text = "Os itens comprados aparecerão aqui."
+autowrap_mode = 2
+
+[node name="Rolagem" type="ScrollContainer" parent="Margem/Coluna" unique_id=403208877]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="Grade" type="GridContainer" parent="Margem/Coluna/Rolagem" unique_id=326298620]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+columns = 5
